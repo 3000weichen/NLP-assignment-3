@@ -1,0 +1,30 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "score": "sum of log probabilities of all label tokens",
+  "termination_token_scored": false,
+  "secondary_score": "mean per label token, diagnostic only",
+  "device": "cpu",
+  "demonstration_ids": [
+    "train:111",
+    "train:8",
+    "train:253"
+  ],
+  "demonstration_order": [
+    "none",
+    "against",
+    "favor"
+  ],
+  "selection": "Zero-shot synthetic diagnostic only; no demonstrations used",
+  "verbalizers": [
+    "no expressed stance",
+    "believes in gods",
+    "does not believe in gods"
+  ],
+  "conditions": [
+    "zero-shot"
+  ],
+  "datasets": [
+    "synthetic sanity check only"
+  ],
+  "not_a_final_benchmark": true
+}

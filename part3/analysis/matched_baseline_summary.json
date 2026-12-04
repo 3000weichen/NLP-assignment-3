@@ -1,0 +1,34 @@
+{
+  "llm_procedures": {},
+  "stored_baselines": {
+    "project1_bow_mlp1": {
+      "fold_scores": [
+        0.5348484848484849,
+        0.5657889340059882,
+        0.5392977392977393,
+        0.6239752318069092,
+        0.6391330478551575
+      ],
+      "mean": 0.5806086875628558,
+      "sd": 0.04828554028330923
+    },
+    "project2_weighted_pooling": {
+      "fold_scores": [
+        0.6878552413842721,
+        0.5963661381618038,
+        0.5925081504978412,
+        0.7198639455782313,
+        0.6726999164112567
+      ],
+      "mean": 0.653858678406681,
+      "sd": 0.05686988064152296
+    }
+  },
+  "limitations": {
+    "partition_ids_all_folds": "matched exactly",
+    "project2_prediction_ids": "matched outer fold",
+    "project1_raw_predictions": "not independently readable: OneDrive cloud operation failed; stored fold metrics used",
+    "limitations": "P1/P2 tokenizer, objective, epoch budget and checkpoint selection differ from LoRA. This compares procedures, not an isolated architecture ablation."
+  },
+  "aggregation": "Average repetitions within each fold first, then average the five folds. SD is descriptive; overlapping training folds and shared texts are not independent trials."
+}

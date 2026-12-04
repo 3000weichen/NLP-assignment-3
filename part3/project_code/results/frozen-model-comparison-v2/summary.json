@@ -1,0 +1,261 @@
+{
+  "qwen": {
+    "synthetic": {
+      "n": 9,
+      "accuracy": 0.5555555555555556,
+      "macro_f1": 0.48888888888888893,
+      "stance_f1": 0.3333333333333333,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "against": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 3.0
+        },
+        "favor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0
+        },
+        "accuracy": 0.5555555555555556,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5555555555555555,
+          "f1-score": 0.48888888888888893,
+          "support": 9.0
+        },
+        "weighted avg": {
+          "precision": 0.5,
+          "recall": 0.5555555555555556,
+          "f1-score": 0.48888888888888893,
+          "support": 9.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "prediction_counts": {
+        "against": 6,
+        "none": 2,
+        "favor": 1
+      },
+      "fresh_inference_count": 9,
+      "fresh_inference_seconds": 15.958680399984587,
+      "cached_inference_count": 0
+    },
+    "dev": {
+      "n": 74,
+      "accuracy": 0.44594594594594594,
+      "macro_f1": 0.315,
+      "stance_f1": 0.3125,
+      "class_report": {
+        "none": {
+          "precision": 0.24242424242424243,
+          "recall": 0.47058823529411764,
+          "f1-score": 0.32,
+          "support": 17.0
+        },
+        "against": {
+          "precision": 0.6944444444444444,
+          "recall": 0.5681818181818182,
+          "f1-score": 0.625,
+          "support": 44.0
+        },
+        "favor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 13.0
+        },
+        "accuracy": 0.44594594594594594,
+        "macro avg": {
+          "precision": 0.3122895622895623,
+          "recall": 0.3462566844919786,
+          "f1-score": 0.315,
+          "support": 74.0
+        },
+        "weighted avg": {
+          "precision": 0.4686049686049686,
+          "recall": 0.44594594594594594,
+          "f1-score": 0.4451351351351351,
+          "support": 74.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          8,
+          7,
+          2
+        ],
+        [
+          16,
+          25,
+          3
+        ],
+        [
+          9,
+          4,
+          0
+        ]
+      ],
+      "prediction_counts": {
+        "favor": 5,
+        "against": 36,
+        "none": 33
+      },
+      "fresh_inference_count": 0,
+      "fresh_inference_seconds": 0,
+      "cached_inference_count": 74
+    }
+  },
+  "smollm2": {
+    "synthetic": {
+      "n": 9,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.3611111111111111,
+      "stance_f1": 0.29166666666666663,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 3.0
+        },
+        "against": {
+          "precision": 0.2,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.25,
+          "support": 3.0
+        },
+        "favor": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.3333333333333333,
+          "support": 3.0
+        },
+        "accuracy": 0.3333333333333333,
+        "macro avg": {
+          "precision": 0.5111111111111111,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.3611111111111111,
+          "support": 9.0
+        },
+        "weighted avg": {
+          "precision": 0.5111111111111111,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.3611111111111111,
+          "support": 9.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "prediction_counts": {
+        "against": 5,
+        "favor": 3,
+        "none": 1
+      },
+      "fresh_inference_count": 9,
+      "fresh_inference_seconds": 14.8765432999935,
+      "cached_inference_count": 0
+    },
+    "dev": {
+      "n": 74,
+      "accuracy": 0.5675675675675675,
+      "macro_f1": 0.24561403508771928,
+      "stance_f1": 0.3684210526315789,
+      "class_report": {
+        "none": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 17.0
+        },
+        "against": {
+          "precision": 0.6,
+          "recall": 0.9545454545454546,
+          "f1-score": 0.7368421052631579,
+          "support": 44.0
+        },
+        "favor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 13.0
+        },
+        "accuracy": 0.5675675675675675,
+        "macro avg": {
+          "precision": 0.19999999999999998,
+          "recall": 0.3181818181818182,
+          "f1-score": 0.24561403508771928,
+          "support": 74.0
+        },
+        "weighted avg": {
+          "precision": 0.3567567567567567,
+          "recall": 0.5675675675675675,
+          "f1-score": 0.43812233285917496,
+          "support": 74.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          15,
+          2
+        ],
+        [
+          0,
+          42,
+          2
+        ],
+        [
+          0,
+          13,
+          0
+        ]
+      ],
+      "prediction_counts": {
+        "against": 70,
+        "favor": 4
+      },
+      "fresh_inference_count": 74,
+      "fresh_inference_seconds": 166.732232800161,
+      "cached_inference_count": 0
+    }
+  }
+}

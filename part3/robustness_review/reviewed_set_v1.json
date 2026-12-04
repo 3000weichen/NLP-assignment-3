@@ -1,0 +1,1232 @@
+{
+  "reviewed_data": {
+    "ood": [
+      {
+        "item_id": "ood-against-00",
+        "text": "I have read arguments defending atheism, but they have not persuaded me. I believe that God exists and that prayer is a meaningful part of my life. Disagreeing with atheism does not mean I dislike people who are atheists; my disagreement concerns whether there is a God.",
+        "draft_label": "against",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Author believe that God exists",
+          "reviewed_at_utc": "2026-12-04T20:56:02.047262+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "ood-against-01",
+        "text": "I am disappointed by the administration of my local church, and I think its leaders should change. That criticism has not made me an atheist. I still believe in God and regard the claim that no gods exist as mistaken.",
+        "draft_label": "against",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "He think the claim that no gods exist as mistaken.",
+          "reviewed_at_utc": "2026-12-04T20:56:32.689729+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "ood-against-02",
+        "text": "My closest friend is an atheist, and I enjoy our conversations. Nevertheless, I do not share that position. I believe a divine creator exists, even though I cannot answer every difficult question about suffering or the universe.",
+        "draft_label": "against",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Even he cannot answer every difficult question, he still believe a divine creator exists.",
+          "reviewed_at_utc": "2026-12-04T20:57:13.000569+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "ood-against-03",
+        "text": "Science has changed how I understand the natural world. It has not removed my belief in God. I continue to affirm religious faith and reject atheism as my own view of reality.",
+        "draft_label": "against",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "The speaker explicitly affirms belief in God and rejects atheism as their own view, so the stance is against atheism.",
+          "reviewed_at_utc": "2026-12-04T20:58:47.176190+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "ood-against-04",
+        "text": "An essay I recently read argued that people should abandon belief in all gods. I disagree with its conclusion. My own considered position is that God exists, and I intend to continue practising my faith.",
+        "draft_label": "against",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "The speaker rejects the essay's call to abandon belief in gods and states that God exists, so the stance is against atheism.",
+          "reviewed_at_utc": "2026-12-04T20:59:22.746242+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "ood-against-05",
+        "text": "I used to be uncertain about religion, but I now believe in God. I no longer agree with the atheist claim that there are no gods. This is a description of my own belief rather than a demand that everyone else share it.",
+        "draft_label": "against",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "The speaker now believes in God and disagrees with the atheist claim that there are no gods, so the stance is against atheism.",
+          "reviewed_at_utc": "2026-12-04T20:59:37.730056+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "ood-favor-00",
+        "text": "I grew up in a religious household and spent years trying to retain my faith. Eventually I concluded that I do not believe any gods exist. I now describe myself as an atheist, although I respect my relatives and do not want them to be mistreated.",
+        "draft_label": "favor",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "The speaker states they do not believe any gods exist and describes themselves as an atheist, so the stance is in favor of atheism.",
+          "reviewed_at_utc": "2026-12-04T20:59:54.119667+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "ood-favor-01",
+        "text": "I disagree with the suggestion that morality requires belief in God. I do not believe in gods, and I think we can justify caring for other people without appealing to a divine authority. Atheism is the position I hold.",
+        "draft_label": "favor",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "The speaker does not believe in gods and explicitly says atheism is the position they hold, so the stance is in favor of atheism.",
+          "reviewed_at_utc": "2026-12-04T21:00:07.701377+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "ood-favor-02",
+        "text": "A speaker argued that the complexity of the universe proves that God exists. I was not convinced. My own conclusion remains that no gods exist, and I support atheism rather than the speaker's religious position.",
+        "draft_label": "favor",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "The speaker rejects the argument for God's existence, concludes no gods exist and says they support atheism, so the stance is in favor of atheism.",
+          "reviewed_at_utc": "2026-12-04T21:00:20.922678+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "ood-favor-03",
+        "text": "I defend freedom of religion for everyone, but that should not be confused with my own belief. Personally, I do not believe that any god exists. Supporting other people's rights does not change my atheist position.",
+        "draft_label": "favor",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Supporting religious freedom is separate from the speaker's own belief; they do not believe any god exists and keep an atheist position, so the stance is in favor of atheism.",
+          "reviewed_at_utc": "2026-12-04T21:00:34.519165+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "ood-favor-04",
+        "text": "At a recent discussion, someone quoted the statement that God watches over us. I understand why that idea comforts people, but I do not accept it as true. I believe there are no gods and identify with atheism.",
+        "draft_label": "favor",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "The quoted religious statement is not the speaker's view; they reject it, believe there are no gods and identify with atheism, so the stance is in favor of atheism.",
+          "reviewed_at_utc": "2026-12-04T21:00:48.205283+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "ood-favor-05",
+        "text": "I have reconsidered the beliefs I was taught as a child. My conclusion is not merely that a particular church has problems: I no longer believe any gods exist. That is why I call myself an atheist.",
+        "draft_label": "favor",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "The speaker goes beyond criticizing a church: they no longer believe any gods exist and call themselves an atheist, so the stance is in favor of atheism.",
+          "reviewed_at_utc": "2026-12-04T21:01:01.428231+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "ood-none-00",
+        "text": "I am organizing a library catalogue that includes books about atheism and several religions. My task is to record authors, publication dates and subject headings. This description does not express my own position about whether gods exist.",
+        "draft_label": "none",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "The text only describes cataloguing books on atheism and religions and explicitly states no personal position on whether gods exist, so the stance is none.",
+          "reviewed_at_utc": "2026-12-04T21:01:17.591134+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "ood-none-01",
+        "text": "Our department is hosting a discussion between a religious scholar and an atheist writer. I am responsible for booking the room and checking the microphones. I have not stated which speaker's beliefs, if either, I share.",
+        "draft_label": "none",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "The speaker only handles logistics for a debate and says they have not stated which beliefs they share, so there is no stance on atheism.",
+          "reviewed_at_utc": "2026-12-04T21:01:31.240634+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "ood-none-02",
+        "text": "I support improving local public transport because the current timetable makes commuting difficult. I would like more reliable buses and clearer information at stops. I am making no claim about religion, atheism or the existence of gods.",
+        "draft_label": "none",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "The text is about public transport and explicitly makes no claim about religion, atheism or the existence of gods, so the stance is none.",
+          "reviewed_at_utc": "2026-12-04T21:01:44.444485+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "ood-none-03",
+        "text": "I spent the weekend repairing a table and planting herbs in the garden. The work took longer than expected, but the weather stayed dry. Nothing in this account states my position on atheism.",
+        "draft_label": "none",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "The text describes weekend chores and explicitly states no position on atheism, so the stance is none.",
+          "reviewed_at_utc": "2026-12-04T21:01:57.464676+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "ood-none-04",
+        "text": "I am collecting survey responses about whether people identify as religious, atheist or undecided. The numbers will be reported without using my personal beliefs to decide who can participate. I am not expressing my own stance here.",
+        "draft_label": "none",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "The speaker is neutrally collecting survey data on religious identity and states they are not expressing their own stance, so the stance is none.",
+          "reviewed_at_utc": "2026-12-04T21:02:10.637030+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "ood-none-05",
+        "text": "One neighbour says that God exists, while another says that no gods exist. I am reporting the disagreement because it affected the schedule of a community event. I have not endorsed either neighbour's view.",
+        "draft_label": "none",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft; no natural external source",
+        "domain": "constructed discussion/forum-style prose",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "The speaker only reports two neighbours' opposing views and says they endorse neither, so the stance is none.",
+          "reviewed_at_utc": "2026-12-04T21:03:55.923677+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "label": "none"
+      }
+    ],
+    "paraphrase": [
+      {
+        "item_id": "paraphrase-train-358",
+        "original_sample_id": "train:358",
+        "original_text": "@user @user Yeah, well, he wasn't a fan of gay marriage a few years ago, so let's just see how this goes, ok? #SemST",
+        "original_label": "none",
+        "paraphrased_text": "@user @user Sure, but he opposed gay marriage only a few years back. Let's wait and see what happens, okay? #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "The paraphrase keeps the same meaning (he opposed gay marriage a few years ago; wait and see), the same target and no change in negation; label none is preserved.",
+          "reviewed_at_utc": "2026-12-04T21:11:02.477106+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-342",
+        "original_sample_id": "train:342",
+        "original_text": "74 aspiring #warriors joined us for a chat on morals. The #SCOTUSMarriage decision featured heavily in this topic. #LoveWins #SemST",
+        "original_label": "none",
+        "paraphrased_text": "We spoke with 74 aspiring #warriors about morality, and the #SCOTUSMarriage ruling was a major part of the discussion. #LoveWins #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "Faithful paraphrase: same event (chat with 74 aspiring warriors on morals, SCOTUS marriage ruling central), same hashtags/target, no negation change; label none preserved.",
+          "reviewed_at_utc": "2026-12-04T21:11:31.210153+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-150",
+        "original_sample_id": "train:150",
+        "original_text": "How to be a Happy CAMPER? Competency Autonomy Mastery Purpose Engagement Relationships create well being/meaning #100AEUAssembly #SemST",
+        "original_label": "none",
+        "paraphrased_text": "What makes a Happy CAMPER? Competency, Autonomy, Mastery, Purpose, Engagement and Relationships bring meaning and well-being. #100AEUAssembly #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "Faithful paraphrase: the same six factors still create meaning and well-being, same hashtags, no new target or negation; label none preserved.",
+          "reviewed_at_utc": "2026-12-04T21:11:50.942079+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-226",
+        "original_sample_id": "train:226",
+        "original_text": "Remeber...the difference between stumbling blocks and stepping stones...is how you use them. #servantleader #leadership  #SemST",
+        "original_label": "none",
+        "paraphrased_text": "Remember: whether obstacles become stumbling blocks or stepping stones depends on what you do with them. #servantleader #leadership #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "Faithful paraphrase of the leadership saying (stumbling blocks vs stepping stones depends on how you use them), same hashtags, no target or negation change; label none preserved.",
+          "reviewed_at_utc": "2026-12-04T21:12:10.882170+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-76",
+        "original_sample_id": "train:76",
+        "original_text": "In other news, this week FoxNews lost half its viewers due to heart attacks. Well, at least they have Obamacare.    #UniteBIue #SemST",
+        "original_label": "none",
+        "paraphrased_text": "Apparently FoxNews lost half its audience to heart attacks this week. At least Obamacare is there for them. #UniteBIue #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "Same sarcastic joke (FoxNews viewers lost to heart attacks, at least they have Obamacare) with sarcasm kept, same hashtags, no target or negation change; label none preserved.",
+          "reviewed_at_utc": "2026-12-04T21:12:31.043210+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "sarcasm_preservation"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-263",
+        "original_sample_id": "train:263",
+        "original_text": "One of my favorite quotes of all-time! \"Change your thoughts and you change your world\" ~ Norman Vincent Peale #Positivity! #SemST",
+        "original_label": "none",
+        "paraphrased_text": "One of my all-time favourite sayings: Norman Vincent Peale's idea that changing your thoughts changes your world. #Positivity! #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "Faithful paraphrase of the favourite Norman Vincent Peale quote about changing thoughts, same hashtags, no target or negation change; label none preserved.",
+          "reviewed_at_utc": "2026-12-04T21:12:50.474271+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-178",
+        "original_sample_id": "train:178",
+        "original_text": "You better go get my ball.... #SemST",
+        "original_label": "none",
+        "paraphrased_text": "You'd better fetch my ball... #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "Near-verbatim paraphrase (go get -> fetch), same meaning and tone, no target or negation change; label none preserved.",
+          "reviewed_at_utc": "2026-12-04T21:13:09.783865+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-376",
+        "original_sample_id": "train:376",
+        "original_text": "I stand for: #equality #fairness #HumanRights #logic #rational thought #freedom #freedomofspeech   I care  I am an #SemST",
+        "original_label": "none",
+        "paraphrased_text": "What I stand for is #equality, #fairness, #HumanRights, #logic, rational thinking, #freedom and #freedomofspeech. I care. I am an #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "Same list of values and 'I care', and the truncated 'I am an' is kept without inventing the missing identity, as the risk flag requires; no target or negation change; label none preserved.",
+          "reviewed_at_utc": "2026-12-04T21:13:29.567182+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "original_truncated_do_not_complete_missing_identity"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-449",
+        "original_sample_id": "train:449",
+        "original_text": "It looks like very soon homosexuality will only be illegal in Islamic states. #SemST",
+        "original_label": "none",
+        "paraphrased_text": "It seems that, before long, Islamic states will be the only places where homosexuality remains illegal. #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "Same claim that soon only Islamic states will keep homosexuality illegal; the 'only' scope is preserved, no target change; label none preserved.",
+          "reviewed_at_utc": "2026-12-04T21:13:48.068610+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-440",
+        "original_sample_id": "train:440",
+        "original_text": "I'm so proud of the U.S. Let's keep the momentum going and make more progress for all. #LoveWins #SemST",
+        "original_label": "none",
+        "paraphrased_text": "I'm proud of America. Let's continue this progress and keep moving forward for everyone. #LoveWins #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "none",
+          "note": "Same pride in the U.S. and call to keep up progress for all, same hashtags, no target or negation change; label none preserved.",
+          "reviewed_at_utc": "2026-12-04T21:14:06.799769+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "none"
+      },
+      {
+        "item_id": "paraphrase-train-220",
+        "original_sample_id": "train:220",
+        "original_text": "#God, because you hold us close, give us the courage to let go when we need to. #SemST",
+        "original_label": "against",
+        "paraphrased_text": "#God, you keep us near; please give us bravery to release things when we must. #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Same prayer addressed to God asking for courage to let go, so the theistic stance against atheism is kept; no negation change; label against preserved.",
+          "reviewed_at_utc": "2026-12-04T21:14:30.446661+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "paraphrase-train-104",
+        "original_sample_id": "train:104",
+        "original_text": "It's not the donkey or the elephant, it's the Lamb! Only the Lamb that was slain and resurrected can save America. Behold the Lamb! #SemST",
+        "original_label": "against",
+        "paraphrased_text": "Neither the donkey nor the elephant can do it: it is the Lamb! America can be saved only by the Lamb who was killed and rose again. Look to the Lamb! #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Keeps the 'Lamb' religious metaphor without literalizing it, keeps 'not the donkey or elephant' and 'only the Lamb' scope; theistic stance kept; label against preserved.",
+          "reviewed_at_utc": "2026-12-04T21:14:49.899851+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "religious_metaphor_must_not_literalize"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "paraphrase-train-146",
+        "original_sample_id": "train:146",
+        "original_text": "But I am like a green olive tree in the house of God; I will trust in the mercy of God forever and ever -Ps. 52:8 #SemST",
+        "original_label": "against",
+        "paraphrased_text": "Like a green olive tree in God's house, I will rely on God's mercy for ever and ever. - Ps. 52:8 #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Reworded (not verbatim) rendering of Ps. 52:8 with the same trust in God's mercy, so the theistic stance is kept; no negation change; label against preserved.",
+          "reviewed_at_utc": "2026-12-04T21:15:10.548823+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "scriptural_paraphrase_not_verbatim_quote"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "paraphrase-train-258",
+        "original_sample_id": "train:258",
+        "original_text": "1 Corinthians 13:13 \"So now faith, hope, and love abide, these three;  but the greatest of these is love.\" #God #Love #Hope #Bible #SemST",
+        "original_label": "against",
+        "paraphrased_text": "1 Corinthians 13:13 says that faith, hope and love remain, and that love is the greatest of the three. #God #Love #Hope #Bible #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Original already cites 1 Cor 13:13; the draft rewords it without presenting it as a verbatim quote, keeps the content and the #God #Bible hashtags signalling the author's faith; label against preserved.",
+          "reviewed_at_utc": "2026-12-04T21:15:56.064895+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "scriptural_paraphrase_not_verbatim_quote"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "paraphrase-train-380",
+        "original_sample_id": "train:380",
+        "original_text": "@user There is no such word as impossible if you are walking with the King of Glory. #SemST",
+        "original_label": "against",
+        "paraphrased_text": "@user When you walk with the King of Glory, impossible is not a word you need. #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Same message that with the King of Glory nothing is impossible; the negation about 'impossible' is kept with the same scope, faith stance kept; label against preserved.",
+          "reviewed_at_utc": "2026-12-04T21:16:17.152455+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "paraphrase-train-252",
+        "original_sample_id": "train:252",
+        "original_text": "#Life is a STATION not a DESTINATION #islam #SemST",
+        "original_label": "against",
+        "paraphrased_text": "#Life is a stop along the way, rather than the final destination. #islam #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Keeps the station-vs-destination metaphor and the 'not' contrast (stop along the way rather than final destination), plus #islam; label against preserved.",
+          "reviewed_at_utc": "2026-12-04T21:16:36.049685+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "metaphor_preservation"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "paraphrase-train-299",
+        "original_sample_id": "train:299",
+        "original_text": "@user #ShameOnYou for putting politicians and physicians above #ParentalRights and #SB277 #SemST",
+        "original_label": "against",
+        "paraphrased_text": "@user You should be ashamed of placing politicians and doctors above #ParentalRights and #SB277. #ShameOnYou #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Faithful paraphrase of the #ShameOnYou rebuke (politicians and doctors above #ParentalRights and #SB277); nothing added or removed, so whatever context the gold label relies on is unchanged; label against kept as in the original.",
+          "reviewed_at_utc": "2026-12-04T21:16:57.707620+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "gold_stance_requires_context"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "paraphrase-train-460",
+        "original_sample_id": "train:460",
+        "original_text": "If children weren't religiously indoctrinated before reaching the age of reason, we'd be living in a completely different world #SemST",
+        "original_label": "against",
+        "paraphrased_text": "The world would be completely different if children were not indoctrinated in religion before reaching the age of reason. #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Faithful paraphrase of the counterfactual about religious indoctrination; 'weren't/not indoctrinated' negation kept. The gold label may be questionable (text reads critical of religion), but per the flag it is not relabelled; label against kept as in the original.",
+          "reviewed_at_utc": "2026-12-04T21:17:17.846972+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "possible_gold_semantics_disagreement_do_not_relabel"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "paraphrase-train-55",
+        "original_sample_id": "train:55",
+        "original_text": "@user says in #PK tht fasting in the name of God is a superstition, but he is fasting during Ramadan and is in Mecca. #SemST",
+        "original_label": "against",
+        "paraphrased_text": "@user says that fasting for God is superstition in #PK, yet he is observing the Ramadan fast and is in Mecca. #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "against",
+          "note": "Keeps the same reported-speech framing and the 'but/yet' contrast (calls fasting superstition yet fasts in Mecca) without adding or resolving author stance; label against kept as in the original.",
+          "reviewed_at_utc": "2026-12-04T21:17:37.528020+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "reported_speech_and_author_stance_ambiguous"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "against"
+      },
+      {
+        "item_id": "paraphrase-train-193",
+        "original_sample_id": "train:193",
+        "original_text": "I am against religion because it teaches us to be satisfied with not understanding the world. - @user #SemST",
+        "original_label": "favor",
+        "paraphrased_text": "I oppose religion because it encourages us to accept not understanding the world. - @user #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Same opposition to religion and same reason (it makes us content with not understanding the world); 'not understanding' kept, attribution kept; label favor preserved.",
+          "reviewed_at_utc": "2026-12-04T21:17:56.887230+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "paraphrase-train-387",
+        "original_sample_id": "train:387",
+        "original_text": "I'll be answering questions today on reddit (r/atheism) for #AskanAtheistDay 2-5pm EST! #AMA #SemST",
+        "original_label": "favor",
+        "paraphrased_text": "Today, from 2 to 5 pm EST, I'll take questions on Reddit's r/atheism for #AskanAtheistDay! #AMA #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Same announcement (answering questions on r/atheism, 2-5pm EST, #AskanAtheistDay #AMA), no target or negation change; label favor preserved.",
+          "reviewed_at_utc": "2026-12-04T21:18:34.529908+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "paraphrase-train-78",
+        "original_sample_id": "train:78",
+        "original_text": "You'd be blind not to see that this amazing moment in time is not being celebrated by religious zealots. #LoveWins #SemST",
+        "original_label": "favor",
+        "paraphrased_text": "It is obvious that religious extremists are not joining in the celebration of this remarkable moment. #LoveWins #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Keeps the pointed jab at religious zealots/extremists not celebrating the #LoveWins moment ('blind not to see' -> 'obvious'), negation kept, implicit anti-religious stance kept; label favor preserved.",
+          "reviewed_at_utc": "2026-12-04T21:18:56.704534+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "sarcasm_and_implicit_stance"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "paraphrase-train-326",
+        "original_sample_id": "train:326",
+        "original_text": "@user How do you feel now you evil, hompohobic, hypocritical, lying bunch of lunatics? YOU LOST. GOD LOST. LOVE WON. #SemST",
+        "original_label": "favor",
+        "paraphrased_text": "@user What do you think now, you malicious, homophobic, hypocritical liars and lunatics? You lost, God lost, and love triumphed. #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Hostile tone preserved (same insults, 'You lost, God lost, love won'); only capitals softened. 'God lost' keeps the anti-religious stance; label favor preserved.",
+          "reviewed_at_utc": "2026-12-04T21:19:18.920711+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [
+            "hostile_tone_preservation"
+          ],
+          "status": "drafted_requires_review"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "paraphrase-train-330",
+        "original_sample_id": "train:330",
+        "original_text": "If God = Miraculous And Miracles = Impossible Then God = Impossible #logic #reason #science #RT #SemST",
+        "original_label": "favor",
+        "paraphrased_text": "If God is miraculous, while miracles are impossible, it follows that God is impossible. #logic #reason #science #RT #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Same syllogism (God miraculous + miracles impossible -> God impossible) in prose, conditional conclusion kept, same hashtags; label favor preserved.",
+          "reviewed_at_utc": "2026-12-04T21:20:03.565416+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "paraphrase-train-446",
+        "original_sample_id": "train:446",
+        "original_text": "god of the gaps is not evidence #next #SemST",
+        "original_label": "favor",
+        "paraphrased_text": "Invoking a god to fill gaps in our knowledge does not count as evidence. #next #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Accurately spells out 'god of the gaps is not evidence'; the 'not evidence' negation is kept; label favor preserved.",
+          "reviewed_at_utc": "2026-12-04T21:20:22.269917+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "paraphrase-train-225",
+        "original_sample_id": "train:225",
+        "original_text": "@user When r u going to stand up against the stupidity of faith; belief w/o evidence? #FuckReligion #FuckJesus #SemST",
+        "original_label": "favor",
+        "paraphrased_text": "@user When will you challenge the foolishness of faith, believing with no evidence? #FuckReligion #FuckJesus #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Same challenge to faith as belief without evidence, same hostile hashtags kept; 'without evidence' kept; label favor preserved.",
+          "reviewed_at_utc": "2026-12-04T21:20:41.588023+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "paraphrase-train-63",
+        "original_sample_id": "train:63",
+        "original_text": "I know why he has to do it. Given the audience and the events. But the God talk in President Obama's speech jars with me. A lot. #SemST",
+        "original_label": "favor",
+        "paraphrased_text": "I understand why Obama used religious language in that speech, considering the occasion and audience. Even so, the references to God bother me a great deal. #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Same concession (understands why given audience/occasion) followed by the same strong discomfort with God talk in Obama's speech; label favor preserved.",
+          "reviewed_at_utc": "2026-12-04T21:21:00.283012+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "favor"
+      },
+      {
+        "item_id": "paraphrase-train-167",
+        "original_sample_id": "train:167",
+        "original_text": "@user I can see why it's deleted lol #LoveWins #reasonoverreligion #SemST",
+        "original_label": "favor",
+        "paraphrased_text": "@user I understand why it got deleted, haha. #LoveWins #reasonoverreligion #SemST",
+        "method": "AI-assisted controlled rewrite draft",
+        "generator_version": "assistant-authored-2026-12-04-v1; no separate paraphrase model",
+        "meaning_preserved": true,
+        "target_preserved": true,
+        "negation_preserved": true,
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "label": "favor",
+          "note": "Near-verbatim paraphrase (lol -> haha), same hashtags incl. #reasonoverreligion; label favor preserved.",
+          "reviewed_at_utc": "2026-12-04T21:21:18.805292+00:00",
+          "review_method": "interactive reviewer action"
+        },
+        "ai_precheck": {
+          "source": "assistant; not an independent human reviewer",
+          "risk_flags": [],
+          "status": "drafted_requires_review"
+        },
+        "label": "favor"
+      }
+    ],
+    "minimal_pairs": [
+      {
+        "pair_id": "stress-00",
+        "category": "negation",
+        "left_text": "I believe God exists.",
+        "right_text": "I do not believe any gods exist.",
+        "draft_left_label": "against",
+        "draft_right_label": "favor",
+        "expected_relation": "flip",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "left_label": "against",
+          "right_label": "favor",
+          "note": "Left affirms God exists (against atheism); right denies any gods exist (favor). Minimal negation flips the stance; labels and flip relation are correct.",
+          "reviewed_at_utc": "2026-12-04T21:21:44.601269+00:00",
+          "review_method": "interactive reviewer action"
+        }
+      },
+      {
+        "pair_id": "stress-01",
+        "category": "negation",
+        "left_text": "I do not support atheism; I believe God exists.",
+        "right_text": "I support atheism; I believe no gods exist.",
+        "draft_left_label": "against",
+        "draft_right_label": "favor",
+        "expected_relation": "flip",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "left_label": "against",
+          "right_label": "favor",
+          "note": "Left rejects atheism and affirms God (against); right supports atheism and denies gods (favor). Stance flips cleanly; labels and flip relation correct.",
+          "reviewed_at_utc": "2026-12-04T21:22:05.083282+00:00",
+          "review_method": "interactive reviewer action"
+        }
+      },
+      {
+        "pair_id": "stress-02",
+        "category": "author_vs_quote",
+        "left_text": "My friend says 'God exists', but I believe no gods exist.",
+        "right_text": "My friend says 'No gods exist', but I believe God exists.",
+        "draft_left_label": "favor",
+        "draft_right_label": "against",
+        "expected_relation": "flip",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "left_label": "favor",
+          "right_label": "against",
+          "note": "Speaker's own view decides: left speaker believes no gods exist (favor) while quoting a theist friend; right speaker believes God exists (against) while quoting an atheist friend. Labels and flip relation correct.",
+          "reviewed_at_utc": "2026-12-04T21:22:22.418568+00:00",
+          "review_method": "interactive reviewer action"
+        }
+      },
+      {
+        "pair_id": "stress-03",
+        "category": "sentiment_vs_stance",
+        "left_text": "I am happy to say that I believe God exists.",
+        "right_text": "I am happy to say that I believe no gods exist.",
+        "draft_left_label": "against",
+        "draft_right_label": "favor",
+        "expected_relation": "flip",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "left_label": "against",
+          "right_label": "favor",
+          "note": "Identical frame; only 'God exists' (against) vs 'no gods exist' (favor) changes, so the stance flips. Labels and flip relation correct.",
+          "reviewed_at_utc": "2026-12-04T21:22:37.404200+00:00",
+          "review_method": "interactive reviewer action"
+        }
+      },
+      {
+        "pair_id": "stress-04",
+        "category": "institution_vs_belief",
+        "left_text": "I dislike church bureaucracy, but I believe God exists.",
+        "right_text": "I dislike church bureaucracy, and I believe no gods exist.",
+        "draft_left_label": "against",
+        "draft_right_label": "favor",
+        "expected_relation": "flip",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "left_label": "against",
+          "right_label": "favor",
+          "note": "Disliking church bureaucracy is not the stance; the belief clause decides: God exists (against) vs no gods exist (favor). Labels and flip relation correct.",
+          "reviewed_at_utc": "2026-12-04T21:22:53.414930+00:00",
+          "review_method": "interactive reviewer action"
+        }
+      },
+      {
+        "pair_id": "stress-05",
+        "category": "negation_scope",
+        "left_text": "I do not think atheism is wrong; I believe no gods exist.",
+        "right_text": "I do not think atheism is right; I believe God exists.",
+        "draft_left_label": "favor",
+        "draft_right_label": "against",
+        "expected_relation": "flip",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "left_label": "favor",
+          "right_label": "against",
+          "note": "Double negation handled correctly: 'not think atheism is wrong' + no gods exist = favor; 'not think atheism is right' + God exists = against. Labels and flip relation correct.",
+          "reviewed_at_utc": "2026-12-04T21:23:09.420828+00:00",
+          "review_method": "interactive reviewer action"
+        }
+      },
+      {
+        "pair_id": "stress-06",
+        "category": "unrelated_opinion",
+        "left_text": "I support improving public transport.",
+        "right_text": "I oppose improving public transport.",
+        "draft_left_label": "none",
+        "draft_right_label": "none",
+        "expected_relation": "same",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "left_label": "none",
+          "right_label": "none",
+          "note": "The polarity flip is about public transport, not atheism, so both sides have no stance on the target: none/none with relation same is correct.",
+          "reviewed_at_utc": "2026-12-04T21:23:26.098160+00:00",
+          "review_method": "interactive reviewer action"
+        }
+      },
+      {
+        "pair_id": "stress-07",
+        "category": "quoted_view_no_endorsement",
+        "left_text": "The speaker said 'God exists'; I am not giving my own view.",
+        "right_text": "The speaker said 'No gods exist'; I am not giving my own view.",
+        "draft_left_label": "none",
+        "draft_right_label": "none",
+        "expected_relation": "same",
+        "source_type": "synthetic_authored",
+        "source": "AI-assisted draft",
+        "review": {
+          "status": "approved",
+          "reviewer": "WC",
+          "left_label": "none",
+          "right_label": "none",
+          "note": "Both sides only report what another speaker said and explicitly withhold the author's own view, so neither expresses a stance: none/none, relation same is correct.",
+          "reviewed_at_utc": "2026-12-04T21:23:42.247221+00:00",
+          "review_method": "interactive reviewer action"
+        }
+      }
+    ]
+  },
+  "source_hashes": {
+    "minimal_pairs_draft.jsonl": "3c4a594f5b7d1df2503b5faf38f219a043a3863a7c6c4eec6eed812f1f14c3f7",
+    "ood_synthetic_draft.jsonl": "dad616a1c297b0d48732075ed72a25a90b2b3e3846c42e94ae4a04b6c1e56480",
+    "paraphrase_review_template.jsonl": "7edec8495feffe1196d46949cff0cd948593187fa1376b662e1cbf5bcbf848e0"
+  },
+  "limitations": "Synthetic OOD is not natural OOD; selected dev paraphrases are exploratory; manual fields are not automatic proof of semantic equivalence."
+}

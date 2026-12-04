@@ -1,0 +1,42 @@
+{
+  "n": 9,
+  "invalid_outputs": 0,
+  "invalid_rate": 0.0,
+  "accuracy": 0.3333333333333333,
+  "macro_f1": 0.16666666666666666,
+  "stance_f1": 0.0,
+  "class_report": {
+    "none": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "against": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "favor": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "accuracy": 0.3333333333333333,
+    "macro avg": {
+      "precision": 0.1111111111111111,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.16666666666666666,
+      "support": 9.0
+    },
+    "weighted avg": {
+      "precision": 0.1111111111111111,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.16666666666666666,
+      "support": 9.0
+    }
+  },
+  "inference_seconds": 53.88053490000311
+}

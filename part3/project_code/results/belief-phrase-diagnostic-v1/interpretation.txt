@@ -1,0 +1,10 @@
+Explicit belief-phrase diagnostic, 2026-12-04
+Nine synthetic sanity-check cases only. No real dev run and no LoRA.
+Candidate continuations: no expressed stance / believes in gods / does not believe in gods.
+Primary summed log-probability: accuracy 4/9, macro-F1 0.3452. Favor recall 1/3; none recall 0/3.
+Mean token log-probability: accuracy 0.3333, macro-F1 0.2738.
+Candidate token lengths: {'none': 3, 'against': 4, 'favor': 5}.
+
+Conclusion: explicit wording does not reliably solve the simple sanity check. Neither score rule should be selected using these nine cases as an independent benchmark. Changing output phrases is a task-semantics intervention; a person's religious belief is not a universal substitute for annotated stance, especially for quotations, criticism of institutions, or ambiguous tweets. This experiment diagnoses a limited proxy and does not justify relabeling the dataset.
+
+Retain negative results. Further repetitive prompt tuning on this small model has diminishing diagnostic value. A model comparison with fixed settings is a cleaner next experiment; weighted training remains a separate future option.

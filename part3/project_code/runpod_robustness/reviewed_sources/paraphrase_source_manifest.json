@@ -1,0 +1,156 @@
+{
+  "selection_seed": 20261204,
+  "source": "Previously inspected seed0/fold0 dev, exploratory",
+  "records": [
+    {
+      "original_sample_id": "train:358",
+      "original_text": "@user @user Yeah, well, he wasn't a fan of gay marriage a few years ago, so let's just see how this goes, ok? #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:342",
+      "original_text": "74 aspiring #warriors joined us for a chat on morals. The #SCOTUSMarriage decision featured heavily in this topic. #LoveWins #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:150",
+      "original_text": "How to be a Happy CAMPER? Competency Autonomy Mastery Purpose Engagement Relationships create well being/meaning #100AEUAssembly #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:226",
+      "original_text": "Remeber...the difference between stumbling blocks and stepping stones...is how you use them. #servantleader #leadership  #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:76",
+      "original_text": "In other news, this week FoxNews lost half its viewers due to heart attacks. Well, at least they have Obamacare.    #UniteBIue #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:263",
+      "original_text": "One of my favorite quotes of all-time! \"Change your thoughts and you change your world\" ~ Norman Vincent Peale #Positivity! #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:178",
+      "original_text": "You better go get my ball.... #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:376",
+      "original_text": "I stand for: #equality #fairness #HumanRights #logic #rational thought #freedom #freedomofspeech   I care  I am an #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:449",
+      "original_text": "It looks like very soon homosexuality will only be illegal in Islamic states. #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:440",
+      "original_text": "I'm so proud of the U.S. Let's keep the momentum going and make more progress for all. #LoveWins #SemST",
+      "original_label": "none"
+    },
+    {
+      "original_sample_id": "train:220",
+      "original_text": "#God, because you hold us close, give us the courage to let go when we need to. #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:104",
+      "original_text": "It's not the donkey or the elephant, it's the Lamb! Only the Lamb that was slain and resurrected can save America. Behold the Lamb! #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:146",
+      "original_text": "But I am like a green olive tree in the house of God; I will trust in the mercy of God forever and ever -Ps. 52:8 #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:98",
+      "original_text": "And stay in your houses and do not display yourselves like that of the times of ignorance.\" [Quran 33:33].#islam #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:258",
+      "original_text": "1 Corinthians 13:13 \"So now faith, hope, and love abide, these three;  but the greatest of these is love.\" #God #Love #Hope #Bible #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:380",
+      "original_text": "@user There is no such word as impossible if you are walking with the King of Glory. #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:252",
+      "original_text": "#Life is a STATION not a DESTINATION #islam #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:299",
+      "original_text": "@user #ShameOnYou for putting politicians and physicians above #ParentalRights and #SB277 #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:460",
+      "original_text": "If children weren't religiously indoctrinated before reaching the age of reason, we'd be living in a completely different world #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:55",
+      "original_text": "@user says in #PK tht fasting in the name of God is a superstition, but he is fasting during Ramadan and is in Mecca. #SemST",
+      "original_label": "against"
+    },
+    {
+      "original_sample_id": "train:193",
+      "original_text": "I am against religion because it teaches us to be satisfied with not understanding the world. - @user #SemST",
+      "original_label": "favor"
+    },
+    {
+      "original_sample_id": "train:387",
+      "original_text": "I'll be answering questions today on reddit (r/atheism) for #AskanAtheistDay 2-5pm EST! #AMA #SemST",
+      "original_label": "favor"
+    },
+    {
+      "original_sample_id": "train:78",
+      "original_text": "You'd be blind not to see that this amazing moment in time is not being celebrated by religious zealots. #LoveWins #SemST",
+      "original_label": "favor"
+    },
+    {
+      "original_sample_id": "train:326",
+      "original_text": "@user How do you feel now you evil, hompohobic, hypocritical, lying bunch of lunatics? YOU LOST. GOD LOST. LOVE WON. #SemST",
+      "original_label": "favor"
+    },
+    {
+      "original_sample_id": "train:52",
+      "original_text": "@user @user #Imagine no religion. There's no God. Loving one another unconditionally is what matters. WTG USA! #LoveWins #SemST",
+      "original_label": "favor"
+    },
+    {
+      "original_sample_id": "train:330",
+      "original_text": "If God = Miraculous And Miracles = Impossible Then God = Impossible #logic #reason #science #RT #SemST",
+      "original_label": "favor"
+    },
+    {
+      "original_sample_id": "train:446",
+      "original_text": "god of the gaps is not evidence #next #SemST",
+      "original_label": "favor"
+    },
+    {
+      "original_sample_id": "train:225",
+      "original_text": "@user When r u going to stand up against the stupidity of faith; belief w/o evidence? #FuckReligion #FuckJesus #SemST",
+      "original_label": "favor"
+    },
+    {
+      "original_sample_id": "train:63",
+      "original_text": "I know why he has to do it. Given the audience and the events. But the God talk in President Obama's speech jars with me. A lot. #SemST",
+      "original_label": "favor"
+    },
+    {
+      "original_sample_id": "train:167",
+      "original_text": "@user I can see why it's deleted lol #LoveWins #reasonoverreligion #SemST",
+      "original_label": "favor"
+    }
+  ]
+}

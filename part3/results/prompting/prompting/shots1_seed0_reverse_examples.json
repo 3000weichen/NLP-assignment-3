@@ -1,0 +1,17 @@
+[
+  {
+    "sample_id": "train:67",
+    "text": "@user if u discriminate based on ur religion, be ready to be discriminated against for having that religion. @user #SemST",
+    "label": 2
+  },
+  {
+    "sample_id": "train:6",
+    "text": "God is so good! All the praises go up to Him! #SemST",
+    "label": 1
+  },
+  {
+    "sample_id": "train:194",
+    "text": "What happened to this world! Attacks in France, Tunisia and Kuwait Kill Dozens!! Is this what you do in Ramadan!!!!? #shameless #SemST",
+    "label": 0
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+  "torch": "2.9.0+cu128",
+  "transformers": "5.25.1",
+  "peft": "0.22.0",
+  "dtype": "float32",
+  "tf32": false,
+  "phase": "all"
+}

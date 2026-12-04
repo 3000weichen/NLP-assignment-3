@@ -1,0 +1,11 @@
+{
+  "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+  "torch": "2.9.0+cu128",
+  "transformers": "5.25.1",
+  "peft": "0.22.0",
+  "dtype": "float32",
+  "tf32": false,
+  "USE_HUB_KERNELS": "NO",
+  "checkpoint_selection": "fixed final epoch3",
+  "ordinary_loss_only": true
+}

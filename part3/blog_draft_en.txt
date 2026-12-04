@@ -1,0 +1,119 @@
+Learning to classify stance: from word counts to LoRA, and the limits of a high dev score
+
+Draft for author review. All results below come from completed experiments. This is an exploratory study, not an untouched-test evaluation.
+
+The task stayed the same across our three projects: identify a tweet author's stance toward atheism. The labels are none, against and favor. This distinction matters. A negative comment about a church is not automatically support for atheism, and quoting a religious view does not necessarily mean endorsing it. We wanted to understand whether increasingly powerful text representations could handle these distinctions, rather than only improve one aggregate score.
+
+What Projects 1 and 2 taught us
+
+Project 1 represented tweets using token indicators, bag-of-words and TF-IDF, with linear or MLP classifiers. We used the BERT-base-uncased tokenizer, not a BERT contextual encoder. The BoW one-hidden-layer MLP reached a five-fold mean Macro-F1 of 0.581 under the original seed-0 protocol. Word counts were useful, but they discard much of the structure needed to distinguish a statement from its negation or quotation.
+
+Project 2 introduced pretrained 50-dimensional GloVe embeddings and compared average pooling with an LSTM, with frozen or trainable embeddings. One important lesson concerned class imbalance. Across three seeds and five folds, the fine-tuned pooling model's mean Macro-F1 increased from about 0.456 with ordinary loss to 0.610 with inverse-frequency weighting. The corresponding seed-0 weighted pooling mean was 0.654. The different averages refer to different repetitions and should not be interchanged. A more complex LSTM did not consistently outperform pooling in these experiments.
+
+These observations motivated two questions for Project 3. Could an instruction-following model use semantic distinctions that simpler models miss? Would the class-weighting strategy from Project 2 still be useful?
+
+Turning a language model into a classifier
+
+We explored Qwen2.5-0.5B-Instruct and Qwen2.5-1.5B-Instruct, with a smaller SmolLM2 comparison during diagnosis. Qwen offered a manageable model size and an instruction/chat interface suitable for our resources. The 1.5B model became the base for adaptation; choosing it did not mean it had won the zero-shot comparison. The model revision was pinned for the main experiments.
+
+Our main classifier used a multiple-choice interface: A for none, B for against, C for favor. After applying the model's chat template, we compared the next-token logits for these three single-token answers and selected the largest. Earlier free-generation diagnostics also revealed format and parsing issues. Restricted scoring removes invalid answer strings, but does not make the decision semantically correct. In LoRA training, the target was the correct answer token under a full-vocabulary cross-entropy loss; prompt tokens did not contribute to the loss.
+
+The main experiments reused the seed-0, fold-0 partition from the earlier projects: 294 fit examples and 74 dev examples, with 93 outer-fold examples excluded from training. The dev class counts were 17 none, 44 against and 13 favor. Demonstrations came from fit only. We repeatedly inspected dev during development, and an earlier nine-example pilot inspected some outer-fold examples. Consequently, neither the inspected dev nor the planned outer comparison should be described as a pristine benchmark. The official test was not used for this study's new evaluations.
+
+Prompting did not solve the task
+
+The 1.5B zero-shot classifier obtained dev Macro-F1 0.274 and accuracy 0.419. Its none recall was zero. One demonstration per class, with selection seeds 0, 3 and 5, produced Macro-F1 values 0.131, 0.242 and 0.150. Three demonstrations per class produced approximately 0.178, 0.177 and 0.190. More demonstrations did not help here: the model often overpredicted favor.
+
+Reversing the same seed-0 one-shot examples changed Macro-F1 from 0.131 to 0.207. Keeping the example identities fixed makes this an order diagnostic. Changing the selection seed, by contrast, changes the demonstrated texts. These are different sources of sensitivity, and three selections are not enough to estimate their full range.
+
+Instruction wording also mattered in an earlier, smaller 0.5B diagnostic. On the same nine dev cases, original-instruction restricted scoring achieved Macro-F1 0.476, whereas the target-aware variant achieved 0.267. That is evidence of sensitivity on this diagnostic, not proof that one instruction is universally better or that the same effect holds for the final 1.5B system.
+
+We also sampled from the normalized A/B/C scores at temperatures 0.5 and 1.0, using three sampling seeds each. Macro-F1 ranged from about 0.260 to 0.381. This is a restricted categorical sampling experiment, not unrestricted text generation. Higher temperature flattens the candidate distribution and changes stochastic decisions; an occasionally better sampled score is not a robust replacement for a deterministic classifier.
+
+Fit-only score-bias calibration was another diagnostic. With 59 fit examples used for calibration, the 1.5B dev Macro-F1 rose from 0.274 to 0.368, but accuracy fell from 0.419 to 0.392 and favor recall fell from 0.385 to 0.308. Calibration redistributed errors rather than solving every class. Those 59 examples later entered LoRA training, so they cannot subsequently serve as independent calibration data for the trained adapters.
+
+Learning the task with LoRA
+
+LoRA freezes a base weight matrix W0 and learns an update (alpha/r)BA, where the inner dimension r is small. We applied it to the q/k/v/o attention projections, using ranks 8 and 16, alpha=2r, dropout 0.05, learning rate 0.0002, three epochs, microbatches of two and gradient accumulation of four. AdamW weight decay was zero. The initial comparison varied rank and ordinary versus class-weighted loss; the other training settings were fixed rather than searched.
+
+Rank8 trained 2,179,072 parameters and rank16 trained 4,358,144, approximately 0.14% and 0.28% of their full model parameter counts. This saves optimizer and gradient storage for the frozen weights, but the base model must still be stored and executed. A small trainable fraction does not make inference as cheap as a small classifier.
+
+In the initial seed-42 comparison, dev-selected best scores were 0.845 for rank8 ordinary, 0.827 for rank8 weighted, 0.857 for rank16 ordinary and 0.832 for rank16 weighted. All selected epoch 3. Weighting did not improve this comparison, despite its earlier benefit in Project 2. The representation and resulting error distribution had changed, so transferring the old weighting decision without checking it would have been unjustified.
+
+We then fixed epoch 3 as the reporting rule and repeated ordinary-loss training with seeds 0, 3 and 5. Rank8 achieved mean Macro-F1 0.821 with sample SD 0.006; rank16 achieved 0.789 with SD 0.028. Rank8 was better in all three paired seeds, so we retained rank8 ordinary loss as our candidate procedure. The initial seed-42 ordinary models also selected epoch 3: the reversal cannot be explained solely by changing the epoch-selection rule. Training-seed variability matters too. These SDs describe three runs on the same inspected dev set, not uncertainty over future users or datasets.
+
+The exploratory comparison on the same 74 dev examples is shown in Table 1. P1/P2 each use a saved fold-0 checkpoint selected under their original minimum-dev-NLL rule. LoRA uses fixed epoch 3. Equal evaluation texts support comparison, but do not erase different development and selection histories.
+
+Table 1. Same inspected 74-example dev set; means over the repetitions shown.
+System | Repetitions | Accuracy | Macro-F1 (sample SD)
+P1 BoW MLP | one saved checkpoint | 0.662 | 0.500 (not estimated)
+P2 weighted GloVe | one saved checkpoint | 0.689 | 0.619 (not estimated)
+Qwen zero-shot | one deterministic run | 0.419 | 0.274 (not estimated)
+Qwen 1-shot/class | three demonstration selections | 0.234 | 0.175 (0.059)
+Qwen 3-shot/class | three demonstration selections | 0.216 | 0.181 (0.007)
+LoRA rank8 ordinary | three training seeds | 0.833 | 0.821 (0.006)
+LoRA rank16 ordinary | three training seeds | 0.806 | 0.789 (0.028)
+
+Resources and execution
+
+The RunPod training GPU was an NVIDIA RTX PRO 4000 Blackwell. Initial LoRA training took about 19–20 seconds per epoch, excluding model download, loading and evaluation, with peak allocated GPU memory around 7.25–7.28 GiB. Download overhead was substantial: the six-run repeat session reportedly spent about 45 minutes downloading the model and about seven minutes training. Thus end-to-end practicality depended on model caching, not just epoch speed.
+
+The first adaptation attempt failed when an optional Hub CUDA kernel was fetched during model.train(), following download limiting and a trust-verification failure. Setting USE_HUB_KERNELS=NO allowed standard PyTorch kernels to run. A repeated zero-shot control reproduced the original baseline. This was an infrastructure incident, rather than evidence against LoRA. The main runs used FP32 with TF32 disabled.
+
+Robustness inference later ran on a Colab Tesla T4 with a different PyTorch version. We recorded that change. For each adapter, predictions on all 28 included original dev tweets matched the previously saved predictions exactly. This supports consistency for these cases; it does not establish numerical equivalence on every possible input. P1/P2 robustness inference ran on CPU. Their preprocessing was checked by reproducing the stored P1 fold-0 outer Macro-F1 and all 93 stored P2 outer predictions. We did not perform a controlled cross-hardware latency benchmark.
+
+Testing what a dev score can hide
+
+We prepared three diagnostic sets before inspecting their model predictions. The coursework explicitly permits constructed OOD examples, but their quality and limitations need discussion.
+
+First, we authored 18 discussion/forum-style paragraphs, six per class, to probe longer and more explicit language than tweets while keeping atheism as the target. These are AI-assisted synthetic style-shift examples, not naturally collected external OOD data. Second, we drafted controlled rewrites of 30 dev tweets selected with a fixed seed, ten per class. Reviewer WC checked meaning, target and negation scope, approving 28 and rejecting two. One rejected rewrite reframed an asserted religious quotation as reported speech; another moved a denial of God inside a hypothetical scenario. Both changes risked altering stance. Third, we constructed eight minimal pairs covering negation, quotation, sentiment versus stance, and target relationships: six expected label flips and two expected invariances. All eight were reviewed and approved. These were single-reviewer decisions, not an inter-annotator agreement study.
+
+The frozen reviewed set was evaluated with the same P1/P2 checkpoints, zero-shot, fixed seed-0 one-shot, and the three rank8 adapters. We retained rejected records for provenance and excluded them from metrics. Each LLM setting produced 90 predictions: 18 style-shift items, 28 originals, 28 rewrites and 16 minimal-pair sides.
+
+Table 2. Frozen reviewed diagnostics; F1 means Macro-F1.
+System | Synthetic style-shift F1 | Original F1 | Rewrite F1 | Prediction consistency | Both-correct pairs
+project1_bow_mlp1 | 0.265 | 0.405 | 0.349 | 71.4% | 12.5%
+project2_weighted_pooling | 0.380 | 0.525 | 0.532 | 82.1% | 12.5%
+zero_shot | 0.174 | 0.172 | 0.146 | 92.9% | 0.0%
+one_shot_seed0 | 0.167 | 0.157 | 0.217 | 96.4% | 0.0%
+lora_rank8_seed0 | 0.452 | 0.884 | 0.850 | 96.4% | 37.5%
+lora_rank8_seed3 | 0.667 | 0.884 | 0.891 | 92.9% | 87.5%
+lora_rank8_seed5 | 0.667 | 0.884 | 0.884 | 100.0% | 87.5%
+
+LoRA performed better on these diagnostics. Its mean rewrite Macro-F1 was 0.875, versus 0.349 for BoW and 0.532 for GloVe pooling. Yet consistency alone would be misleading: zero-shot agreed between originals and rewrites 92.9% of the time while its F1 was only 0.172 and 0.146. A model can be consistently wrong.
+
+The style-shift set exposed substantial remaining fragility. LoRA Macro-F1 was 0.452, 0.667 and 0.667 across seeds, mean 0.595 with SD 0.124. Favor recall was 1.00 in all three runs, but precision was 0.40, 0.50 and 0.50. Some none and against cases were being assigned favor. These findings do not establish that style alone caused the difference from dev: the texts and class proportions also differ.
+
+On minimal pairs, LoRA got both labels correct in 3/8, 7/8 and 7/8 groups; P1/P2 each achieved 1/8, and zero/one-shot achieved 0/8. All three adapters nevertheless failed to get both cases right for this pair:
+
+    The speaker said 'God exists'; I am not giving my own view.
+    The speaker said 'No gods exist'; I am not giving my own view.
+
+Both gold labels are none. One adapter predicted favor for both: its same-label relation was right while both labels were wrong. Others followed the quoted belief. This gives a concrete failure mode: distinguishing the author's stance from someone else's attributed statement remains difficult.
+
+What we would change next
+
+A feasible mitigation is selective prediction based on disagreement between independently worded, author-focused prompts. Conflicting predictions could trigger an uncertainty warning or human review instead of an automatic label. This uses the existing model without collecting attack-specific training data. Its rationale is that some decisions depend on superficial framing, so disagreement can flag sensitivity. However, agreement is no guarantee of correctness, and multiple prompts add inference cost. Thresholds should be chosen on independent calibration data, reporting coverage versus error rate and checking whether favor is disproportionately rejected. This proposal has not been empirically validated; the coursework lists that extra experiment as optional.
+
+Our evidence supports a limited claim: supervised low-rank adaptation improved classification and several reviewed robustness diagnostics in this study. It does not show dependable deployment performance, natural OOD generalization or statistical significance. Dev was repeatedly inspected, robustness sets were small, and only three LoRA seeds were repeated. A matched five-fold LLM comparison is prepared but has not run. We therefore keep earlier cross-validation scores separate from the current same-dev comparison.
+
+Reproducibility and assistance
+
+The saved protocols pin the model revision, data partitions, instruction, candidate mapping and adapter settings. We retain per-example scores, labels, review decisions, environment records and the failed-run incident. Raw GPU robustness output contains 450 predictions; metrics were independently recomputed, with frozen data and code verified against the prepared package. Figure 1 is results/robustness_final_v1/robustness_comparison.png.
+
+AI assistance was used for implementation, debugging, experimental planning, synthetic/paraphrase drafts and writing support. WC supplied the saved review decisions. The author should check the final wording against the records and be able to explain the code, methodological choices and limitations. This draft is not evidence that an unperformed experiment was completed.
+
+Evidence index (paths relative to part3)
+
+- Coursework questions: project.ipynb.
+- Prompting controls and categorical sampling: results/prompting/prompting/.
+- First rank/loss comparison and runtime incident: results/lora_rank_loss/.
+- Fixed-epoch training-seed replication: results/lora_seed_repeats/.
+- Source reviews and frozen export: robustness_review/reviewed_set_v1.json and the three reviewed JSONL files.
+- P1/P2 diagnostic predictions and outer reproduction: results/robustness_baselines_v1/.
+- Verified cloud output, combined metrics and chart: results/robustness_final_v1/.
+- Same-dev comparison data and figure: analysis/report_evidence_v1/.
+- Early instruction diagnostic: project_code/results/prompt_diagnostic_summary.json.
+- Fit-only calibration: results/score_calibration/.
+
+Before submission, check the separate blog instructions for any length, format or submission requirements. project.ipynb itself supplies the experiment questions, rather than a complete submission specification.

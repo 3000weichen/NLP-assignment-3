@@ -1,0 +1,10 @@
+{
+  "baseline_results.json": "7b10aaab74f799b18a4d76f34294c38230a5dd4e431a1fa6c8c88a184773bdad",
+  "protocol.json": "4c87a406795263c8d50bd55f7902de9a94fd59fd187f5341a84581ab0fdcff47",
+  "README.txt": "536ad3865219b2ded7fe5e56b947a31ccfcbd69696c858f96961c3ab9e0f36ba",
+  "requirements-runtime.txt": "a6a0aefaadecd9126b64c1c56292768cd4e7a89751cf90a9343cf8452ae1ca9f",
+  "run.sh": "d248f8199962f788aec5c0f884695f5c07b22625b678f2002de6ff5116b4409c",
+  "run_outer.py": "8024c805d333ee6506cf709275e9767b4b25b2cf67fc1032893bea13c270899f",
+  "training_core.py": "7f6dfc596dc7e5656e003202c9b3d406d7712d80f5f0453c773a0bbb994ec8ff",
+  "validation.json": "afc202b5b125683fca2a4950fe6a1074cb30054c3dba5c27df800544dd671e0c"
+}

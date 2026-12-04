@@ -1,0 +1,47 @@
+[
+  {
+    "run": "dev-diagnostic-greedy-original-rp1-v4",
+    "n": 9,
+    "accuracy": 0.5555555555555556,
+    "macro_f1": 0.4761904761904761,
+    "invalid_outputs": 0,
+    "prediction_counts": {
+      "2": 1,
+      "0": 4,
+      "1": 4
+    }
+  },
+  {
+    "run": "dev-diagnostic-greedy-target-aware-v3",
+    "n": 9,
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.16666666666666666,
+    "invalid_outputs": 0,
+    "prediction_counts": {
+      "0": 9
+    }
+  },
+  {
+    "run": "dev-diagnostic-score-original-v3",
+    "n": 9,
+    "accuracy": 0.5555555555555556,
+    "macro_f1": 0.4761904761904761,
+    "invalid_outputs": 0,
+    "prediction_counts": {
+      "2": 1,
+      "0": 4,
+      "1": 4
+    }
+  },
+  {
+    "run": "dev-diagnostic-score-target-aware-v3",
+    "n": 9,
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.26666666666666666,
+    "invalid_outputs": 0,
+    "prediction_counts": {
+      "1": 2,
+      "0": 7
+    }
+  }
+]

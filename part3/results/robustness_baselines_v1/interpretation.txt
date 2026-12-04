@@ -1,0 +1,12 @@
+Frozen reviewed diagnostics: existing Project1/2 seed0 fold0 checkpoints.
+No retraining. The LLM robustness run is still pending.
+
+System | synthetic OOD Macro-F1 | original Macro-F1 | rewrite Macro-F1 | consistency | both-correct pairs
+project1_bow_mlp1 | 0.2652 | 0.4053 | 0.3494 | 0.7143 | 0.1250
+project2_weighted_pooling | 0.3796 | 0.5250 | 0.5323 | 0.8214 | 0.1250
+
+Synthetic OOD is a constructed 18-case style-shift diagnostic, not natural distribution evidence.
+Paraphrases are 28 previously inspected dev items. Seeds/folds and sample sizes limit generalization.
+P1 outer fold0 Macro-F1 reproduced; P2 all 93 stored outer predictions reproduced exactly.
+Correct-to-wrong fraction originally correct: P1 4/13, P2 2/15.
+Class labels: none / against atheism / favor atheism.

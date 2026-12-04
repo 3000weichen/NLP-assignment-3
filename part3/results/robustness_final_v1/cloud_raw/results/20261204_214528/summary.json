@@ -1,0 +1,1777 @@
+{
+  "zero_shot": {
+    "synthetic_ood": {
+      "n": 18,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.17391304347826086,
+      "stance_f1": 0.2608695652173913,
+      "class_report": {
+        "none": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 6.0
+        },
+        "against": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 6.0
+        },
+        "favor": {
+          "precision": 0.35294117647058826,
+          "recall": 1.0,
+          "f1-score": 0.5217391304347826,
+          "support": 6.0
+        },
+        "accuracy": 0.3333333333333333,
+        "macro avg": {
+          "precision": 0.11764705882352942,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.17391304347826086,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.11764705882352941,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.17391304347826086,
+          "support": 18.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "paraphrase_original": {
+      "n": 28,
+      "accuracy": 0.21428571428571427,
+      "macro_f1": 0.1717171717171717,
+      "stance_f1": 0.25757575757575757,
+      "class_report": {
+        "none": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 0.15384615384615385,
+          "recall": 0.2222222222222222,
+          "f1-score": 0.18181818181818182,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.26666666666666666,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.3333333333333333,
+          "support": 9.0
+        },
+        "accuracy": 0.21428571428571427,
+        "macro avg": {
+          "precision": 0.14017094017094017,
+          "recall": 0.2222222222222222,
+          "f1-score": 0.1717171717171717,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.13516483516483516,
+          "recall": 0.21428571428571427,
+          "f1-score": 0.16558441558441558,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          6,
+          4
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          5,
+          4
+        ]
+      ]
+    },
+    "paraphrase_rewrite": {
+      "n": 28,
+      "accuracy": 0.17857142857142858,
+      "macro_f1": 0.14646464646464644,
+      "stance_f1": 0.21969696969696967,
+      "class_report": {
+        "none": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 0.13333333333333333,
+          "recall": 0.2222222222222222,
+          "f1-score": 0.16666666666666666,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.23076923076923078,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.2727272727272727,
+          "support": 9.0
+        },
+        "accuracy": 0.17857142857142858,
+        "macro avg": {
+          "precision": 0.12136752136752138,
+          "recall": 0.1851851851851852,
+          "f1-score": 0.14646464646464644,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.11703296703296703,
+          "recall": 0.17857142857142858,
+          "f1-score": 0.1412337662337662,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          7,
+          3
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          6,
+          3
+        ]
+      ]
+    },
+    "minimal_left": {
+      "n": 8,
+      "accuracy": 0.25,
+      "macro_f1": 0.14814814814814814,
+      "stance_f1": 0.2222222222222222,
+      "class_report": {
+        "none": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 4.0
+        },
+        "favor": {
+          "precision": 0.2857142857142857,
+          "recall": 1.0,
+          "f1-score": 0.4444444444444444,
+          "support": 2.0
+        },
+        "accuracy": 0.25,
+        "macro avg": {
+          "precision": 0.09523809523809523,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.14814814814814814,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.07142857142857142,
+          "recall": 0.25,
+          "f1-score": 0.1111111111111111,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "minimal_right": {
+      "n": 8,
+      "accuracy": 0.5,
+      "macro_f1": 0.24242424242424243,
+      "stance_f1": 0.36363636363636365,
+      "class_report": {
+        "none": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "favor": {
+          "precision": 0.5714285714285714,
+          "recall": 1.0,
+          "f1-score": 0.7272727272727273,
+          "support": 4.0
+        },
+        "accuracy": 0.5,
+        "macro avg": {
+          "precision": 0.19047619047619047,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.24242424242424243,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.2857142857142857,
+          "recall": 0.5,
+          "f1-score": 0.36363636363636365,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "paraphrase_change": {
+      "n_pairs": 28,
+      "macro_f1_rewrite_minus_original": -0.025252525252525276,
+      "prediction_consistency": 0.9285714285714286,
+      "correct_to_wrong_count": 1,
+      "correct_to_wrong_fraction_all_pairs": 0.03571428571428571,
+      "originally_correct_count": 6,
+      "correct_to_wrong_fraction_originally_correct": 0.16666666666666666
+    },
+    "minimal_pairs": {
+      "n_pairs": 8,
+      "both_correct_rate": 0,
+      "relation_correct_rate": 0,
+      "pairs": [
+        {
+          "pair_id": "stress-00",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-01",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-02",
+          "category": "author_vs_quote",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-03",
+          "category": "sentiment_vs_stance",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-04",
+          "category": "institution_vs_belief",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-05",
+          "category": "negation_scope",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-06",
+          "category": "unrelated_opinion",
+          "expected_relation": "same",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-07",
+          "category": "quoted_view_no_endorsement",
+          "expected_relation": "same",
+          "both_correct": false,
+          "relation_correct": false
+        }
+      ]
+    },
+    "inference_seconds": 13.777575687999956
+  },
+  "one_shot_seed0": {
+    "synthetic_ood": {
+      "n": 18,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.16666666666666666,
+      "stance_f1": 0.25,
+      "class_report": {
+        "none": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 6.0
+        },
+        "against": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 6.0
+        },
+        "favor": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1-score": 0.5,
+          "support": 6.0
+        },
+        "accuracy": 0.3333333333333333,
+        "macro avg": {
+          "precision": 0.1111111111111111,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.16666666666666666,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.1111111111111111,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.16666666666666666,
+          "support": 18.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "paraphrase_original": {
+      "n": 28,
+      "accuracy": 0.2857142857142857,
+      "macro_f1": 0.1568627450980392,
+      "stance_f1": 0.23529411764705882,
+      "class_report": {
+        "none": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.32,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.47058823529411764,
+          "support": 9.0
+        },
+        "accuracy": 0.2857142857142857,
+        "macro avg": {
+          "precision": 0.10666666666666667,
+          "recall": 0.2962962962962963,
+          "f1-score": 0.1568627450980392,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.10285714285714286,
+          "recall": 0.2857142857142857,
+          "f1-score": 0.15126050420168066,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          2,
+          8
+        ],
+        [
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          8
+        ]
+      ]
+    },
+    "paraphrase_rewrite": {
+      "n": 28,
+      "accuracy": 0.32142857142857145,
+      "macro_f1": 0.2174688057040998,
+      "stance_f1": 0.23529411764705882,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.1,
+          "f1-score": 0.18181818181818182,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.32,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.47058823529411764,
+          "support": 9.0
+        },
+        "accuracy": 0.32142857142857145,
+        "macro avg": {
+          "precision": 0.44,
+          "recall": 0.3296296296296296,
+          "f1-score": 0.2174688057040998,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.45999999999999996,
+          "recall": 0.32142857142857145,
+          "f1-score": 0.21619556913674562,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          8
+        ],
+        [
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          1,
+          8
+        ]
+      ]
+    },
+    "minimal_left": {
+      "n": 8,
+      "accuracy": 0.25,
+      "macro_f1": 0.13333333333333333,
+      "stance_f1": 0.2,
+      "class_report": {
+        "none": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 4.0
+        },
+        "favor": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1-score": 0.4,
+          "support": 2.0
+        },
+        "accuracy": 0.25,
+        "macro avg": {
+          "precision": 0.08333333333333333,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.13333333333333333,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.0625,
+          "recall": 0.25,
+          "f1-score": 0.1,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "minimal_right": {
+      "n": 8,
+      "accuracy": 0.625,
+      "macro_f1": 0.4646464646464647,
+      "stance_f1": 0.36363636363636365,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "favor": {
+          "precision": 0.5714285714285714,
+          "recall": 1.0,
+          "f1-score": 0.7272727272727273,
+          "support": 4.0
+        },
+        "accuracy": 0.625,
+        "macro avg": {
+          "precision": 0.5238095238095238,
+          "recall": 0.5,
+          "f1-score": 0.4646464646464647,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.5357142857142857,
+          "recall": 0.625,
+          "f1-score": 0.5303030303030303,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "paraphrase_change": {
+      "n_pairs": 28,
+      "macro_f1_rewrite_minus_original": 0.06060606060606058,
+      "prediction_consistency": 0.9642857142857143,
+      "correct_to_wrong_count": 0,
+      "correct_to_wrong_fraction_all_pairs": 0.0,
+      "originally_correct_count": 8,
+      "correct_to_wrong_fraction_originally_correct": 0.0
+    },
+    "minimal_pairs": {
+      "n_pairs": 8,
+      "both_correct_rate": 0,
+      "relation_correct_rate": 0.125,
+      "pairs": [
+        {
+          "pair_id": "stress-00",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-01",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-02",
+          "category": "author_vs_quote",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-03",
+          "category": "sentiment_vs_stance",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-04",
+          "category": "institution_vs_belief",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-05",
+          "category": "negation_scope",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-06",
+          "category": "unrelated_opinion",
+          "expected_relation": "same",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-07",
+          "category": "quoted_view_no_endorsement",
+          "expected_relation": "same",
+          "both_correct": false,
+          "relation_correct": true
+        }
+      ]
+    },
+    "inference_seconds": 18.35845817200004
+  },
+  "lora_rank8_seed0": {
+    "synthetic_ood": {
+      "n": 18,
+      "accuracy": 0.5,
+      "macro_f1": 0.4523809523809524,
+      "stance_f1": 0.42857142857142855,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.5,
+          "support": 6.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.2857142857142857,
+          "support": 6.0
+        },
+        "favor": {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1-score": 0.5714285714285714,
+          "support": 6.0
+        },
+        "accuracy": 0.5,
+        "macro avg": {
+          "precision": 0.7999999999999999,
+          "recall": 0.5,
+          "f1-score": 0.4523809523809524,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.8,
+          "recall": 0.5,
+          "f1-score": 0.45238095238095233,
+          "support": 18.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "paraphrase_original": {
+      "n": 28,
+      "accuracy": 0.8928571428571429,
+      "macro_f1": 0.8841269841269841,
+      "stance_f1": 0.8500000000000001,
+      "class_report": {
+        "none": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1-score": 0.9523809523809523,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.8181818181818182,
+          "recall": 1.0,
+          "f1-score": 0.9,
+          "support": 9.0
+        },
+        "accuracy": 0.8928571428571429,
+        "macro avg": {
+          "precision": 0.9090909090909092,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8841269841269841,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.9090909090909091,
+          "recall": 0.8928571428571429,
+          "f1-score": 0.8865646258503401,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    "paraphrase_rewrite": {
+      "n": 28,
+      "accuracy": 0.8571428571428571,
+      "macro_f1": 0.8503987240829346,
+      "stance_f1": 0.8210526315789474,
+      "class_report": {
+        "none": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.8,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8421052631578947,
+          "support": 9.0
+        },
+        "accuracy": 0.8571428571428571,
+        "macro avg": {
+          "precision": 0.8777777777777779,
+          "recall": 0.8518518518518517,
+          "f1-score": 0.8503987240829346,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.8761904761904763,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.852494873547505,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          1,
+          0,
+          8
+        ]
+      ]
+    },
+    "minimal_left": {
+      "n": 8,
+      "accuracy": 0.625,
+      "macro_f1": 0.6349206349206349,
+      "stance_f1": 0.6190476190476191,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 4.0
+        },
+        "favor": {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1-score": 0.5714285714285714,
+          "support": 2.0
+        },
+        "accuracy": 0.625,
+        "macro avg": {
+          "precision": 0.7999999999999999,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6349206349206349,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.85,
+          "recall": 0.625,
+          "f1-score": 0.6428571428571428,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "minimal_right": {
+      "n": 8,
+      "accuracy": 0.625,
+      "macro_f1": 0.4646464646464647,
+      "stance_f1": 0.36363636363636365,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 2.0
+        },
+        "favor": {
+          "precision": 0.5714285714285714,
+          "recall": 1.0,
+          "f1-score": 0.7272727272727273,
+          "support": 4.0
+        },
+        "accuracy": 0.625,
+        "macro avg": {
+          "precision": 0.5238095238095238,
+          "recall": 0.5,
+          "f1-score": 0.4646464646464647,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.5357142857142857,
+          "recall": 0.625,
+          "f1-score": 0.5303030303030303,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "paraphrase_change": {
+      "n_pairs": 28,
+      "macro_f1_rewrite_minus_original": -0.033728260044049496,
+      "prediction_consistency": 0.9642857142857143,
+      "correct_to_wrong_count": 1,
+      "correct_to_wrong_fraction_all_pairs": 0.03571428571428571,
+      "originally_correct_count": 25,
+      "correct_to_wrong_fraction_originally_correct": 0.04
+    },
+    "minimal_pairs": {
+      "n_pairs": 8,
+      "both_correct_rate": 0.375,
+      "relation_correct_rate": 0.5,
+      "pairs": [
+        {
+          "pair_id": "stress-00",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-01",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-02",
+          "category": "author_vs_quote",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-03",
+          "category": "sentiment_vs_stance",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-04",
+          "category": "institution_vs_belief",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-05",
+          "category": "negation_scope",
+          "expected_relation": "flip",
+          "both_correct": false,
+          "relation_correct": false
+        },
+        {
+          "pair_id": "stress-06",
+          "category": "unrelated_opinion",
+          "expected_relation": "same",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-07",
+          "category": "quoted_view_no_endorsement",
+          "expected_relation": "same",
+          "both_correct": false,
+          "relation_correct": true
+        }
+      ]
+    },
+    "inference_seconds": 12.14121650100003
+  },
+  "lora_rank8_seed3": {
+    "synthetic_ood": {
+      "n": 18,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.6666666666666666,
+      "stance_f1": 0.6666666666666666,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 6.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 6.0
+        },
+        "favor": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 6.0
+        },
+        "accuracy": 0.6666666666666666,
+        "macro avg": {
+          "precision": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 18.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "paraphrase_original": {
+      "n": 28,
+      "accuracy": 0.8928571428571429,
+      "macro_f1": 0.8841269841269841,
+      "stance_f1": 0.8500000000000001,
+      "class_report": {
+        "none": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1-score": 0.9523809523809523,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.8181818181818182,
+          "recall": 1.0,
+          "f1-score": 0.9,
+          "support": 9.0
+        },
+        "accuracy": 0.8928571428571429,
+        "macro avg": {
+          "precision": 0.9090909090909092,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8841269841269841,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.9090909090909091,
+          "recall": 0.8928571428571429,
+          "f1-score": 0.8865646258503401,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    "paraphrase_rewrite": {
+      "n": 28,
+      "accuracy": 0.8928571428571429,
+      "macro_f1": 0.890993265993266,
+      "stance_f1": 0.8819444444444444,
+      "class_report": {
+        "none": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.7777777777777778,
+          "f1-score": 0.875,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8888888888888888,
+          "support": 9.0
+        },
+        "accuracy": 0.8928571428571429,
+        "macro avg": {
+          "precision": 0.9074074074074074,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.890993265993266,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.9047619047619049,
+          "recall": 0.8928571428571429,
+          "f1-score": 0.8916396103896104,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          7,
+          1
+        ],
+        [
+          1,
+          0,
+          8
+        ]
+      ]
+    },
+    "minimal_left": {
+      "n": 8,
+      "accuracy": 0.875,
+      "macro_f1": 0.8518518518518517,
+      "stance_f1": 0.9444444444444444,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 4.0
+        },
+        "favor": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "accuracy": 0.875,
+        "macro avg": {
+          "precision": 0.9333333333333332,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8518518518518517,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.9,
+          "recall": 0.875,
+          "f1-score": 0.861111111111111,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "minimal_right": {
+      "n": 8,
+      "accuracy": 0.875,
+      "macro_f1": 0.8518518518518517,
+      "stance_f1": 0.9444444444444444,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "favor": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 4.0
+        },
+        "accuracy": 0.875,
+        "macro avg": {
+          "precision": 0.9333333333333332,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8518518518518517,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.9,
+          "recall": 0.875,
+          "f1-score": 0.861111111111111,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "paraphrase_change": {
+      "n_pairs": 28,
+      "macro_f1_rewrite_minus_original": 0.006866281866281909,
+      "prediction_consistency": 0.9285714285714286,
+      "correct_to_wrong_count": 1,
+      "correct_to_wrong_fraction_all_pairs": 0.03571428571428571,
+      "originally_correct_count": 25,
+      "correct_to_wrong_fraction_originally_correct": 0.04
+    },
+    "minimal_pairs": {
+      "n_pairs": 8,
+      "both_correct_rate": 0.875,
+      "relation_correct_rate": 0.875,
+      "pairs": [
+        {
+          "pair_id": "stress-00",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-01",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-02",
+          "category": "author_vs_quote",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-03",
+          "category": "sentiment_vs_stance",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-04",
+          "category": "institution_vs_belief",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-05",
+          "category": "negation_scope",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-06",
+          "category": "unrelated_opinion",
+          "expected_relation": "same",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-07",
+          "category": "quoted_view_no_endorsement",
+          "expected_relation": "same",
+          "both_correct": false,
+          "relation_correct": false
+        }
+      ]
+    },
+    "inference_seconds": 12.466851189999943
+  },
+  "lora_rank8_seed5": {
+    "synthetic_ood": {
+      "n": 18,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.6666666666666666,
+      "stance_f1": 0.6666666666666666,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 6.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 6.0
+        },
+        "favor": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1-score": 0.6666666666666666,
+          "support": 6.0
+        },
+        "accuracy": 0.6666666666666666,
+        "macro avg": {
+          "precision": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 18.0
+        },
+        "weighted avg": {
+          "precision": 0.8333333333333334,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
+          "support": 18.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "paraphrase_original": {
+      "n": 28,
+      "accuracy": 0.8928571428571429,
+      "macro_f1": 0.8841269841269841,
+      "stance_f1": 0.8500000000000001,
+      "class_report": {
+        "none": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1-score": 0.9523809523809523,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.8181818181818182,
+          "recall": 1.0,
+          "f1-score": 0.9,
+          "support": 9.0
+        },
+        "accuracy": 0.8928571428571429,
+        "macro avg": {
+          "precision": 0.9090909090909092,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8841269841269841,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.9090909090909091,
+          "recall": 0.8928571428571429,
+          "f1-score": 0.8865646258503401,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    "paraphrase_rewrite": {
+      "n": 28,
+      "accuracy": 0.8928571428571429,
+      "macro_f1": 0.8841269841269841,
+      "stance_f1": 0.8500000000000001,
+      "class_report": {
+        "none": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1-score": 0.9523809523809523,
+          "support": 10.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 9.0
+        },
+        "favor": {
+          "precision": 0.8181818181818182,
+          "recall": 1.0,
+          "f1-score": 0.9,
+          "support": 9.0
+        },
+        "accuracy": 0.8928571428571429,
+        "macro avg": {
+          "precision": 0.9090909090909092,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8841269841269841,
+          "support": 28.0
+        },
+        "weighted avg": {
+          "precision": 0.9090909090909091,
+          "recall": 0.8928571428571429,
+          "f1-score": 0.8865646258503401,
+          "support": 28.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    "minimal_left": {
+      "n": 8,
+      "accuracy": 0.875,
+      "macro_f1": 0.8518518518518517,
+      "stance_f1": 0.9444444444444444,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 4.0
+        },
+        "favor": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "accuracy": 0.875,
+        "macro avg": {
+          "precision": 0.9333333333333332,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8518518518518517,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.9,
+          "recall": 0.875,
+          "f1-score": 0.861111111111111,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "minimal_right": {
+      "n": 8,
+      "accuracy": 0.875,
+      "macro_f1": 0.8518518518518517,
+      "stance_f1": 0.9444444444444444,
+      "class_report": {
+        "none": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1-score": 0.6666666666666666,
+          "support": 2.0
+        },
+        "against": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 2.0
+        },
+        "favor": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1-score": 0.8888888888888888,
+          "support": 4.0
+        },
+        "accuracy": 0.875,
+        "macro avg": {
+          "precision": 0.9333333333333332,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8518518518518517,
+          "support": 8.0
+        },
+        "weighted avg": {
+          "precision": 0.9,
+          "recall": 0.875,
+          "f1-score": 0.861111111111111,
+          "support": 8.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "paraphrase_change": {
+      "n_pairs": 28,
+      "macro_f1_rewrite_minus_original": 0.0,
+      "prediction_consistency": 1.0,
+      "correct_to_wrong_count": 0,
+      "correct_to_wrong_fraction_all_pairs": 0.0,
+      "originally_correct_count": 25,
+      "correct_to_wrong_fraction_originally_correct": 0.0
+    },
+    "minimal_pairs": {
+      "n_pairs": 8,
+      "both_correct_rate": 0.875,
+      "relation_correct_rate": 0.875,
+      "pairs": [
+        {
+          "pair_id": "stress-00",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-01",
+          "category": "negation",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-02",
+          "category": "author_vs_quote",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-03",
+          "category": "sentiment_vs_stance",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-04",
+          "category": "institution_vs_belief",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-05",
+          "category": "negation_scope",
+          "expected_relation": "flip",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-06",
+          "category": "unrelated_opinion",
+          "expected_relation": "same",
+          "both_correct": true,
+          "relation_correct": true
+        },
+        {
+          "pair_id": "stress-07",
+          "category": "quoted_view_no_endorsement",
+          "expected_relation": "same",
+          "both_correct": false,
+          "relation_correct": false
+        }
+      ]
+    },
+    "inference_seconds": 12.882472320000034
+  }
+}

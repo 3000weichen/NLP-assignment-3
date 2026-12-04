@@ -1,0 +1,20 @@
+{
+  "protocol.json": "93ae5b2d91c3b2411db587d46806c13c20076a6ff867daa0240cc9cb8d3f3f10",
+  "README.txt": "4ec67e73f0f2f1fbf0a04e19af2bbe81a466a17bee166a47f38dca99dd56cf10",
+  "requirements-runtime.txt": "a6a0aefaadecd9126b64c1c56292768cd4e7a89751cf90a9343cf8452ae1ca9f",
+  "reviewed_set_v1.json": "dc19b44f6581619a7fa4d4d5abff6576129d1005158b5a5acfb476111813bfd3",
+  "run.sh": "0707a51d36ece3069dbd8e4c13d2a389e4e3ff411ebcf36ecd46eac3424161dc",
+  "run_robustness.py": "cc9d18914ff55937919ef6a1fd1be1fe4b1abb7278f51ee4a29b03f417fd316e",
+  "training_core.py": "111c05ebe2eba868e463268216cb264c0697081a787e8c534e86362dd8a3f26a",
+  "reviewed_sources/minimal_pairs_draft.jsonl": "3c4a594f5b7d1df2503b5faf38f219a043a3863a7c6c4eec6eed812f1f14c3f7",
+  "reviewed_sources/ood_synthetic_draft.jsonl": "dad616a1c297b0d48732075ed72a25a90b2b3e3846c42e94ae4a04b6c1e56480",
+  "reviewed_sources/paraphrase_review_template.jsonl": "7edec8495feffe1196d46949cff0cd948593187fa1376b662e1cbf5bcbf848e0",
+  "reviewed_sources/paraphrase_source_manifest.json": "b7e3df1b0f819eb6228beb7aa7848a249700e530d8423bb49b2b074e5068f87d",
+  "reviewed_sources/validate_reviews.py": "885cc9dfb41bacf238729cc5a273a845469cb92241a3a52f3031cef89e45cd18",
+  "adapters/rank8_seed0/adapter_config.json": "250cdd0ea2025a7a11f868f0732b07d57584d42c39671749bed06b710b739b5c",
+  "adapters/rank8_seed0/adapter_model.safetensors": "eb04a7329849399ccb2a5c2fdf77aeaee407e815ae3aef0524626e8bb3db0ce0",
+  "adapters/rank8_seed3/adapter_config.json": "250cdd0ea2025a7a11f868f0732b07d57584d42c39671749bed06b710b739b5c",
+  "adapters/rank8_seed3/adapter_model.safetensors": "cc4a3a716069a56d2064fecd9bf3709d70f973decb70417901f335d677e621b0",
+  "adapters/rank8_seed5/adapter_config.json": "250cdd0ea2025a7a11f868f0732b07d57584d42c39671749bed06b710b739b5c",
+  "adapters/rank8_seed5/adapter_model.safetensors": "2272daeb98e065d2d4983136f97674210d9c34cc4f3589aedd3a588eb094a124"
+}

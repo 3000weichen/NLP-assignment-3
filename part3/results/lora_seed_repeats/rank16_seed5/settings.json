@@ -1,0 +1,41 @@
+{
+  "rank": 16,
+  "alpha": 32,
+  "class_weighted": false,
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "trainable_parameters": 4358144,
+  "total_parameters": 1548072448,
+  "config": {
+    "ranks": [
+      8,
+      16
+    ],
+    "losses": [
+      "ordinary"
+    ],
+    "alpha_over_rank": 2,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "dropout": 0.05,
+    "epochs": 3,
+    "learning_rate": 0.0002,
+    "microbatch": 2,
+    "gradient_accumulation": 4,
+    "training_seed": 5,
+    "precision": "float32",
+    "weight_decay": 0.0,
+    "checkpoint_selection": "fixed final epoch 3; do not select epoch separately for each seed",
+    "supervision": "answer-token-only full-vocabulary cross entropy; prefix tokens are not loss targets",
+    "class_weights": "N_fit/(3*class_count_fit), multiply per-example loss before averaging",
+    "base_weights": "frozen; only LoRA A/B matrices are optimized"
+  },
+  "selection": "fixed epoch 3, no per-seed dev checkpoint selection"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "sample_id": "train:110",
+    "text": "Today is the day we finally join other free nations in celebrating equality for all. Long overdue. #LoveWins #SemST",
+    "label": 0
+  },
+  {
+    "sample_id": "train:85",
+    "text": "If you look around you, there is much to be enraptured by. Be awake. #spirituality #SemST",
+    "label": 1
+  },
+  {
+    "sample_id": "train:362",
+    "text": "Religion is like a booger on the face of the earth. Atheists have the tissues.  #church #god #pray #SemST",
+    "label": 2
+  }
+]

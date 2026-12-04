@@ -1,0 +1,20 @@
+Prompt diagnostic audit
+
+Verified: original class mapping none=0, against=1, favor=2; saved demonstration labels match fit data; all eight full-dev configurations evaluate the same 74 IDs. Fit demonstrations are disjoint from dev. No label-remapping or split-leakage bug found in these checks.
+
+Full dev: 17 none, 44 against, 13 favor. Always predicting against gives accuracy 44/74=0.5946 and macro-F1 about 0.2486. Original zero-shot choice had accuracy 0.2973 and macro-F1 0.2259, below this simple reference. This comparison is descriptive.
+
+Original generation_config.json has repetition_penalty=1.1. Previous scripts did not override it even with do_sample=False. Saved historical settings therefore omitted an effective generation parameter. All initial pilots and v2 greedy runs inherited 1.1; the target-aware v3 greedy run also inherited 1.1. Choice-score runs use raw next-token logits and no repetition penalty.
+
+Changes: expose prompt version, greedy/choice-score decoding, and explicit repetition penalty. Future pilot default is 1.0; original run_dev.ps1 pins 1.1 to preserve its historical behavior. Choice scoring checks that A/B/C each encode as a distinct single token. Conditional probabilities over A/B/C are not calibrated confidence estimates.
+
+Matched nine-example dev diagnostics (three per class; zero-shot):
+Original prompt, historical greedy rp=1.1: macro-F1 0.3000, accuracy 0.3333; parser v2 accepts the previously invalid '(C) favor'.
+Original prompt, constrained choice scores: macro-F1 0.4762, accuracy 0.5556.
+Target-aware prompt, constrained choice scores: macro-F1 0.2667, accuracy 0.3333.
+Target-aware prompt, historical greedy rp=1.1: macro-F1 0.1667, accuracy 0.3333.
+Original prompt, greedy rp=1.0: macro-F1 0.4762, accuracy 0.5556.
+
+On these nine examples, removing repetition penalty improves the original greedy baseline and matches constrained scoring predictions. This supports a generation-parameter effect for this subset, not a proof that it explains all errors. The revised target-aware wording did not help and is retained as a negative experiment. Favor recall remains zero in the best small-subset condition.
+
+Next: confirm original prompt with rp=1.0 on all 74 dev examples before expanding folds. Then assess demonstration choice/order and label-letter mapping sensitivity with explicit fixed generation parameters. Do not select by outer evaluation or official test results. No LoRA training performed.

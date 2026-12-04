@@ -1,0 +1,30 @@
+{
+  "8": {
+    "n_training_seeds": 3,
+    "macro_f1_mean": 0.8213453278461361,
+    "macro_f1_sample_sd": 0.005776317427182447,
+    "accuracy_mean": 0.8333333333333334,
+    "scope": "Fixed inspected dev; training-seed variability only, not independent samples"
+  },
+  "16": {
+    "n_training_seeds": 3,
+    "macro_f1_mean": 0.7887772864298808,
+    "macro_f1_sample_sd": 0.028003953920624186,
+    "accuracy_mean": 0.8063063063063063,
+    "scope": "Fixed inspected dev; training-seed variability only, not independent samples"
+  },
+  "paired_differences": [
+    {
+      "training_seed": 0,
+      "rank16_minus_rank8_macro_f1": -0.014959107938235183
+    },
+    {
+      "training_seed": 3,
+      "rank16_minus_rank8_macro_f1": -0.06845238095238093
+    },
+    {
+      "training_seed": 5,
+      "rank16_minus_rank8_macro_f1": -0.014292635358149952
+    }
+  ]
+}

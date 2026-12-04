@@ -1,0 +1,11 @@
+{
+  "input_hashes": "passed",
+  "fit_dev_disjoint": "passed",
+  "n_calibration": 59,
+  "n_dev": 74,
+  "fixed_grid_and_tie_break_test": "passed",
+  "metric_sanity_test": "passed",
+  "python_syntax": "passed",
+  "shell_lf_and_shebang": "passed",
+  "gpu_inference": "not run locally"
+}

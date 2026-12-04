@@ -1,0 +1,178 @@
+[
+  {
+    "n": 9,
+    "invalid_outputs": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.26666666666666666,
+    "stance_f1": 0.4,
+    "class_report": {
+      "none": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "against": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4,
+        "support": 3.0
+      },
+      "favor": {
+        "precision": 0.2857142857142857,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.4,
+        "support": 3.0
+      },
+      "accuracy": 0.3333333333333333,
+      "macro avg": {
+        "precision": 0.2619047619047619,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.26666666666666666,
+        "support": 9.0
+      },
+      "weighted avg": {
+        "precision": 0.2619047619047619,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.2666666666666667,
+        "support": 9.0
+      }
+    },
+    "dataset": "synthetic",
+    "few_shot": false,
+    "seconds": 72.53846810001414
+  },
+  {
+    "n": 9,
+    "invalid_outputs": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.4444444444444444,
+    "macro_f1": 0.4507936507936508,
+    "stance_f1": 0.34285714285714286,
+    "class_report": {
+      "none": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 3.0
+      },
+      "against": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4,
+        "support": 3.0
+      },
+      "favor": {
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.2857142857142857,
+        "support": 3.0
+      },
+      "accuracy": 0.4444444444444444,
+      "macro avg": {
+        "precision": 0.47222222222222215,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.4507936507936508,
+        "support": 9.0
+      },
+      "weighted avg": {
+        "precision": 0.4722222222222222,
+        "recall": 0.4444444444444444,
+        "f1-score": 0.45079365079365075,
+        "support": 9.0
+      }
+    },
+    "dataset": "synthetic",
+    "few_shot": true,
+    "seconds": 176.732679800014
+  },
+  {
+    "n": 9,
+    "invalid_outputs": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.1111111111111111,
+    "macro_f1": 0.07407407407407407,
+    "stance_f1": 0.1111111111111111,
+    "class_report": {
+      "none": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "against": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "favor": {
+        "precision": 0.16666666666666666,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.2222222222222222,
+        "support": 3.0
+      },
+      "accuracy": 0.1111111111111111,
+      "macro avg": {
+        "precision": 0.05555555555555555,
+        "recall": 0.1111111111111111,
+        "f1-score": 0.07407407407407407,
+        "support": 9.0
+      },
+      "weighted avg": {
+        "precision": 0.05555555555555555,
+        "recall": 0.1111111111111111,
+        "f1-score": 0.07407407407407407,
+        "support": 9.0
+      }
+    },
+    "dataset": "dev-pilot",
+    "few_shot": false,
+    "seconds": 109.90405019995524
+  },
+  {
+    "n": 9,
+    "invalid_outputs": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.1111111111111111,
+    "macro_f1": 0.07407407407407407,
+    "stance_f1": 0.1111111111111111,
+    "class_report": {
+      "none": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "against": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "favor": {
+        "precision": 0.16666666666666666,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.2222222222222222,
+        "support": 3.0
+      },
+      "accuracy": 0.1111111111111111,
+      "macro avg": {
+        "precision": 0.05555555555555555,
+        "recall": 0.1111111111111111,
+        "f1-score": 0.07407407407407407,
+        "support": 9.0
+      },
+      "weighted avg": {
+        "precision": 0.05555555555555555,
+        "recall": 0.1111111111111111,
+        "f1-score": 0.07407407407407407,
+        "support": 9.0
+      }
+    },
+    "dataset": "dev-pilot",
+    "few_shot": true,
+    "seconds": 141.929337700014
+  }
+]

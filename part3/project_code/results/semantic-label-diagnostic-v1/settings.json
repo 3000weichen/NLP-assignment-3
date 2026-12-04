@@ -1,0 +1,27 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "score": "sum of log probabilities of all label tokens",
+  "termination_token_scored": false,
+  "secondary_score": "mean per label token, diagnostic only",
+  "device": "cpu",
+  "demonstration_ids": [
+    "train:111",
+    "train:8",
+    "train:253"
+  ],
+  "demonstration_order": [
+    "none",
+    "against",
+    "favor"
+  ],
+  "selection": "Manual fit-only examples chosen for clear stance; not random",
+  "conditions": [
+    "zero-shot",
+    "clear-fit-examples"
+  ],
+  "datasets": [
+    "synthetic sanity check",
+    "nine balanced dev examples"
+  ],
+  "not_a_final_benchmark": true
+}

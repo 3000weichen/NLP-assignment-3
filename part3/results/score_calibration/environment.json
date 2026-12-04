@@ -1,0 +1,21 @@
+{
+  "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+  "torch": "2.9.0+cu128",
+  "transformers": "5.25.1",
+  "dtype": "float32",
+  "tf32": false,
+  "dev_scores_reused_from": "20261204_102240",
+  "dev_environment": {
+    "python": "3.12.3",
+    "torch": "2.9.0+cu128",
+    "transformers": "5.25.1",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA RTX PRO 4000 Blackwell",
+    "dtype": "float32",
+    "tf32": false,
+    "method": "raw next-token A/B/C scores; no calibration or generation penalties",
+    "cache_reuse": false
+  },
+  "calibration_seconds": 2.7489849091507494,
+  "peak_allocated_gpu_gib": 5.779967784881592
+}

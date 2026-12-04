@@ -41,3 +41,15 @@ wiki-news-*.vec
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Private oral-assessment notes and local backup archives
+/part3/oral_preparation/
+/part3/**/*.zip
+*.encoding_backup
+*.pre_review_backup
+*.pre_colab_import_backup
+
+# Local adapter bundles (including repeated tokenizer files)
+/part3/**/final_adapter/
+/part3/**/best_adapter/
+/part3/project_code/runpod_robustness/adapters/

@@ -1,0 +1,13 @@
+Current state after verified GPU robustness inference:
+COMPLETED: prompting, rank/loss exploration, three-seed fixed-epoch replication.
+COMPLETED: WC review, frozen diagnostics: 18 synthetic OOD, 28 paraphrases (2 rejected), 8 pairs.
+COMPLETED: P1/P2 saved fold0 model robustness inference; original outer results reproduced.
+COMPLETED: zero-shot / fixed1shot / three rank8 adapters on the same frozen diagnostics.
+COMPLETED: CRC, data/code match, 450 predictions and all metrics recomputed; each adapter reproduced 28 original dev predictions.
+COMPLETED: merged comparison.json, interpretation_zh.txt and robustness_comparison.png in results/robustness_final_v1.
+Current story: oral_preparation/project3_latest_story.txt. Quantitative source: results/robustness_final_v1/comparison.json.
+COMPLETED: English blog draft, same-dev comparison tables/figure, 30 current Chinese oral answers, requirement checklist.
+AUTHOR NEXT: Review draft wording and any separate submission length/format rules; rehearse explanations. Historical logs preserve superseded stages.
+PENDING: Prepared matched outer five-fold LLM comparison has not run. Do not claim it has.
+No untouched-test generalization claim; dev repeatedly inspected; synthetic OOD is constructed.
+Optional: Empirical mitigation is Extra Mile, not required for oral assessment.

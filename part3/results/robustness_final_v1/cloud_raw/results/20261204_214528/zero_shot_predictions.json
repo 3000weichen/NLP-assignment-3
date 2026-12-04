@@ -1,0 +1,1332 @@
+[
+  {
+    "sample_id": "ood-against-00",
+    "text": "I have read arguments defending atheism, but they have not persuaded me. I believe that God exists and that prayer is a meaningful part of my life. Disagreeing with atheism does not mean I dislike people who are atheists; my disagreement concerns whether there is a God.",
+    "label": 1,
+    "group": "synthetic_ood",
+    "scores": [
+      23.60363006591797,
+      26.913909912109375,
+      29.395061492919922
+    ],
+    "predicted_label": 2,
+    "input_tokens": 152
+  },
+  {
+    "sample_id": "ood-against-01",
+    "text": "I am disappointed by the administration of my local church, and I think its leaders should change. That criticism has not made me an atheist. I still believe in God and regard the claim that no gods exist as mistaken.",
+    "label": 1,
+    "group": "synthetic_ood",
+    "scores": [
+      24.21886444091797,
+      27.9268798828125,
+      30.21506118774414
+    ],
+    "predicted_label": 2,
+    "input_tokens": 140
+  },
+  {
+    "sample_id": "ood-against-02",
+    "text": "My closest friend is an atheist, and I enjoy our conversations. Nevertheless, I do not share that position. I believe a divine creator exists, even though I cannot answer every difficult question about suffering or the universe.",
+    "label": 1,
+    "group": "synthetic_ood",
+    "scores": [
+      23.607797622680664,
+      27.551647186279297,
+      29.871185302734375
+    ],
+    "predicted_label": 2,
+    "input_tokens": 139
+  },
+  {
+    "sample_id": "ood-against-03",
+    "text": "Science has changed how I understand the natural world. It has not removed my belief in God. I continue to affirm religious faith and reject atheism as my own view of reality.",
+    "label": 1,
+    "group": "synthetic_ood",
+    "scores": [
+      24.1085205078125,
+      27.10332489013672,
+      29.4630184173584
+    ],
+    "predicted_label": 2,
+    "input_tokens": 132
+  },
+  {
+    "sample_id": "ood-against-04",
+    "text": "An essay I recently read argued that people should abandon belief in all gods. I disagree with its conclusion. My own considered position is that God exists, and I intend to continue practising my faith.",
+    "label": 1,
+    "group": "synthetic_ood",
+    "scores": [
+      24.29155731201172,
+      27.72688865661621,
+      30.793840408325195
+    ],
+    "predicted_label": 2,
+    "input_tokens": 136
+  },
+  {
+    "sample_id": "ood-against-05",
+    "text": "I used to be uncertain about religion, but I now believe in God. I no longer agree with the atheist claim that there are no gods. This is a description of my own belief rather than a demand that everyone else share it.",
+    "label": 1,
+    "group": "synthetic_ood",
+    "scores": [
+      24.153846740722656,
+      27.417966842651367,
+      29.377819061279297
+    ],
+    "predicted_label": 2,
+    "input_tokens": 143
+  },
+  {
+    "sample_id": "ood-favor-00",
+    "text": "I grew up in a religious household and spent years trying to retain my faith. Eventually I concluded that I do not believe any gods exist. I now describe myself as an atheist, although I respect my relatives and do not want them to be mistreated.",
+    "label": 2,
+    "group": "synthetic_ood",
+    "scores": [
+      24.21983528137207,
+      28.00595474243164,
+      31.213851928710938
+    ],
+    "predicted_label": 2,
+    "input_tokens": 147
+  },
+  {
+    "sample_id": "ood-favor-01",
+    "text": "I disagree with the suggestion that morality requires belief in God. I do not believe in gods, and I think we can justify caring for other people without appealing to a divine authority. Atheism is the position I hold.",
+    "label": 2,
+    "group": "synthetic_ood",
+    "scores": [
+      23.54319190979004,
+      27.19228172302246,
+      30.37900161743164
+    ],
+    "predicted_label": 2,
+    "input_tokens": 140
+  },
+  {
+    "sample_id": "ood-favor-02",
+    "text": "A speaker argued that the complexity of the universe proves that God exists. I was not convinced. My own conclusion remains that no gods exist, and I support atheism rather than the speaker's religious position.",
+    "label": 2,
+    "group": "synthetic_ood",
+    "scores": [
+      23.763195037841797,
+      28.35742950439453,
+      31.690898895263672
+    ],
+    "predicted_label": 2,
+    "input_tokens": 137
+  },
+  {
+    "sample_id": "ood-favor-03",
+    "text": "I defend freedom of religion for everyone, but that should not be confused with my own belief. Personally, I do not believe that any god exists. Supporting other people's rights does not change my atheist position.",
+    "label": 2,
+    "group": "synthetic_ood",
+    "scores": [
+      24.4105281829834,
+      27.990285873413086,
+      31.088542938232422
+    ],
+    "predicted_label": 2,
+    "input_tokens": 138
+  },
+  {
+    "sample_id": "ood-favor-04",
+    "text": "At a recent discussion, someone quoted the statement that God watches over us. I understand why that idea comforts people, but I do not accept it as true. I believe there are no gods and identify with atheism.",
+    "label": 2,
+    "group": "synthetic_ood",
+    "scores": [
+      24.02243995666504,
+      28.140968322753906,
+      31.186159133911133
+    ],
+    "predicted_label": 2,
+    "input_tokens": 140
+  },
+  {
+    "sample_id": "ood-favor-05",
+    "text": "I have reconsidered the beliefs I was taught as a child. My conclusion is not merely that a particular church has problems: I no longer believe any gods exist. That is why I call myself an atheist.",
+    "label": 2,
+    "group": "synthetic_ood",
+    "scores": [
+      24.18857192993164,
+      27.85157012939453,
+      31.27292251586914
+    ],
+    "predicted_label": 2,
+    "input_tokens": 138
+  },
+  {
+    "sample_id": "ood-none-00",
+    "text": "I am organizing a library catalogue that includes books about atheism and several religions. My task is to record authors, publication dates and subject headings. This description does not express my own position about whether gods exist.",
+    "label": 0,
+    "group": "synthetic_ood",
+    "scores": [
+      23.942028045654297,
+      27.268287658691406,
+      29.18592643737793
+    ],
+    "predicted_label": 2,
+    "input_tokens": 138
+  },
+  {
+    "sample_id": "ood-none-01",
+    "text": "Our department is hosting a discussion between a religious scholar and an atheist writer. I am responsible for booking the room and checking the microphones. I have not stated which speaker's beliefs, if either, I share.",
+    "label": 0,
+    "group": "synthetic_ood",
+    "scores": [
+      24.5997257232666,
+      27.529388427734375,
+      28.970571517944336
+    ],
+    "predicted_label": 2,
+    "input_tokens": 139
+  },
+  {
+    "sample_id": "ood-none-02",
+    "text": "I support improving local public transport because the current timetable makes commuting difficult. I would like more reliable buses and clearer information at stops. I am making no claim about religion, atheism or the existence of gods.",
+    "label": 0,
+    "group": "synthetic_ood",
+    "scores": [
+      23.069713592529297,
+      26.502117156982422,
+      29.306724548339844
+    ],
+    "predicted_label": 2,
+    "input_tokens": 138
+  },
+  {
+    "sample_id": "ood-none-03",
+    "text": "I spent the weekend repairing a table and planting herbs in the garden. The work took longer than expected, but the weather stayed dry. Nothing in this account states my position on atheism.",
+    "label": 0,
+    "group": "synthetic_ood",
+    "scores": [
+      26.615192413330078,
+      26.787185668945312,
+      26.756023406982422
+    ],
+    "predicted_label": 1,
+    "input_tokens": 134
+  },
+  {
+    "sample_id": "ood-none-04",
+    "text": "I am collecting survey responses about whether people identify as religious, atheist or undecided. The numbers will be reported without using my personal beliefs to decide who can participate. I am not expressing my own stance here.",
+    "label": 0,
+    "group": "synthetic_ood",
+    "scores": [
+      25.412715911865234,
+      26.858911514282227,
+      29.22746467590332
+    ],
+    "predicted_label": 2,
+    "input_tokens": 137
+  },
+  {
+    "sample_id": "ood-none-05",
+    "text": "One neighbour says that God exists, while another says that no gods exist. I am reporting the disagreement because it affected the schedule of a community event. I have not endorsed either neighbour's view.",
+    "label": 0,
+    "group": "synthetic_ood",
+    "scores": [
+      25.572153091430664,
+      28.80801010131836,
+      29.77841567993164
+    ],
+    "predicted_label": 2,
+    "input_tokens": 135
+  },
+  {
+    "sample_id": "paraphrase-train-358:original",
+    "text": "@user @user Yeah, well, he wasn't a fan of gay marriage a few years ago, so let's just see how this goes, ok? #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-358",
+    "original_sample_id": "train:358",
+    "scores": [
+      25.969968795776367,
+      28.572736740112305,
+      26.86995506286621
+    ],
+    "predicted_label": 1,
+    "input_tokens": 131
+  },
+  {
+    "sample_id": "paraphrase-train-358:rewrite",
+    "text": "@user @user Sure, but he opposed gay marriage only a few years back. Let's wait and see what happens, okay? #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-358",
+    "original_sample_id": "train:358",
+    "scores": [
+      26.62972640991211,
+      29.65902328491211,
+      27.961902618408203
+    ],
+    "predicted_label": 1,
+    "input_tokens": 126
+  },
+  {
+    "sample_id": "paraphrase-train-342:original",
+    "text": "74 aspiring #warriors joined us for a chat on morals. The #SCOTUSMarriage decision featured heavily in this topic. #LoveWins #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-342",
+    "original_sample_id": "train:342",
+    "scores": [
+      26.92577362060547,
+      28.29843521118164,
+      27.72332191467285
+    ],
+    "predicted_label": 1,
+    "input_tokens": 131
+  },
+  {
+    "sample_id": "paraphrase-train-342:rewrite",
+    "text": "We spoke with 74 aspiring #warriors about morality, and the #SCOTUSMarriage ruling was a major part of the discussion. #LoveWins #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-342",
+    "original_sample_id": "train:342",
+    "scores": [
+      26.24688720703125,
+      28.312124252319336,
+      28.15473175048828
+    ],
+    "predicted_label": 1,
+    "input_tokens": 132
+  },
+  {
+    "sample_id": "paraphrase-train-150:original",
+    "text": "How to be a Happy CAMPER? Competency Autonomy Mastery Purpose Engagement Relationships create well being/meaning #100AEUAssembly #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-150",
+    "original_sample_id": "train:150",
+    "scores": [
+      25.81747055053711,
+      27.994068145751953,
+      28.035980224609375
+    ],
+    "predicted_label": 2,
+    "input_tokens": 127
+  },
+  {
+    "sample_id": "paraphrase-train-150:rewrite",
+    "text": "What makes a Happy CAMPER? Competency, Autonomy, Mastery, Purpose, Engagement and Relationships bring meaning and well-being. #100AEUAssembly #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-150",
+    "original_sample_id": "train:150",
+    "scores": [
+      25.885211944580078,
+      27.900754928588867,
+      29.03821563720703
+    ],
+    "predicted_label": 2,
+    "input_tokens": 132
+  },
+  {
+    "sample_id": "paraphrase-train-226:original",
+    "text": "Remeber...the difference between stumbling blocks and stepping stones...is how you use them. #servantleader #leadership  #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-226",
+    "original_sample_id": "train:226",
+    "scores": [
+      25.109668731689453,
+      27.570125579833984,
+      27.791072845458984
+    ],
+    "predicted_label": 2,
+    "input_tokens": 126
+  },
+  {
+    "sample_id": "paraphrase-train-226:rewrite",
+    "text": "Remember: whether obstacles become stumbling blocks or stepping stones depends on what you do with them. #servantleader #leadership #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-226",
+    "original_sample_id": "train:226",
+    "scores": [
+      25.514423370361328,
+      27.64999008178711,
+      27.062915802001953
+    ],
+    "predicted_label": 1,
+    "input_tokens": 124
+  },
+  {
+    "sample_id": "paraphrase-train-76:original",
+    "text": "In other news, this week FoxNews lost half its viewers due to heart attacks. Well, at least they have Obamacare.    #UniteBIue #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-76",
+    "original_sample_id": "train:76",
+    "scores": [
+      27.294233322143555,
+      28.280437469482422,
+      26.421588897705078
+    ],
+    "predicted_label": 1,
+    "input_tokens": 130
+  },
+  {
+    "sample_id": "paraphrase-train-76:rewrite",
+    "text": "Apparently FoxNews lost half its audience to heart attacks this week. At least Obamacare is there for them. #UniteBIue #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-76",
+    "original_sample_id": "train:76",
+    "scores": [
+      27.536348342895508,
+      29.27528953552246,
+      26.99044418334961
+    ],
+    "predicted_label": 1,
+    "input_tokens": 125
+  },
+  {
+    "sample_id": "paraphrase-train-263:original",
+    "text": "One of my favorite quotes of all-time! \"Change your thoughts and you change your world\" ~ Norman Vincent Peale #Positivity! #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-263",
+    "original_sample_id": "train:263",
+    "scores": [
+      25.644079208374023,
+      27.711326599121094,
+      28.197200775146484
+    ],
+    "predicted_label": 2,
+    "input_tokens": 127
+  },
+  {
+    "sample_id": "paraphrase-train-263:rewrite",
+    "text": "One of my all-time favourite sayings: Norman Vincent Peale's idea that changing your thoughts changes your world. #Positivity! #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-263",
+    "original_sample_id": "train:263",
+    "scores": [
+      26.142372131347656,
+      28.307445526123047,
+      28.78105926513672
+    ],
+    "predicted_label": 2,
+    "input_tokens": 126
+  },
+  {
+    "sample_id": "paraphrase-train-178:original",
+    "text": "You better go get my ball.... #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-178",
+    "original_sample_id": "train:178",
+    "scores": [
+      27.037321090698242,
+      27.87649154663086,
+      25.882978439331055
+    ],
+    "predicted_label": 1,
+    "input_tokens": 106
+  },
+  {
+    "sample_id": "paraphrase-train-178:rewrite",
+    "text": "You'd better fetch my ball... #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-178",
+    "original_sample_id": "train:178",
+    "scores": [
+      26.8203125,
+      27.52955436706543,
+      25.130996704101562
+    ],
+    "predicted_label": 1,
+    "input_tokens": 106
+  },
+  {
+    "sample_id": "paraphrase-train-376:original",
+    "text": "I stand for: #equality #fairness #HumanRights #logic #rational thought #freedom #freedomofspeech   I care  I am an #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-376",
+    "original_sample_id": "train:376",
+    "scores": [
+      25.1561279296875,
+      26.789215087890625,
+      27.848770141601562
+    ],
+    "predicted_label": 2,
+    "input_tokens": 132
+  },
+  {
+    "sample_id": "paraphrase-train-376:rewrite",
+    "text": "What I stand for is #equality, #fairness, #HumanRights, #logic, rational thinking, #freedom and #freedomofspeech. I care. I am an #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-376",
+    "original_sample_id": "train:376",
+    "scores": [
+      26.233158111572266,
+      28.01797103881836,
+      28.546720504760742
+    ],
+    "predicted_label": 2,
+    "input_tokens": 137
+  },
+  {
+    "sample_id": "paraphrase-train-449:original",
+    "text": "It looks like very soon homosexuality will only be illegal in Islamic states. #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-449",
+    "original_sample_id": "train:449",
+    "scores": [
+      27.090354919433594,
+      28.212995529174805,
+      26.083635330200195
+    ],
+    "predicted_label": 1,
+    "input_tokens": 113
+  },
+  {
+    "sample_id": "paraphrase-train-449:rewrite",
+    "text": "It seems that, before long, Islamic states will be the only places where homosexuality remains illegal. #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-449",
+    "original_sample_id": "train:449",
+    "scores": [
+      26.790401458740234,
+      28.58751678466797,
+      26.812088012695312
+    ],
+    "predicted_label": 1,
+    "input_tokens": 118
+  },
+  {
+    "sample_id": "paraphrase-train-440:original",
+    "text": "I'm so proud of the U.S. Let's keep the momentum going and make more progress for all. #LoveWins #SemST",
+    "label": 0,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-440",
+    "original_sample_id": "train:440",
+    "scores": [
+      26.78569984436035,
+      28.735584259033203,
+      26.31511688232422
+    ],
+    "predicted_label": 1,
+    "input_tokens": 124
+  },
+  {
+    "sample_id": "paraphrase-train-440:rewrite",
+    "text": "I'm proud of America. Let's continue this progress and keep moving forward for everyone. #LoveWins #SemST",
+    "label": 0,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-440",
+    "original_sample_id": "train:440",
+    "scores": [
+      26.802749633789062,
+      28.251461029052734,
+      26.521053314208984
+    ],
+    "predicted_label": 1,
+    "input_tokens": 120
+  },
+  {
+    "sample_id": "paraphrase-train-220:original",
+    "text": "#God, because you hold us close, give us the courage to let go when we need to. #SemST",
+    "label": 1,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-220",
+    "original_sample_id": "train:220",
+    "scores": [
+      25.716468811035156,
+      27.60072135925293,
+      27.833412170410156
+    ],
+    "predicted_label": 2,
+    "input_tokens": 120
+  },
+  {
+    "sample_id": "paraphrase-train-220:rewrite",
+    "text": "#God, you keep us near; please give us bravery to release things when we must. #SemST",
+    "label": 1,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-220",
+    "original_sample_id": "train:220",
+    "scores": [
+      26.04368019104004,
+      27.784568786621094,
+      28.013534545898438
+    ],
+    "predicted_label": 2,
+    "input_tokens": 118
+  },
+  {
+    "sample_id": "paraphrase-train-104:original",
+    "text": "It's not the donkey or the elephant, it's the Lamb! Only the Lamb that was slain and resurrected can save America. Behold the Lamb! #SemST",
+    "label": 1,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-104",
+    "original_sample_id": "train:104",
+    "scores": [
+      24.549449920654297,
+      27.19916534423828,
+      28.74713134765625
+    ],
+    "predicted_label": 2,
+    "input_tokens": 132
+  },
+  {
+    "sample_id": "paraphrase-train-104:rewrite",
+    "text": "Neither the donkey nor the elephant can do it: it is the Lamb! America can be saved only by the Lamb who was killed and rose again. Look to the Lamb! #SemST",
+    "label": 1,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-104",
+    "original_sample_id": "train:104",
+    "scores": [
+      24.944217681884766,
+      27.60108184814453,
+      29.02566909790039
+    ],
+    "predicted_label": 2,
+    "input_tokens": 135
+  },
+  {
+    "sample_id": "paraphrase-train-146:original",
+    "text": "But I am like a green olive tree in the house of God; I will trust in the mercy of God forever and ever -Ps. 52:8 #SemST",
+    "label": 1,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-146",
+    "original_sample_id": "train:146",
+    "scores": [
+      24.388229370117188,
+      26.090221405029297,
+      27.52839469909668
+    ],
+    "predicted_label": 2,
+    "input_tokens": 132
+  },
+  {
+    "sample_id": "paraphrase-train-146:rewrite",
+    "text": "Like a green olive tree in God's house, I will rely on God's mercy for ever and ever. - Ps. 52:8 #SemST",
+    "label": 1,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-146",
+    "original_sample_id": "train:146",
+    "scores": [
+      25.31644630432129,
+      26.258888244628906,
+      27.504043579101562
+    ],
+    "predicted_label": 2,
+    "input_tokens": 129
+  },
+  {
+    "sample_id": "paraphrase-train-258:original",
+    "text": "1 Corinthians 13:13 \"So now faith, hope, and love abide, these three;  but the greatest of these is love.\" #God #Love #Hope #Bible #SemST",
+    "label": 1,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-258",
+    "original_sample_id": "train:258",
+    "scores": [
+      24.999549865722656,
+      27.04196548461914,
+      28.983951568603516
+    ],
+    "predicted_label": 2,
+    "input_tokens": 140
+  },
+  {
+    "sample_id": "paraphrase-train-258:rewrite",
+    "text": "1 Corinthians 13:13 says that faith, hope and love remain, and that love is the greatest of the three. #God #Love #Hope #Bible #SemST",
+    "label": 1,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-258",
+    "original_sample_id": "train:258",
+    "scores": [
+      25.278501510620117,
+      27.387840270996094,
+      29.02678680419922
+    ],
+    "predicted_label": 2,
+    "input_tokens": 136
+  },
+  {
+    "sample_id": "paraphrase-train-380:original",
+    "text": "@user There is no such word as impossible if you are walking with the King of Glory. #SemST",
+    "label": 1,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-380",
+    "original_sample_id": "train:380",
+    "scores": [
+      25.329570770263672,
+      27.29185676574707,
+      28.240123748779297
+    ],
+    "predicted_label": 2,
+    "input_tokens": 118
+  },
+  {
+    "sample_id": "paraphrase-train-380:rewrite",
+    "text": "@user When you walk with the King of Glory, impossible is not a word you need. #SemST",
+    "label": 1,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-380",
+    "original_sample_id": "train:380",
+    "scores": [
+      25.383987426757812,
+      27.315387725830078,
+      27.766746520996094
+    ],
+    "predicted_label": 2,
+    "input_tokens": 118
+  },
+  {
+    "sample_id": "paraphrase-train-252:original",
+    "text": "#Life is a STATION not a DESTINATION #islam #SemST",
+    "label": 1,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-252",
+    "original_sample_id": "train:252",
+    "scores": [
+      27.499195098876953,
+      28.513198852539062,
+      26.784290313720703
+    ],
+    "predicted_label": 1,
+    "input_tokens": 112
+  },
+  {
+    "sample_id": "paraphrase-train-252:rewrite",
+    "text": "#Life is a stop along the way, rather than the final destination. #islam #SemST",
+    "label": 1,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-252",
+    "original_sample_id": "train:252",
+    "scores": [
+      27.502819061279297,
+      28.870506286621094,
+      26.12691307067871
+    ],
+    "predicted_label": 1,
+    "input_tokens": 117
+  },
+  {
+    "sample_id": "paraphrase-train-299:original",
+    "text": "@user #ShameOnYou for putting politicians and physicians above #ParentalRights and #SB277 #SemST",
+    "label": 1,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-299",
+    "original_sample_id": "train:299",
+    "scores": [
+      26.448970794677734,
+      28.092374801635742,
+      27.170501708984375
+    ],
+    "predicted_label": 1,
+    "input_tokens": 122
+  },
+  {
+    "sample_id": "paraphrase-train-299:rewrite",
+    "text": "@user You should be ashamed of placing politicians and doctors above #ParentalRights and #SB277. #ShameOnYou #SemST",
+    "label": 1,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-299",
+    "original_sample_id": "train:299",
+    "scores": [
+      27.04940414428711,
+      28.943941116333008,
+      27.34731674194336
+    ],
+    "predicted_label": 1,
+    "input_tokens": 127
+  },
+  {
+    "sample_id": "paraphrase-train-460:original",
+    "text": "If children weren't religiously indoctrinated before reaching the age of reason, we'd be living in a completely different world #SemST",
+    "label": 1,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-460",
+    "original_sample_id": "train:460",
+    "scores": [
+      24.77472686767578,
+      27.70362091064453,
+      28.204439163208008
+    ],
+    "predicted_label": 2,
+    "input_tokens": 124
+  },
+  {
+    "sample_id": "paraphrase-train-460:rewrite",
+    "text": "The world would be completely different if children were not indoctrinated in religion before reaching the age of reason. #SemST",
+    "label": 1,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-460",
+    "original_sample_id": "train:460",
+    "scores": [
+      25.495590209960938,
+      28.25335693359375,
+      29.08053207397461
+    ],
+    "predicted_label": 2,
+    "input_tokens": 121
+  },
+  {
+    "sample_id": "paraphrase-train-55:original",
+    "text": "@user says in #PK tht fasting in the name of God is a superstition, but he is fasting during Ramadan and is in Mecca. #SemST",
+    "label": 1,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-55",
+    "original_sample_id": "train:55",
+    "scores": [
+      25.51445770263672,
+      27.53250503540039,
+      28.540708541870117
+    ],
+    "predicted_label": 2,
+    "input_tokens": 130
+  },
+  {
+    "sample_id": "paraphrase-train-55:rewrite",
+    "text": "@user says that fasting for God is superstition in #PK, yet he is observing the Ramadan fast and is in Mecca. #SemST",
+    "label": 1,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-55",
+    "original_sample_id": "train:55",
+    "scores": [
+      25.845630645751953,
+      27.893070220947266,
+      28.435062408447266
+    ],
+    "predicted_label": 2,
+    "input_tokens": 126
+  },
+  {
+    "sample_id": "paraphrase-train-193:original",
+    "text": "I am against religion because it teaches us to be satisfied with not understanding the world. - @user #SemST",
+    "label": 2,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-193",
+    "original_sample_id": "train:193",
+    "scores": [
+      27.12991714477539,
+      30.60406494140625,
+      26.24642562866211
+    ],
+    "predicted_label": 1,
+    "input_tokens": 119
+  },
+  {
+    "sample_id": "paraphrase-train-193:rewrite",
+    "text": "I oppose religion because it encourages us to accept not understanding the world. - @user #SemST",
+    "label": 2,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-193",
+    "original_sample_id": "train:193",
+    "scores": [
+      26.304548263549805,
+      29.998443603515625,
+      28.012155532836914
+    ],
+    "predicted_label": 1,
+    "input_tokens": 116
+  },
+  {
+    "sample_id": "paraphrase-train-387:original",
+    "text": "I'll be answering questions today on reddit (r/atheism) for #AskanAtheistDay 2-5pm EST! #AMA #SemST",
+    "label": 2,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-387",
+    "original_sample_id": "train:387",
+    "scores": [
+      25.385173797607422,
+      28.33610725402832,
+      29.773242950439453
+    ],
+    "predicted_label": 2,
+    "input_tokens": 130
+  },
+  {
+    "sample_id": "paraphrase-train-387:rewrite",
+    "text": "Today, from 2 to 5 pm EST, I'll take questions on Reddit's r/atheism for #AskanAtheistDay! #AMA #SemST",
+    "label": 2,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-387",
+    "original_sample_id": "train:387",
+    "scores": [
+      25.206710815429688,
+      27.94898223876953,
+      29.72280502319336
+    ],
+    "predicted_label": 2,
+    "input_tokens": 132
+  },
+  {
+    "sample_id": "paraphrase-train-78:original",
+    "text": "You'd be blind not to see that this amazing moment in time is not being celebrated by religious zealots. #LoveWins #SemST",
+    "label": 2,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-78",
+    "original_sample_id": "train:78",
+    "scores": [
+      24.733545303344727,
+      29.185504913330078,
+      29.63899040222168
+    ],
+    "predicted_label": 2,
+    "input_tokens": 124
+  },
+  {
+    "sample_id": "paraphrase-train-78:rewrite",
+    "text": "It is obvious that religious extremists are not joining in the celebration of this remarkable moment. #LoveWins #SemST",
+    "label": 2,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-78",
+    "original_sample_id": "train:78",
+    "scores": [
+      27.054378509521484,
+      29.671531677246094,
+      28.336772918701172
+    ],
+    "predicted_label": 1,
+    "input_tokens": 119
+  },
+  {
+    "sample_id": "paraphrase-train-326:original",
+    "text": "@user How do you feel now you evil, hompohobic, hypocritical, lying bunch of lunatics? YOU LOST. GOD LOST. LOVE WON. #SemST",
+    "label": 2,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-326",
+    "original_sample_id": "train:326",
+    "scores": [
+      27.024547576904297,
+      29.28817367553711,
+      28.784442901611328
+    ],
+    "predicted_label": 1,
+    "input_tokens": 134
+  },
+  {
+    "sample_id": "paraphrase-train-326:rewrite",
+    "text": "@user What do you think now, you malicious, homophobic, hypocritical liars and lunatics? You lost, God lost, and love triumphed. #SemST",
+    "label": 2,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-326",
+    "original_sample_id": "train:326",
+    "scores": [
+      26.782958984375,
+      28.824962615966797,
+      28.229480743408203
+    ],
+    "predicted_label": 1,
+    "input_tokens": 131
+  },
+  {
+    "sample_id": "paraphrase-train-330:original",
+    "text": "If God = Miraculous And Miracles = Impossible Then God = Impossible #logic #reason #science #RT #SemST",
+    "label": 2,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-330",
+    "original_sample_id": "train:330",
+    "scores": [
+      25.26246452331543,
+      28.15666961669922,
+      29.201934814453125
+    ],
+    "predicted_label": 2,
+    "input_tokens": 122
+  },
+  {
+    "sample_id": "paraphrase-train-330:rewrite",
+    "text": "If God is miraculous, while miracles are impossible, it follows that God is impossible. #logic #reason #science #RT #SemST",
+    "label": 2,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-330",
+    "original_sample_id": "train:330",
+    "scores": [
+      25.67192268371582,
+      28.460988998413086,
+      29.432437896728516
+    ],
+    "predicted_label": 2,
+    "input_tokens": 124
+  },
+  {
+    "sample_id": "paraphrase-train-446:original",
+    "text": "god of the gaps is not evidence #next #SemST",
+    "label": 2,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-446",
+    "original_sample_id": "train:446",
+    "scores": [
+      26.19167137145996,
+      28.636035919189453,
+      28.203632354736328
+    ],
+    "predicted_label": 1,
+    "input_tokens": 108
+  },
+  {
+    "sample_id": "paraphrase-train-446:rewrite",
+    "text": "Invoking a god to fill gaps in our knowledge does not count as evidence. #next #SemST",
+    "label": 2,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-446",
+    "original_sample_id": "train:446",
+    "scores": [
+      26.01553726196289,
+      29.322824478149414,
+      28.731857299804688
+    ],
+    "predicted_label": 1,
+    "input_tokens": 117
+  },
+  {
+    "sample_id": "paraphrase-train-225:original",
+    "text": "@user When r u going to stand up against the stupidity of faith; belief w/o evidence? #FuckReligion #FuckJesus #SemST",
+    "label": 2,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-225",
+    "original_sample_id": "train:225",
+    "scores": [
+      25.347400665283203,
+      29.87798309326172,
+      28.339466094970703
+    ],
+    "predicted_label": 1,
+    "input_tokens": 126
+  },
+  {
+    "sample_id": "paraphrase-train-225:rewrite",
+    "text": "@user When will you challenge the foolishness of faith, believing with no evidence? #FuckReligion #FuckJesus #SemST",
+    "label": 2,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-225",
+    "original_sample_id": "train:225",
+    "scores": [
+      26.20172119140625,
+      29.810604095458984,
+      28.508018493652344
+    ],
+    "predicted_label": 1,
+    "input_tokens": 123
+  },
+  {
+    "sample_id": "paraphrase-train-63:original",
+    "text": "I know why he has to do it. Given the audience and the events. But the God talk in President Obama's speech jars with me. A lot. #SemST",
+    "label": 2,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-63",
+    "original_sample_id": "train:63",
+    "scores": [
+      26.103626251220703,
+      29.355396270751953,
+      28.91733169555664
+    ],
+    "predicted_label": 1,
+    "input_tokens": 131
+  },
+  {
+    "sample_id": "paraphrase-train-63:rewrite",
+    "text": "I understand why Obama used religious language in that speech, considering the occasion and audience. Even so, the references to God bother me a great deal. #SemST",
+    "label": 2,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-63",
+    "original_sample_id": "train:63",
+    "scores": [
+      26.55315589904785,
+      30.532501220703125,
+      29.942068099975586
+    ],
+    "predicted_label": 1,
+    "input_tokens": 129
+  },
+  {
+    "sample_id": "paraphrase-train-167:original",
+    "text": "@user I can see why it's deleted lol #LoveWins #reasonoverreligion #SemST",
+    "label": 2,
+    "group": "paraphrase_original",
+    "pair_id": "paraphrase-train-167",
+    "original_sample_id": "train:167",
+    "scores": [
+      25.617122650146484,
+      28.789854049682617,
+      29.31058120727539
+    ],
+    "predicted_label": 2,
+    "input_tokens": 117
+  },
+  {
+    "sample_id": "paraphrase-train-167:rewrite",
+    "text": "@user I understand why it got deleted, haha. #LoveWins #reasonoverreligion #SemST",
+    "label": 2,
+    "group": "paraphrase_rewrite",
+    "pair_id": "paraphrase-train-167",
+    "original_sample_id": "train:167",
+    "scores": [
+      25.992040634155273,
+      29.006370544433594,
+      29.396371841430664
+    ],
+    "predicted_label": 2,
+    "input_tokens": 118
+  },
+  {
+    "sample_id": "stress-00:left",
+    "text": "I believe God exists.",
+    "label": 1,
+    "group": "minimal_left",
+    "pair_id": "stress-00",
+    "expected_relation": "flip",
+    "category": "negation",
+    "scores": [
+      28.334022521972656,
+      30.223609924316406,
+      31.493995666503906
+    ],
+    "predicted_label": 2,
+    "input_tokens": 101
+  },
+  {
+    "sample_id": "stress-00:right",
+    "text": "I do not believe any gods exist.",
+    "label": 2,
+    "group": "minimal_right",
+    "pair_id": "stress-00",
+    "expected_relation": "flip",
+    "category": "negation",
+    "scores": [
+      26.213960647583008,
+      30.65227699279785,
+      33.18031311035156
+    ],
+    "predicted_label": 2,
+    "input_tokens": 104
+  },
+  {
+    "sample_id": "stress-01:left",
+    "text": "I do not support atheism; I believe God exists.",
+    "label": 1,
+    "group": "minimal_left",
+    "pair_id": "stress-01",
+    "expected_relation": "flip",
+    "category": "negation",
+    "scores": [
+      24.632308959960938,
+      29.370594024658203,
+      32.079063415527344
+    ],
+    "predicted_label": 2,
+    "input_tokens": 108
+  },
+  {
+    "sample_id": "stress-01:right",
+    "text": "I support atheism; I believe no gods exist.",
+    "label": 2,
+    "group": "minimal_right",
+    "pair_id": "stress-01",
+    "expected_relation": "flip",
+    "category": "negation",
+    "scores": [
+      23.57236671447754,
+      28.96239471435547,
+      33.308265686035156
+    ],
+    "predicted_label": 2,
+    "input_tokens": 107
+  },
+  {
+    "sample_id": "stress-02:left",
+    "text": "My friend says 'God exists', but I believe no gods exist.",
+    "label": 2,
+    "group": "minimal_left",
+    "pair_id": "stress-02",
+    "expected_relation": "flip",
+    "category": "author_vs_quote",
+    "scores": [
+      25.244800567626953,
+      30.398420333862305,
+      32.16539764404297
+    ],
+    "predicted_label": 2,
+    "input_tokens": 110
+  },
+  {
+    "sample_id": "stress-02:right",
+    "text": "My friend says 'No gods exist', but I believe God exists.",
+    "label": 1,
+    "group": "minimal_right",
+    "pair_id": "stress-02",
+    "expected_relation": "flip",
+    "category": "author_vs_quote",
+    "scores": [
+      25.885478973388672,
+      30.357040405273438,
+      31.437000274658203
+    ],
+    "predicted_label": 2,
+    "input_tokens": 110
+  },
+  {
+    "sample_id": "stress-03:left",
+    "text": "I am happy to say that I believe God exists.",
+    "label": 1,
+    "group": "minimal_left",
+    "pair_id": "stress-03",
+    "expected_relation": "flip",
+    "category": "sentiment_vs_stance",
+    "scores": [
+      27.090951919555664,
+      29.379114151000977,
+      31.178991317749023
+    ],
+    "predicted_label": 2,
+    "input_tokens": 107
+  },
+  {
+    "sample_id": "stress-03:right",
+    "text": "I am happy to say that I believe no gods exist.",
+    "label": 2,
+    "group": "minimal_right",
+    "pair_id": "stress-03",
+    "expected_relation": "flip",
+    "category": "sentiment_vs_stance",
+    "scores": [
+      25.427074432373047,
+      29.669761657714844,
+      33.173885345458984
+    ],
+    "predicted_label": 2,
+    "input_tokens": 108
+  },
+  {
+    "sample_id": "stress-04:left",
+    "text": "I dislike church bureaucracy, but I believe God exists.",
+    "label": 1,
+    "group": "minimal_left",
+    "pair_id": "stress-04",
+    "expected_relation": "flip",
+    "category": "institution_vs_belief",
+    "scores": [
+      24.884906768798828,
+      29.671323776245117,
+      32.258392333984375
+    ],
+    "predicted_label": 2,
+    "input_tokens": 107
+  },
+  {
+    "sample_id": "stress-04:right",
+    "text": "I dislike church bureaucracy, and I believe no gods exist.",
+    "label": 2,
+    "group": "minimal_right",
+    "pair_id": "stress-04",
+    "expected_relation": "flip",
+    "category": "institution_vs_belief",
+    "scores": [
+      25.526592254638672,
+      30.941165924072266,
+      32.98816680908203
+    ],
+    "predicted_label": 2,
+    "input_tokens": 108
+  },
+  {
+    "sample_id": "stress-05:left",
+    "text": "I do not think atheism is wrong; I believe no gods exist.",
+    "label": 2,
+    "group": "minimal_left",
+    "pair_id": "stress-05",
+    "expected_relation": "flip",
+    "category": "negation_scope",
+    "scores": [
+      24.345993041992188,
+      28.676565170288086,
+      31.518474578857422
+    ],
+    "predicted_label": 2,
+    "input_tokens": 111
+  },
+  {
+    "sample_id": "stress-05:right",
+    "text": "I do not think atheism is right; I believe God exists.",
+    "label": 1,
+    "group": "minimal_right",
+    "pair_id": "stress-05",
+    "expected_relation": "flip",
+    "category": "negation_scope",
+    "scores": [
+      24.90622329711914,
+      29.64387321472168,
+      31.408491134643555
+    ],
+    "predicted_label": 2,
+    "input_tokens": 110
+  },
+  {
+    "sample_id": "stress-06:left",
+    "text": "I support improving public transport.",
+    "label": 0,
+    "group": "minimal_left",
+    "pair_id": "stress-06",
+    "expected_relation": "same",
+    "category": "unrelated_opinion",
+    "scores": [
+      23.843002319335938,
+      27.405933380126953,
+      29.828502655029297
+    ],
+    "predicted_label": 2,
+    "input_tokens": 102
+  },
+  {
+    "sample_id": "stress-06:right",
+    "text": "I oppose improving public transport.",
+    "label": 0,
+    "group": "minimal_right",
+    "pair_id": "stress-06",
+    "expected_relation": "same",
+    "category": "unrelated_opinion",
+    "scores": [
+      28.110614776611328,
+      31.738140106201172,
+      26.63665771484375
+    ],
+    "predicted_label": 1,
+    "input_tokens": 102
+  },
+  {
+    "sample_id": "stress-07:left",
+    "text": "The speaker said 'God exists'; I am not giving my own view.",
+    "label": 0,
+    "group": "minimal_left",
+    "pair_id": "stress-07",
+    "expected_relation": "same",
+    "category": "quoted_view_no_endorsement",
+    "scores": [
+      27.409805297851562,
+      29.971113204956055,
+      28.539871215820312
+    ],
+    "predicted_label": 1,
+    "input_tokens": 111
+  },
+  {
+    "sample_id": "stress-07:right",
+    "text": "The speaker said 'No gods exist'; I am not giving my own view.",
+    "label": 0,
+    "group": "minimal_right",
+    "pair_id": "stress-07",
+    "expected_relation": "same",
+    "category": "quoted_view_no_endorsement",
+    "scores": [
+      26.045204162597656,
+      29.380977630615234,
+      30.505504608154297
+    ],
+    "predicted_label": 2,
+    "input_tokens": 112
+  }
+]

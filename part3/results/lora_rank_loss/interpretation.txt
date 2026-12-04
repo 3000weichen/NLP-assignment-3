@@ -1,0 +1,20 @@
+Prompting and LoRA first-round audit, 2026-12-04
+
+The local extracted runs are 20261204_142707_all (prompting completed, all-mode training interrupted) and 20261204_143958_lora (four training configurations completed). Both have runtime environment records. Four best adapter files are present; checksums saved separately. Fixed protocol equality, fit/dev separation, three epoch histories, earliest best-epoch selection, 74 best-epoch predictions and recomputed macro-F1 were independently checked.
+
+Runtime incident (user report, raw traceback not independently inspected): the first bash run.sh all completed prompting, then failed at model.train() when transformers 5.25 attempted to fetch an optional CUDA activation kernel from Hugging Face Hub. The fetch encountered 429 and repository trust-verification errors. User reports no code changes; retried with USE_HUB_KERNELS=NO and bash run.sh lora, using standard PyTorch kernels. The prompting run was manually zipped using the same packaging approach because the automatic all-mode packaging was never reached. See runtime_incident.json. Do not describe the interrupted attempt as a completed all-mode training run or discard its completed prompting results. Future baselines and adaptation runs should set the backend override consistently.
+
+Prompting dev macro-F1: zero-shot .2738; one example per class seeds0/3/5 .1313/.2422/.1504; three per class .1775/.1769/.1901; reverse the same shots1 seed0 examples .2072. Increasing examples did not help these conditions and induced favor-heavy predictions. Order affected the same-example control; one paired reversal does not estimate an average order effect. Restricted sampling macro-F1 ranged .2596-.3812; not free-form generation and not evidence that sampling reliably improves over argmax.
+
+LoRA best dev scores (all best at epoch3):
+rank8 ordinary: accuracy .8514, macro-F1 .8446.
+rank8 weighted: accuracy .8378, macro-F1 .8272.
+rank16 ordinary: accuracy .8649, macro-F1 .8568.
+rank16 weighted: accuracy .8378, macro-F1 .8321.
+Rank8 adapters have 2,179,072 trainable parameters; rank16 have 4,358,144. The best two ordinary-loss accuracies differ by one dev example (63 vs64 of74). Avoid claiming a robust rank advantage from that difference.
+
+Class weights were fit-only [1.4627,.5632,1.8491]. They did not improve the selected dev score in this first-round LoRA experiment. This does not invalidate their Project2 benefit: encoder, objective, optimizer, data representation and existing pretrained information differ. More weight can trade precision against recall and is not universally beneficial.
+
+Major limitations: epochs and configurations selected on the same inspected dev; one training seed per configuration; large epoch fluctuations (rank16 ordinary macro-F1 .8008 -> .6624 -> .8568); no independent outer/test score yet. The fit set includes the previous59 calibration samples, so those are not independent calibration data after adapter training. No significance or generalization superiority claim. Comparing these dev-selected LoRA scores to Project1/2 CV means would be unfair.
+
+Next: stop idle GPU after local backups; prepare follow-up offline. Replicate the fixed ordinary-loss candidate with multiple training seeds, rerun zero-shot under the same standard-kernel backend, freeze a selection procedure, then matched outer-fold comparison and the mandatory OOD/paraphrase/extra-stress tests. All adapters must be loaded with their pinned base revision. Current evidence supports task adaptation as promising, not the project being complete.

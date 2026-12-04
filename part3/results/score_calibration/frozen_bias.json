@@ -1,0 +1,10 @@
+{
+  "bias": {
+    "none": 0.0,
+    "against": -1.5,
+    "favor": -2.0
+  },
+  "calibration_macro_f1": 0.4198148467598182,
+  "selected_before_dev_evaluation": true,
+  "selection": "Calibration macro-F1; ties smallest squared bias norm then lexicographic"
+}

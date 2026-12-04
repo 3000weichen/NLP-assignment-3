@@ -1,0 +1,191 @@
+[
+  {
+    "epoch": 1,
+    "training_loss": 0.8301809338352256,
+    "training_seconds": 19.238702196860686,
+    "dev": {
+      "n": 74,
+      "accuracy": 0.7027027027027027,
+      "macro_f1": 0.6952040275569688,
+      "stance_f1": 0.6898648648648649,
+      "class_report": {
+        "none": {
+          "precision": 0.7058823529411765,
+          "recall": 0.7058823529411765,
+          "f1-score": 0.7058823529411765,
+          "support": 17.0
+        },
+        "against": {
+          "precision": 0.9,
+          "recall": 0.6136363636363636,
+          "f1-score": 0.7297297297297297,
+          "support": 44.0
+        },
+        "favor": {
+          "precision": 0.48148148148148145,
+          "recall": 1.0,
+          "f1-score": 0.65,
+          "support": 13.0
+        },
+        "accuracy": 0.7027027027027027,
+        "macro avg": {
+          "precision": 0.6957879448075527,
+          "recall": 0.7731729055258466,
+          "f1-score": 0.6952040275569688,
+          "support": 74.0
+        },
+        "weighted avg": {
+          "precision": 0.7818818818818819,
+          "recall": 0.7027027027027027,
+          "f1-score": 0.7102447041636231,
+          "support": 74.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          12,
+          3,
+          2
+        ],
+        [
+          5,
+          27,
+          12
+        ],
+        [
+          0,
+          0,
+          13
+        ]
+      ],
+      "inference_seconds": 3.143882133066654
+    },
+    "peak_allocated_gpu_gib": 7.22736120223999
+  },
+  {
+    "epoch": 2,
+    "training_loss": 0.5198044638709937,
+    "training_seconds": 19.377156398957595,
+    "dev": {
+      "n": 74,
+      "accuracy": 0.7837837837837838,
+      "macro_f1": 0.7450389424368118,
+      "stance_f1": 0.7627197039777983,
+      "class_report": {
+        "none": {
+          "precision": 0.7857142857142857,
+          "recall": 0.6470588235294118,
+          "f1-score": 0.7096774193548387,
+          "support": 17.0
+        },
+        "against": {
+          "precision": 0.78,
+          "recall": 0.8863636363636364,
+          "f1-score": 0.8297872340425532,
+          "support": 44.0
+        },
+        "favor": {
+          "precision": 0.8,
+          "recall": 0.6153846153846154,
+          "f1-score": 0.6956521739130435,
+          "support": 13.0
+        },
+        "accuracy": 0.7837837837837838,
+        "macro avg": {
+          "precision": 0.7885714285714286,
+          "recall": 0.7162690250925546,
+          "f1-score": 0.7450389424368118,
+          "support": 74.0
+        },
+        "weighted avg": {
+          "precision": 0.7848262548262548,
+          "recall": 0.7837837837837838,
+          "f1-score": 0.7786301714564076,
+          "support": 74.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          11,
+          6,
+          0
+        ],
+        [
+          3,
+          39,
+          2
+        ],
+        [
+          0,
+          5,
+          8
+        ]
+      ],
+      "inference_seconds": 3.127167814876884
+    },
+    "peak_allocated_gpu_gib": 7.241776943206787
+  },
+  {
+    "epoch": 3,
+    "training_loss": 0.30972075327711346,
+    "training_seconds": 19.368059142958373,
+    "dev": {
+      "n": 74,
+      "accuracy": 0.8378378378378378,
+      "macro_f1": 0.827159361819182,
+      "stance_f1": 0.8196864111498258,
+      "class_report": {
+        "none": {
+          "precision": 0.7619047619047619,
+          "recall": 0.9411764705882353,
+          "f1-score": 0.8421052631578947,
+          "support": 17.0
+        },
+        "against": {
+          "precision": 0.9210526315789473,
+          "recall": 0.7954545454545454,
+          "f1-score": 0.8536585365853658,
+          "support": 44.0
+        },
+        "favor": {
+          "precision": 0.7333333333333333,
+          "recall": 0.8461538461538461,
+          "f1-score": 0.7857142857142857,
+          "support": 13.0
+        },
+        "accuracy": 0.8378378378378378,
+        "macro avg": {
+          "precision": 0.8054302422723475,
+          "recall": 0.8609282873988756,
+          "f1-score": 0.827159361819182,
+          "support": 74.0
+        },
+        "weighted avg": {
+          "precision": 0.8515139199349725,
+          "recall": 0.8378378378378378,
+          "f1-score": 0.8390682540233246,
+          "support": 74.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          16,
+          1,
+          0
+        ],
+        [
+          5,
+          35,
+          4
+        ],
+        [
+          0,
+          2,
+          11
+        ]
+      ],
+      "inference_seconds": 3.117362970020622
+    },
+    "peak_allocated_gpu_gib": 7.246650218963623
+  }
+]

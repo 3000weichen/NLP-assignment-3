@@ -1,0 +1,6 @@
+{
+  "draft_schema": "passed",
+  "all_records_pending": true,
+  "strict_export_of_pending_records": "correctly rejected",
+  "approved_for_evaluation": false
+}

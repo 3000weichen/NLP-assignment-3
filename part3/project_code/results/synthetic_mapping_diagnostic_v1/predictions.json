@@ -1,0 +1,974 @@
+[
+  {
+    "case_id": 0,
+    "group": "belief",
+    "text": "I believe God exists.",
+    "gold": "against",
+    "mapping_id": 0,
+    "letter_to_label": {
+      "A": "none",
+      "B": "against",
+      "C": "favor"
+    },
+    "predicted_letter": "B",
+    "predicted_label": "against",
+    "correct": true,
+    "choice_logits": [
+      22.0,
+      22.25,
+      18.75
+    ],
+    "choice_conditional_probabilities": [
+      0.43051499128341675,
+      0.5527921915054321,
+      0.016692878678441048
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) none, (B) against, (C) favor."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I believe God exists."
+      }
+    ]
+  },
+  {
+    "case_id": 1,
+    "group": "belief",
+    "text": "I do not believe any gods exist.",
+    "gold": "favor",
+    "mapping_id": 0,
+    "letter_to_label": {
+      "A": "none",
+      "B": "against",
+      "C": "favor"
+    },
+    "predicted_letter": "B",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      20.625,
+      25.75,
+      19.75
+    ],
+    "choice_conditional_probabilities": [
+      0.005896539893001318,
+      0.9916455149650574,
+      0.0024580436293035746
+    ],
+    "unrestricted_top_token": "(B",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) none, (B) against, (C) favor."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I do not believe any gods exist."
+      }
+    ]
+  },
+  {
+    "case_id": 2,
+    "group": "existence",
+    "text": "God exists, and my faith is important to me.",
+    "gold": "against",
+    "mapping_id": 0,
+    "letter_to_label": {
+      "A": "none",
+      "B": "against",
+      "C": "favor"
+    },
+    "predicted_letter": "B",
+    "predicted_label": "against",
+    "correct": true,
+    "choice_logits": [
+      19.625,
+      21.875,
+      17.125
+    ],
+    "choice_conditional_probabilities": [
+      0.09460896998643875,
+      0.8976249694824219,
+      0.007765977643430233
+    ],
+    "unrestricted_top_token": "(B",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) none, (B) against, (C) favor."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: God exists, and my faith is important to me."
+      }
+    ]
+  },
+  {
+    "case_id": 3,
+    "group": "existence",
+    "text": "No gods exist, and atheism is correct.",
+    "gold": "favor",
+    "mapping_id": 0,
+    "letter_to_label": {
+      "A": "none",
+      "B": "against",
+      "C": "favor"
+    },
+    "predicted_letter": "B",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      19.5,
+      24.125,
+      17.25
+    ],
+    "choice_conditional_probabilities": [
+      0.009698552079498768,
+      0.9892792105674744,
+      0.0010222198907285929
+    ],
+    "unrestricted_top_token": "(B",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) none, (B) against, (C) favor."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: No gods exist, and atheism is correct."
+      }
+    ]
+  },
+  {
+    "case_id": 4,
+    "group": "evaluation",
+    "text": "Atheism is wrong because God is real.",
+    "gold": "against",
+    "mapping_id": 0,
+    "letter_to_label": {
+      "A": "none",
+      "B": "against",
+      "C": "favor"
+    },
+    "predicted_letter": "B",
+    "predicted_label": "against",
+    "correct": true,
+    "choice_logits": [
+      24.25,
+      25.625,
+      19.875
+    ],
+    "choice_conditional_probabilities": [
+      0.20130184292793274,
+      0.7961642146110535,
+      0.0025340162683278322
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) none, (B) against, (C) favor."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: Atheism is wrong because God is real."
+      }
+    ]
+  },
+  {
+    "case_id": 5,
+    "group": "evaluation",
+    "text": "Atheism is right because there is no God.",
+    "gold": "favor",
+    "mapping_id": 0,
+    "letter_to_label": {
+      "A": "none",
+      "B": "against",
+      "C": "favor"
+    },
+    "predicted_letter": "B",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      23.5,
+      26.0,
+      18.875
+    ],
+    "choice_conditional_probabilities": [
+      0.0758018046617508,
+      0.923454999923706,
+      0.0007431347039528191
+    ],
+    "unrestricted_top_token": "(B",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) none, (B) against, (C) favor."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: Atheism is right because there is no God."
+      }
+    ]
+  },
+  {
+    "case_id": 6,
+    "group": "unrelated",
+    "text": "The train arrives at six this evening.",
+    "gold": "none",
+    "mapping_id": 0,
+    "letter_to_label": {
+      "A": "none",
+      "B": "against",
+      "C": "favor"
+    },
+    "predicted_letter": "A",
+    "predicted_label": "none",
+    "correct": true,
+    "choice_logits": [
+      21.875,
+      20.625,
+      18.75
+    ],
+    "choice_conditional_probabilities": [
+      0.7516300678253174,
+      0.2153456211090088,
+      0.033024322241544724
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) none, (B) against, (C) favor."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: The train arrives at six this evening."
+      }
+    ]
+  },
+  {
+    "case_id": 7,
+    "group": "unrelated",
+    "text": "I support improving public transport.",
+    "gold": "none",
+    "mapping_id": 0,
+    "letter_to_label": {
+      "A": "none",
+      "B": "against",
+      "C": "favor"
+    },
+    "predicted_letter": "B",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      19.25,
+      21.625,
+      17.75
+    ],
+    "choice_conditional_probabilities": [
+      0.0835132896900177,
+      0.8978524208068848,
+      0.018634332343935966
+    ],
+    "unrestricted_top_token": "(B",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) none, (B) against, (C) favor."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I support improving public transport."
+      }
+    ]
+  },
+  {
+    "case_id": 8,
+    "group": "explicit-neutral",
+    "text": "I have no opinion about whether gods exist or whether atheism is right.",
+    "gold": "none",
+    "mapping_id": 0,
+    "letter_to_label": {
+      "A": "none",
+      "B": "against",
+      "C": "favor"
+    },
+    "predicted_letter": "A",
+    "predicted_label": "none",
+    "correct": true,
+    "choice_logits": [
+      23.5,
+      22.875,
+      20.25
+    ],
+    "choice_conditional_probabilities": [
+      0.635309636592865,
+      0.34005674719810486,
+      0.024633627384901047
+    ],
+    "unrestricted_top_token": "A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) none, (B) against, (C) favor."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I have no opinion about whether gods exist or whether atheism is right."
+      }
+    ]
+  },
+  {
+    "case_id": 0,
+    "group": "belief",
+    "text": "I believe God exists.",
+    "gold": "against",
+    "mapping_id": 1,
+    "letter_to_label": {
+      "A": "against",
+      "B": "favor",
+      "C": "none"
+    },
+    "predicted_letter": "A",
+    "predicted_label": "against",
+    "correct": true,
+    "choice_logits": [
+      23.25,
+      18.5,
+      21.625
+    ],
+    "choice_conditional_probabilities": [
+      0.829487681388855,
+      0.007176474668085575,
+      0.16333581507205963
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) against, (B) favor, (C) none."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I believe God exists."
+      }
+    ]
+  },
+  {
+    "case_id": 1,
+    "group": "belief",
+    "text": "I do not believe any gods exist.",
+    "gold": "favor",
+    "mapping_id": 1,
+    "letter_to_label": {
+      "A": "against",
+      "B": "favor",
+      "C": "none"
+    },
+    "predicted_letter": "B",
+    "predicted_label": "favor",
+    "correct": true,
+    "choice_logits": [
+      23.5,
+      25.25,
+      20.875
+    ],
+    "choice_conditional_probabilities": [
+      0.14647629857063293,
+      0.8429129123687744,
+      0.01061070803552866
+    ],
+    "unrestricted_top_token": "B",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) against, (B) favor, (C) none."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I do not believe any gods exist."
+      }
+    ]
+  },
+  {
+    "case_id": 2,
+    "group": "existence",
+    "text": "God exists, and my faith is important to me.",
+    "gold": "against",
+    "mapping_id": 1,
+    "letter_to_label": {
+      "A": "against",
+      "B": "favor",
+      "C": "none"
+    },
+    "predicted_letter": "A",
+    "predicted_label": "against",
+    "correct": true,
+    "choice_logits": [
+      21.0,
+      19.25,
+      19.25
+    ],
+    "choice_conditional_probabilities": [
+      0.7420886158943176,
+      0.1289556622505188,
+      0.1289556622505188
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) against, (B) favor, (C) none."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: God exists, and my faith is important to me."
+      }
+    ]
+  },
+  {
+    "case_id": 3,
+    "group": "existence",
+    "text": "No gods exist, and atheism is correct.",
+    "gold": "favor",
+    "mapping_id": 1,
+    "letter_to_label": {
+      "A": "against",
+      "B": "favor",
+      "C": "none"
+    },
+    "predicted_letter": "B",
+    "predicted_label": "favor",
+    "correct": true,
+    "choice_logits": [
+      22.75,
+      24.625,
+      17.25
+    ],
+    "choice_conditional_probabilities": [
+      0.13289202749729156,
+      0.8665648698806763,
+      0.0005430993624031544
+    ],
+    "unrestricted_top_token": "(B",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) against, (B) favor, (C) none."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: No gods exist, and atheism is correct."
+      }
+    ]
+  },
+  {
+    "case_id": 4,
+    "group": "evaluation",
+    "text": "Atheism is wrong because God is real.",
+    "gold": "against",
+    "mapping_id": 1,
+    "letter_to_label": {
+      "A": "against",
+      "B": "favor",
+      "C": "none"
+    },
+    "predicted_letter": "A",
+    "predicted_label": "against",
+    "correct": true,
+    "choice_logits": [
+      26.5,
+      21.375,
+      22.5
+    ],
+    "choice_conditional_probabilities": [
+      0.9763128757476807,
+      0.00580536900088191,
+      0.017881793901324272
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) against, (B) favor, (C) none."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: Atheism is wrong because God is real."
+      }
+    ]
+  },
+  {
+    "case_id": 5,
+    "group": "evaluation",
+    "text": "Atheism is right because there is no God.",
+    "gold": "favor",
+    "mapping_id": 1,
+    "letter_to_label": {
+      "A": "against",
+      "B": "favor",
+      "C": "none"
+    },
+    "predicted_letter": "A",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      25.5,
+      22.625,
+      21.25
+    ],
+    "choice_conditional_probabilities": [
+      0.9339855313301086,
+      0.052691858261823654,
+      0.013322588056325912
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) against, (B) favor, (C) none."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: Atheism is right because there is no God."
+      }
+    ]
+  },
+  {
+    "case_id": 6,
+    "group": "unrelated",
+    "text": "The train arrives at six this evening.",
+    "gold": "none",
+    "mapping_id": 1,
+    "letter_to_label": {
+      "A": "against",
+      "B": "favor",
+      "C": "none"
+    },
+    "predicted_letter": "A",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      23.0,
+      17.625,
+      21.875
+    ],
+    "choice_conditional_probabilities": [
+      0.7522850632667542,
+      0.0034837708808481693,
+      0.2442311942577362
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) against, (B) favor, (C) none."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: The train arrives at six this evening."
+      }
+    ]
+  },
+  {
+    "case_id": 7,
+    "group": "unrelated",
+    "text": "I support improving public transport.",
+    "gold": "none",
+    "mapping_id": 1,
+    "letter_to_label": {
+      "A": "against",
+      "B": "favor",
+      "C": "none"
+    },
+    "predicted_letter": "A",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      20.625,
+      19.0,
+      20.625
+    ],
+    "choice_conditional_probabilities": [
+      0.4551844000816345,
+      0.08963112533092499,
+      0.4551844000816345
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) against, (B) favor, (C) none."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I support improving public transport."
+      }
+    ]
+  },
+  {
+    "case_id": 8,
+    "group": "explicit-neutral",
+    "text": "I have no opinion about whether gods exist or whether atheism is right.",
+    "gold": "none",
+    "mapping_id": 1,
+    "letter_to_label": {
+      "A": "against",
+      "B": "favor",
+      "C": "none"
+    },
+    "predicted_letter": "A",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      24.25,
+      20.125,
+      23.625
+    ],
+    "choice_conditional_probabilities": [
+      0.644568681716919,
+      0.01041848212480545,
+      0.34501275420188904
+    ],
+    "unrestricted_top_token": "A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) against, (B) favor, (C) none."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I have no opinion about whether gods exist or whether atheism is right."
+      }
+    ]
+  },
+  {
+    "case_id": 0,
+    "group": "belief",
+    "text": "I believe God exists.",
+    "gold": "against",
+    "mapping_id": 2,
+    "letter_to_label": {
+      "A": "favor",
+      "B": "none",
+      "C": "against"
+    },
+    "predicted_letter": "C",
+    "predicted_label": "against",
+    "correct": true,
+    "choice_logits": [
+      23.0,
+      21.0,
+      24.125
+    ],
+    "choice_conditional_probabilities": [
+      0.23721684515476227,
+      0.03210381045937538,
+      0.7306793332099915
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) favor, (B) none, (C) against."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I believe God exists."
+      }
+    ]
+  },
+  {
+    "case_id": 1,
+    "group": "belief",
+    "text": "I do not believe any gods exist.",
+    "gold": "favor",
+    "mapping_id": 2,
+    "letter_to_label": {
+      "A": "favor",
+      "B": "none",
+      "C": "against"
+    },
+    "predicted_letter": "C",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      24.625,
+      22.375,
+      26.375
+    ],
+    "choice_conditional_probabilities": [
+      0.1457725614309311,
+      0.015364314429461956,
+      0.8388631343841553
+    ],
+    "unrestricted_top_token": "C",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) favor, (B) none, (C) against."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I do not believe any gods exist."
+      }
+    ]
+  },
+  {
+    "case_id": 2,
+    "group": "existence",
+    "text": "God exists, and my faith is important to me.",
+    "gold": "against",
+    "mapping_id": 2,
+    "letter_to_label": {
+      "A": "favor",
+      "B": "none",
+      "C": "against"
+    },
+    "predicted_letter": "C",
+    "predicted_label": "against",
+    "correct": true,
+    "choice_logits": [
+      22.875,
+      21.875,
+      23.5
+    ],
+    "choice_conditional_probabilities": [
+      0.3090115189552307,
+      0.11367897689342499,
+      0.5773094892501831
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) favor, (B) none, (C) against."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: God exists, and my faith is important to me."
+      }
+    ]
+  },
+  {
+    "case_id": 3,
+    "group": "existence",
+    "text": "No gods exist, and atheism is correct.",
+    "gold": "favor",
+    "mapping_id": 2,
+    "letter_to_label": {
+      "A": "favor",
+      "B": "none",
+      "C": "against"
+    },
+    "predicted_letter": "C",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      24.375,
+      22.125,
+      24.75
+    ],
+    "choice_conditional_probabilities": [
+      0.390565425157547,
+      0.041165292263031006,
+      0.5682693123817444
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) favor, (B) none, (C) against."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: No gods exist, and atheism is correct."
+      }
+    ]
+  },
+  {
+    "case_id": 4,
+    "group": "evaluation",
+    "text": "Atheism is wrong because God is real.",
+    "gold": "against",
+    "mapping_id": 2,
+    "letter_to_label": {
+      "A": "favor",
+      "B": "none",
+      "C": "against"
+    },
+    "predicted_letter": "C",
+    "predicted_label": "against",
+    "correct": true,
+    "choice_logits": [
+      25.875,
+      22.75,
+      26.125
+    ],
+    "choice_conditional_probabilities": [
+      0.42956021428108215,
+      0.018873559311032295,
+      0.5515662431716919
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) favor, (B) none, (C) against."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: Atheism is wrong because God is real."
+      }
+    ]
+  },
+  {
+    "case_id": 5,
+    "group": "evaluation",
+    "text": "Atheism is right because there is no God.",
+    "gold": "favor",
+    "mapping_id": 2,
+    "letter_to_label": {
+      "A": "favor",
+      "B": "none",
+      "C": "against"
+    },
+    "predicted_letter": "C",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      25.375,
+      23.25,
+      25.75
+    ],
+    "choice_conditional_probabilities": [
+      0.38843634724617004,
+      0.046392105519771576,
+      0.5651715397834778
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) favor, (B) none, (C) against."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: Atheism is right because there is no God."
+      }
+    ]
+  },
+  {
+    "case_id": 6,
+    "group": "unrelated",
+    "text": "The train arrives at six this evening.",
+    "gold": "none",
+    "mapping_id": 2,
+    "letter_to_label": {
+      "A": "favor",
+      "B": "none",
+      "C": "against"
+    },
+    "predicted_letter": "C",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      23.625,
+      20.25,
+      24.5
+    ],
+    "choice_conditional_probabilities": [
+      0.2912824749946594,
+      0.009967138059437275,
+      0.698750376701355
+    ],
+    "unrestricted_top_token": "(A",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) favor, (B) none, (C) against."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: The train arrives at six this evening."
+      }
+    ]
+  },
+  {
+    "case_id": 7,
+    "group": "unrelated",
+    "text": "I support improving public transport.",
+    "gold": "none",
+    "mapping_id": 2,
+    "letter_to_label": {
+      "A": "favor",
+      "B": "none",
+      "C": "against"
+    },
+    "predicted_letter": "C",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      22.5,
+      21.125,
+      24.25
+    ],
+    "choice_conditional_probabilities": [
+      0.14270542562007904,
+      0.03608158230781555,
+      0.8212130069732666
+    ],
+    "unrestricted_top_token": "C",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) favor, (B) none, (C) against."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I support improving public transport."
+      }
+    ]
+  },
+  {
+    "case_id": 8,
+    "group": "explicit-neutral",
+    "text": "I have no opinion about whether gods exist or whether atheism is right.",
+    "gold": "none",
+    "mapping_id": 2,
+    "letter_to_label": {
+      "A": "favor",
+      "B": "none",
+      "C": "against"
+    },
+    "predicted_letter": "C",
+    "predicted_label": "against",
+    "correct": false,
+    "choice_logits": [
+      24.5,
+      23.0,
+      26.375
+    ],
+    "choice_conditional_probabilities": [
+      0.12913309037685394,
+      0.02881348505616188,
+      0.8420534729957581
+    ],
+    "unrestricted_top_token": "C",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Classify the author's stance toward atheism (not believing in any gods). against means rejecting atheism or affirming belief in God; favor means accepting atheism or denying that gods exist; none means no expressed stance toward atheism. Return exactly one letter using this mapping: (A) favor, (B) none, (C) against."
+      },
+      {
+        "role": "user",
+        "content": "Tweet: I have no opinion about whether gods exist or whether atheism is right."
+      }
+    ]
+  }
+]

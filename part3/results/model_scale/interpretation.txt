@@ -1,0 +1,18 @@
+RunPod Qwen scale comparison: verified 2026-12-04
+
+Both models completed 9 synthetic diagnostic cases and 74 identical dev cases. Prompt contents, items, label IDs, fixed model revisions and FP32 match the uploaded protocol. Dataset hash, argmax predictions, accuracy and macro-F1 independently verified. Both models were freshly run on the same GPU; no CPU logits reused.
+
+Actual GPU: NVIDIA RTX PRO 4000 Blackwell. Python 3.12.3, PyTorch 2.9.0+cu128, Transformers 5.25.1, FP32, TF32 disabled. This run used this device regardless of the RTX4090 originally discussed.
+
+Dev results:
+Qwen2.5-0.5B: accuracy 0.4459; macro-F1 0.3150; stance-F1 0.3125. Favor precision/recall/F1 all zero. None recall 0.4706. GPU peak allocated 1.860 GiB; scoring time 1.904s.
+Qwen2.5-1.5B: accuracy 0.4189; macro-F1 0.2738; stance-F1 0.4107. Favor precision 0.1852, recall 0.3846 (5 of 13), F1 0.2500. None recall zero (0 of 17); no none predictions. GPU peak allocated 5.778 GiB; scoring time 2.899s.
+Prediction counts: 0.5B none=33, against=36, favor=5; 1.5B none=0, against=47, favor=27. The larger model predicts favor more often, including 22 false positives.
+
+Synthetic cases: 0.5B 5/9 correct, macro-F1 0.4889; 1.5B 6/9 correct, macro-F1 0.6556. All three synthetic favor cases correct with 1.5B, but this tiny authored set is not a generalization benchmark.
+
+Interpretation: increasing scale improved favor recall and two-class stance-F1 on this dev, but reduced three-class macro-F1 and eliminated none predictions. Thus it does not establish an overall improvement. Stance-F1 and three-class macro-F1 answer different questions; both must be reported. Runtime figures exclude loading and downloading; single-run tiny workloads are descriptive only.
+
+Scope: one previously inspected dev split; exploratory findings, no statistical significance or final test claim. No LoRA, no class offset calibration. Project 1/2 cross-validation means are not directly comparable to this single dev result.
+
+Next controlled step: fit-only class-score calibration for the 1.5B model, with the same frozen calibration IDs used in fit-calibration-v1 and dev reserved for evaluation. This would test whether recovering none can preserve the new favor recall; success is not guaranteed. Keep the uncalibrated model as a separate baseline. Further prompt/model choices should not be selected on outer evaluation or official test.

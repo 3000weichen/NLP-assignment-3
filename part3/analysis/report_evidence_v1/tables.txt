@@ -1,0 +1,19 @@
+Table 1. Same inspected 74-example dev set; means over the repetitions shown.
+System | Repetitions | Accuracy | Macro-F1 (sample SD)
+P1 BoW MLP | one saved checkpoint | 0.662 | 0.500 (not estimated)
+P2 weighted GloVe | one saved checkpoint | 0.689 | 0.619 (not estimated)
+Qwen zero-shot | one deterministic run | 0.419 | 0.274 (not estimated)
+Qwen 1-shot/class | three demonstration selections | 0.234 | 0.175 (0.059)
+Qwen 3-shot/class | three demonstration selections | 0.216 | 0.181 (0.007)
+LoRA rank8 ordinary | three training seeds | 0.833 | 0.821 (0.006)
+LoRA rank16 ordinary | three training seeds | 0.806 | 0.789 (0.028)
+
+Table 2. Frozen reviewed diagnostics; F1 means Macro-F1.
+System | Synthetic style-shift F1 | Original F1 | Rewrite F1 | Prediction consistency | Both-correct pairs
+project1_bow_mlp1 | 0.265 | 0.405 | 0.349 | 71.4% | 12.5%
+project2_weighted_pooling | 0.380 | 0.525 | 0.532 | 82.1% | 12.5%
+zero_shot | 0.174 | 0.172 | 0.146 | 92.9% | 0.0%
+one_shot_seed0 | 0.167 | 0.157 | 0.217 | 96.4% | 0.0%
+lora_rank8_seed0 | 0.452 | 0.884 | 0.850 | 96.4% | 37.5%
+lora_rank8_seed3 | 0.667 | 0.884 | 0.891 | 92.9% | 87.5%
+lora_rank8_seed5 | 0.667 | 0.884 | 0.884 | 100.0% | 87.5%

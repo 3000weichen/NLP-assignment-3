@@ -1,0 +1,12 @@
+{
+  "five_fold_partitions": "matched P1/P2",
+  "outer_coverage": 461,
+  "official_test_included": false,
+  "saved_baseline_scores_recomputed": "passed",
+  "fold_first_aggregation": "passed",
+  "uneven_last_batch_gradient": "passed",
+  "python_syntax": "passed",
+  "linux_line_endings": "passed",
+  "gpu_outer_workload": "not executed",
+  "robustness_review": "all pending; strict export blocked"
+}

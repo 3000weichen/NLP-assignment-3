@@ -1,0 +1,63 @@
+{
+  "epoch": 3,
+  "training_loss": 0.3931398122605759,
+  "training_seconds": 21.87211596290581,
+  "dev": {
+    "n": 74,
+    "accuracy": 0.8243243243243243,
+    "macro_f1": 0.8147310206133737,
+    "stance_f1": 0.8054298642533937,
+    "class_report": {
+      "none": {
+        "precision": 0.7894736842105263,
+        "recall": 0.8823529411764706,
+        "f1-score": 0.8333333333333334,
+        "support": 17.0
+      },
+      "against": {
+        "precision": 0.9705882352941176,
+        "recall": 0.75,
+        "f1-score": 0.8461538461538461,
+        "support": 44.0
+      },
+      "favor": {
+        "precision": 0.6190476190476191,
+        "recall": 1.0,
+        "f1-score": 0.7647058823529411,
+        "support": 13.0
+      },
+      "accuracy": 0.8243243243243243,
+      "macro avg": {
+        "precision": 0.7930365128507543,
+        "recall": 0.8774509803921569,
+        "f1-score": 0.8147310206133737,
+        "support": 74.0
+      },
+      "weighted avg": {
+        "precision": 0.8672237031370158,
+        "recall": 0.8243243243243243,
+        "f1-score": 0.8289001671354612,
+        "support": 74.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        15,
+        1,
+        1
+      ],
+      [
+        4,
+        33,
+        7
+      ],
+      [
+        0,
+        0,
+        13
+      ]
+    ],
+    "inference_seconds": 3.7588785658590496
+  },
+  "peak_allocated_gpu_gib": 7.26521635055542
+}

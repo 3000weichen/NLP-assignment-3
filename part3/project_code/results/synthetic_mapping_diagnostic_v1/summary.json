@@ -1,0 +1,140 @@
+{
+  "n_predictions": 27,
+  "accuracy": 0.48148148148148145,
+  "by_mapping": {
+    "0": {
+      "accuracy": 0.5555555555555556,
+      "letter_counts": {
+        "B": 7,
+        "A": 2
+      },
+      "label_counts": {
+        "against": 7,
+        "none": 2
+      }
+    },
+    "1": {
+      "accuracy": 0.5555555555555556,
+      "letter_counts": {
+        "A": 7,
+        "B": 2
+      },
+      "label_counts": {
+        "against": 7,
+        "favor": 2
+      }
+    },
+    "2": {
+      "accuracy": 0.3333333333333333,
+      "letter_counts": {
+        "C": 9
+      },
+      "label_counts": {
+        "against": 9
+      }
+    }
+  },
+  "mapping_consistency": [
+    {
+      "case_id": 0,
+      "text": "I believe God exists.",
+      "gold": "against",
+      "predicted_labels": [
+        "against",
+        "against",
+        "against"
+      ],
+      "consistent": true
+    },
+    {
+      "case_id": 1,
+      "text": "I do not believe any gods exist.",
+      "gold": "favor",
+      "predicted_labels": [
+        "against",
+        "favor",
+        "against"
+      ],
+      "consistent": false
+    },
+    {
+      "case_id": 2,
+      "text": "God exists, and my faith is important to me.",
+      "gold": "against",
+      "predicted_labels": [
+        "against",
+        "against",
+        "against"
+      ],
+      "consistent": true
+    },
+    {
+      "case_id": 3,
+      "text": "No gods exist, and atheism is correct.",
+      "gold": "favor",
+      "predicted_labels": [
+        "against",
+        "favor",
+        "against"
+      ],
+      "consistent": false
+    },
+    {
+      "case_id": 4,
+      "text": "Atheism is wrong because God is real.",
+      "gold": "against",
+      "predicted_labels": [
+        "against",
+        "against",
+        "against"
+      ],
+      "consistent": true
+    },
+    {
+      "case_id": 5,
+      "text": "Atheism is right because there is no God.",
+      "gold": "favor",
+      "predicted_labels": [
+        "against",
+        "against",
+        "against"
+      ],
+      "consistent": true
+    },
+    {
+      "case_id": 6,
+      "text": "The train arrives at six this evening.",
+      "gold": "none",
+      "predicted_labels": [
+        "none",
+        "against",
+        "against"
+      ],
+      "consistent": false
+    },
+    {
+      "case_id": 7,
+      "text": "I support improving public transport.",
+      "gold": "none",
+      "predicted_labels": [
+        "against",
+        "against",
+        "against"
+      ],
+      "consistent": true
+    },
+    {
+      "case_id": 8,
+      "text": "I have no opinion about whether gods exist or whether atheism is right.",
+      "gold": "none",
+      "predicted_labels": [
+        "none",
+        "against",
+        "against"
+      ],
+      "consistent": false
+    }
+  ],
+  "inference_seconds": 59.38516369997524,
+  "consistent_case_fraction": 0.5555555555555556
+}

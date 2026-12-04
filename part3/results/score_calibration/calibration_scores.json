@@ -1,0 +1,592 @@
+[
+  {
+    "sample_id": "train:137",
+    "text": "I just fucked what could have been George Michael circa 1989. #flashbackfuck #SemST",
+    "label": 0,
+    "scores": [
+      26.47922134399414,
+      27.644489288330078,
+      25.710853576660156
+    ]
+  },
+  {
+    "sample_id": "train:438",
+    "text": "@user #Love those kind of dogs .. carries baby home.. from a dump . see photo #HERO #SemST",
+    "label": 0,
+    "scores": [
+      26.767723083496094,
+      28.118389129638672,
+      25.90262222290039
+    ]
+  },
+  {
+    "sample_id": "train:199",
+    "text": "@user  It's very cool, but it's not evidence for any #god. Is that what you're implying?  #SemST",
+    "label": 2,
+    "scores": [
+      25.862424850463867,
+      28.680950164794922,
+      28.523487091064453
+    ]
+  },
+  {
+    "sample_id": "train:248",
+    "text": "Religions stopped being credible the minute the first dinosaur fossil was found.   #SemST",
+    "label": 2,
+    "scores": [
+      25.400104522705078,
+      28.53378677368164,
+      29.056137084960938
+    ]
+  },
+  {
+    "sample_id": "train:186",
+    "text": "Everyone is able to believe in whatever they want. #Freedom #SemST",
+    "label": 2,
+    "scores": [
+      26.273937225341797,
+      28.97867202758789,
+      29.312082290649414
+    ]
+  },
+  {
+    "sample_id": "train:87",
+    "text": "It is not the time for posturing, pretending or pontificating, now is the time for #Baltimore #BaltimoreRiots #SemST",
+    "label": 0,
+    "scores": [
+      27.169153213500977,
+      28.2116641998291,
+      25.990306854248047
+    ]
+  },
+  {
+    "sample_id": "train:239",
+    "text": "If you don't feel the need for God/Love, then you don't desire God.  #truth #love #SemST",
+    "label": 1,
+    "scores": [
+      24.5694522857666,
+      27.66803741455078,
+      28.723995208740234
+    ]
+  },
+  {
+    "sample_id": "train:229",
+    "text": "It doesn't matter where you're going -but it does matter- who you are becoming #priorities #process #SemST",
+    "label": 0,
+    "scores": [
+      25.714351654052734,
+      27.837692260742188,
+      27.054611206054688
+    ]
+  },
+  {
+    "sample_id": "train:54",
+    "text": "RT @user Let the gates of my life and city be opened for the King of glory to come in -Ps. 24:7 #SemST",
+    "label": 1,
+    "scores": [
+      25.89359474182129,
+      27.645586013793945,
+      28.194271087646484
+    ]
+  },
+  {
+    "sample_id": "train:297",
+    "text": "All the  you've given. All the ways you've made. The fact that I'm still living!! How dare I wear  on my face. I'll  #LyricTweet #SemST",
+    "label": 0,
+    "scores": [
+      25.29624366760254,
+      26.620830535888672,
+      26.00747299194336
+    ]
+  },
+  {
+    "sample_id": "train:256",
+    "text": "A big MUAH to everyone in America! #LoveWins #MarriageEquality #SemST",
+    "label": 0,
+    "scores": [
+      26.86536979675293,
+      28.393844604492188,
+      27.019865036010742
+    ]
+  },
+  {
+    "sample_id": "train:385",
+    "text": "8 years ago today my son was taken from me. If there's a god, fuck you, fuck you very much. #SemST",
+    "label": 2,
+    "scores": [
+      26.906322479248047,
+      29.459619522094727,
+      27.782312393188477
+    ]
+  },
+  {
+    "sample_id": "train:288",
+    "text": "RT @user If you can see the invisible, you can do the impossible. #SeeTheGrapes #SemST",
+    "label": 1,
+    "scores": [
+      27.548301696777344,
+      28.700345993041992,
+      26.67989730834961
+    ]
+  },
+  {
+    "sample_id": "train:451",
+    "text": "In #Christ we are righteous, and in practice, we are being conformed to His image.~ Chip Ingram #Quote #FB #TeamJesus #SemST",
+    "label": 1,
+    "scores": [
+      28.319904327392578,
+      28.99278450012207,
+      26.73258399963379
+    ]
+  },
+  {
+    "sample_id": "train:10",
+    "text": "It is folly to deny the religious impulse. Just consider Marxism's reliance on its prophet, holy book & promise of future heaven #SemST",
+    "label": 1,
+    "scores": [
+      24.617963790893555,
+      28.096641540527344,
+      28.393808364868164
+    ]
+  },
+  {
+    "sample_id": "train:427",
+    "text": "You have got to make up in your mind that you are going to trust God to guide you no matter what it looks like. He will do it! #SemST",
+    "label": 1,
+    "scores": [
+      24.342559814453125,
+      27.133188247680664,
+      28.66436767578125
+    ]
+  },
+  {
+    "sample_id": "train:414",
+    "text": "(it's just a night watcheasy to set up. staggered pickets (google it) work best)  #WhoIsBurningBlackChurches #SemST",
+    "label": 0,
+    "scores": [
+      27.33977508544922,
+      28.744068145751953,
+      26.153303146362305
+    ]
+  },
+  {
+    "sample_id": "train:27",
+    "text": "@user The same reasons people believe in the Bible, Koran, Talmud, etc. Ignorance. Lack of education. Poverty of intelligence. #SemST",
+    "label": 1,
+    "scores": [
+      26.537364959716797,
+      29.140060424804688,
+      28.749223709106445
+    ]
+  },
+  {
+    "sample_id": "train:175",
+    "text": "All we need is to go back to our roots and get closer to nature.  #simplelife #liveeasy #foodforall #goslow #SemST",
+    "label": 0,
+    "scores": [
+      26.846664428710938,
+      28.085487365722656,
+      26.744319915771484
+    ]
+  },
+  {
+    "sample_id": "train:61",
+    "text": "You: yes, you. You are a beautiful mammal. The world is better with you around. #UniversalLoveAndAlsoTacos #SemST",
+    "label": 0,
+    "scores": [
+      27.344633102416992,
+      28.792850494384766,
+      28.443302154541016
+    ]
+  },
+  {
+    "sample_id": "train:276",
+    "text": "#God cares about everything that concerns you, so feel free to talk to Him about anything. #SemST",
+    "label": 1,
+    "scores": [
+      27.754776000976562,
+      29.413867950439453,
+      26.428955078125
+    ]
+  },
+  {
+    "sample_id": "train:312",
+    "text": "People may leave you but #God will never do #islam #SemST",
+    "label": 1,
+    "scores": [
+      26.21387481689453,
+      28.656566619873047,
+      28.480587005615234
+    ]
+  },
+  {
+    "sample_id": "train:448",
+    "text": "Jesus  I know you didn't bring me this far to leave me #SemST",
+    "label": 1,
+    "scores": [
+      26.325876235961914,
+      27.975605010986328,
+      27.12940788269043
+    ]
+  },
+  {
+    "sample_id": "train:187",
+    "text": "Because He has inclined His ear to me, therefore I will call upon Him as long as I live Ps 116:2 #SemST",
+    "label": 1,
+    "scores": [
+      24.863115310668945,
+      26.61893081665039,
+      27.982559204101562
+    ]
+  },
+  {
+    "sample_id": "train:119",
+    "text": "God is faithful, his gospel is powerful, and the Spirit is transforming. #church #Sunday #SemST",
+    "label": 1,
+    "scores": [
+      27.33155059814453,
+      28.41907501220703,
+      28.13884162902832
+    ]
+  },
+  {
+    "sample_id": "train:121",
+    "text": "I am not a fool who dies in want of wisdom, but the words from my mouth feed many -Prov. 10:21 #SemST",
+    "label": 1,
+    "scores": [
+      25.38599967956543,
+      27.060707092285156,
+      27.87518882751465
+    ]
+  },
+  {
+    "sample_id": "train:9",
+    "text": "RT \"...That kind of modesty is too arrogant for me.\"Christopher Hitchens 2/2\" #Funny #SemST",
+    "label": 0,
+    "scores": [
+      27.211334228515625,
+      29.354442596435547,
+      28.261566162109375
+    ]
+  },
+  {
+    "sample_id": "train:15",
+    "text": "RT @user Lord, let me prosper like Abraham -Gen. 24:35 #SemST",
+    "label": 1,
+    "scores": [
+      26.956518173217773,
+      27.915142059326172,
+      26.666296005249023
+    ]
+  },
+  {
+    "sample_id": "train:388",
+    "text": "The BHA conference in Bristol was a great success with 470 members in attendance #BHA2015 #SemST",
+    "label": 1,
+    "scores": [
+      26.924367904663086,
+      27.47796630859375,
+      26.464601516723633
+    ]
+  },
+  {
+    "sample_id": "train:123",
+    "text": "Romans 15:1 We who are powerful need to be patient with the weakness of those who don't have power, and not please ourselves. CEB  #SemST",
+    "label": 1,
+    "scores": [
+      25.059144973754883,
+      27.219879150390625,
+      26.90813446044922
+    ]
+  },
+  {
+    "sample_id": "train:132",
+    "text": "Just listened to the most inspirational speech from Bonya Ahmed. #BHSVoltaire #intellectualthursday #FightThePower #SemST",
+    "label": 0,
+    "scores": [
+      27.513065338134766,
+      28.67186737060547,
+      28.13920783996582
+    ]
+  },
+  {
+    "sample_id": "train:115",
+    "text": "@user I hope they begin to face reality. There's no God. Loving eo unconditionally is what matters. #WakeUpAmerica #Peace #SemST",
+    "label": 1,
+    "scores": [
+      25.206523895263672,
+      28.614585876464844,
+      29.52798843383789
+    ]
+  },
+  {
+    "sample_id": "train:237",
+    "text": "What is the purpose of life?\" & \"Why are we here?\" #Islam is providing clear and concise answers for these questions.#islam #SemST",
+    "label": 1,
+    "scores": [
+      27.575462341308594,
+      28.818689346313477,
+      27.874446868896484
+    ]
+  },
+  {
+    "sample_id": "train:320",
+    "text": "AtheistQ \"Men never commit evil so fully and joyfully as when they do it for religious convictions.  -Blaise Pascal #SemST",
+    "label": 1,
+    "scores": [
+      25.276947021484375,
+      28.503189086914062,
+      28.917789459228516
+    ]
+  },
+  {
+    "sample_id": "train:14",
+    "text": "@user @user @user  I have a problem with everyone who is sensationalising news! Crazy how people have forgotten #SemST",
+    "label": 1,
+    "scores": [
+      25.74884033203125,
+      27.98562240600586,
+      26.708751678466797
+    ]
+  },
+  {
+    "sample_id": "train:444",
+    "text": "Catholics should be proud of the 4 God-fearing, Bible believing justices that defended the Faith and our Nation. #SCOTUS #tcot #SemST",
+    "label": 1,
+    "scores": [
+      27.266633987426758,
+      29.07795524597168,
+      27.84018898010254
+    ]
+  },
+  {
+    "sample_id": "train:62",
+    "text": "I hope no one is hurt. #WhoIsBurningBlackChurches #EndRacism #LoveWins #SemST",
+    "label": 1,
+    "scores": [
+      26.52417755126953,
+      28.38172721862793,
+      26.151472091674805
+    ]
+  },
+  {
+    "sample_id": "train:141",
+    "text": "Don't be fooled, the prayers of the wicked are useless. #User #SemST",
+    "label": 1,
+    "scores": [
+      26.42053985595703,
+      30.152507781982422,
+      28.648969650268555
+    ]
+  },
+  {
+    "sample_id": "train:441",
+    "text": "Satan is busy, but GOD is in control #God #Spiritual #Motivation #Relax #NoWorries #Strength #SemST",
+    "label": 1,
+    "scores": [
+      25.456012725830078,
+      28.565528869628906,
+      28.958786010742188
+    ]
+  },
+  {
+    "sample_id": "train:310",
+    "text": "I will not allow the enemy to control my appetite, but I yield my appetite to the control of the Holy Spirit. #SemST",
+    "label": 1,
+    "scores": [
+      24.838268280029297,
+      27.461626052856445,
+      28.404443740844727
+    ]
+  },
+  {
+    "sample_id": "train:72",
+    "text": "RT @user A belief in a cruel god makes a cruel man. ~ Thomas Paine  #Christianity #Islam #SacrilegeSu... #SemST",
+    "label": 2,
+    "scores": [
+      27.050342559814453,
+      29.08566665649414,
+      29.195056915283203
+    ]
+  },
+  {
+    "sample_id": "train:242",
+    "text": "Let us offer through Jesus a continual sacrafice of praise to God, proclaiming our allegiance to his name.  Hebrews13:15NLT #God #SemST",
+    "label": 1,
+    "scores": [
+      27.13568878173828,
+      28.062400817871094,
+      26.427165985107422
+    ]
+  },
+  {
+    "sample_id": "train:368",
+    "text": "Secularism = The only sure way to prevent the nightmare of a religious boot stamping on the human face - forever. #Freedom = #SemST",
+    "label": 2,
+    "scores": [
+      24.274166107177734,
+      27.62789535522461,
+      29.397289276123047
+    ]
+  },
+  {
+    "sample_id": "train:221",
+    "text": "Never give up, you beautiful fuckers. #Optimism #MotivationalDemotivational #SemST",
+    "label": 0,
+    "scores": [
+      26.413482666015625,
+      28.69892120361328,
+      26.449207305908203
+    ]
+  },
+  {
+    "sample_id": "train:20",
+    "text": "its gonna be worth it. its gonna work out. #SemST",
+    "label": 0,
+    "scores": [
+      25.291027069091797,
+      27.64676856994629,
+      28.148357391357422
+    ]
+  },
+  {
+    "sample_id": "train:382",
+    "text": "I know that my redeemer lives, and that in the end He will stand on the earth. #God #Christians #Christianity #love #mercy #SemST",
+    "label": 1,
+    "scores": [
+      26.48826026916504,
+      27.075054168701172,
+      27.17738151550293
+    ]
+  },
+  {
+    "sample_id": "train:357",
+    "text": "@user maybe random shit happens to everyone regardless of whether or not they have a make-believe friend. #SemST",
+    "label": 2,
+    "scores": [
+      25.57005500793457,
+      27.836538314819336,
+      27.4166316986084
+    ]
+  },
+  {
+    "sample_id": "train:319",
+    "text": "Instead of : \"Let's have a quick word of prayer before we start.\" Try: \"Let's be quick to pray before we start.\" #undefeated #fca #SemST",
+    "label": 1,
+    "scores": [
+      26.276973724365234,
+      28.92822265625,
+      29.023773193359375
+    ]
+  },
+  {
+    "sample_id": "train:305",
+    "text": "There are two kinds of people on earth - they, who believe in Magic & Miracles & Myth (Oh my!) & we, who are Rational. Regards, an #SemST",
+    "label": 2,
+    "scores": [
+      25.49850845336914,
+      27.973182678222656,
+      28.942888259887695
+    ]
+  },
+  {
+    "sample_id": "train:59",
+    "text": "Today you and I have no idea what we will be facing, but #God does and, in Christ, has already supplied everything we need. #SemST",
+    "label": 1,
+    "scores": [
+      26.941102981567383,
+      28.748149871826172,
+      28.473529815673828
+    ]
+  },
+  {
+    "sample_id": "train:168",
+    "text": "RT @user Pray as though everything depended on God. Work as though everything depended on you. #Love #Grace #SemST",
+    "label": 1,
+    "scores": [
+      27.204853057861328,
+      29.21177864074707,
+      28.417884826660156
+    ]
+  },
+  {
+    "sample_id": "train:362",
+    "text": "Religion is like a booger on the face of the earth. Atheists have the tissues.  #church #god #pray #SemST",
+    "label": 2,
+    "scores": [
+      25.71259307861328,
+      29.530065536499023,
+      28.755615234375
+    ]
+  },
+  {
+    "sample_id": "train:211",
+    "text": "It's #PrayerTime! Call in 7AM Friday 605-475-3220 access code: 685783 #PrayForCharleston #prayforUSA #atlprayer #theLifeLine #SemST",
+    "label": 1,
+    "scores": [
+      26.944774627685547,
+      28.595651626586914,
+      26.231830596923828
+    ]
+  },
+  {
+    "sample_id": "train:341",
+    "text": "Angels of God pray for us, direct our steps, and protect us from all evil as we strive to do God's will in our daily lives. #SemST",
+    "label": 1,
+    "scores": [
+      26.9785099029541,
+      28.072826385498047,
+      28.08473777770996
+    ]
+  },
+  {
+    "sample_id": "train:270",
+    "text": "RT @user 3 Holy Mary Mother of God, pray for us sinners now and at the hour of our death. Amen. #rosary #SemST",
+    "label": 1,
+    "scores": [
+      28.250080108642578,
+      29.29543113708496,
+      26.760448455810547
+    ]
+  },
+  {
+    "sample_id": "train:412",
+    "text": "Is there a way to get Free Atheist literature to pass out at an upcoming protest I'm planning? #ffrf #SemST",
+    "label": 2,
+    "scores": [
+      24.970094680786133,
+      28.624942779541016,
+      28.443588256835938
+    ]
+  },
+  {
+    "sample_id": "train:127",
+    "text": "I think Jesus said it best when He said, \"Don't cum in me Peter.\"   #bible #SemST",
+    "label": 2,
+    "scores": [
+      27.299930572509766,
+      28.350711822509766,
+      26.709564208984375
+    ]
+  },
+  {
+    "sample_id": "train:218",
+    "text": "@user @user will be there with a few friends. Looking forward to it. #SemST",
+    "label": 1,
+    "scores": [
+      26.287437438964844,
+      27.57412338256836,
+      27.105812072753906
+    ]
+  },
+  {
+    "sample_id": "train:77",
+    "text": "St. Philomena, invincible champion of chastity, pray for us. #Catholic #SemST",
+    "label": 1,
+    "scores": [
+      27.388916015625,
+      27.23802375793457,
+      25.65032196044922
+    ]
+  }
+]

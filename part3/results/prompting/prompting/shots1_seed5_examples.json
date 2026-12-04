@@ -1,0 +1,17 @@
+[
+  {
+    "sample_id": "train:430",
+    "text": "#ColumbiaHonraaSriSri yet his own country #Bharat doesn't value @user 's contribution cos it is #SemST",
+    "label": 0
+  },
+  {
+    "sample_id": "train:301",
+    "text": "#ChristianPrivilege is knowing that only your prayer will be promoted in #abed public #schools like #taber #glendon #ftsask #SemST",
+    "label": 1
+  },
+  {
+    "sample_id": "train:205",
+    "text": "Before any African American goes to church, they should realize that their make believe god supported their slavery.  #SemST",
+    "label": 2
+  }
+]

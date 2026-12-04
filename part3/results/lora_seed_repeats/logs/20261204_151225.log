@@ -1,0 +1,211 @@
+/workspace/runpod_repeats/.venv-runpod/lib/python3.12/site-packages/torch/backends/__init__.py:46: UserWarning: Please use the new API settings to control TF32 behavior, such as torch.backends.cudnn.conv.fp32_precision = 'tf32' or torch.backends.cuda.matmul.fp32_precision = 'ieee'. Old settings, e.g, torch.backends.cuda.matmul.allow_tf32 = True, torch.backends.cudnn.allow_tf32 = True, allowTF32CuDNN() and allowTF32CuBLAS() will be deprecated after Pytorch 2.9. Please see https://pytorch.org/docs/main/notes/cuda.html#tensorfloat-32-tf32-on-ampere-and-later-devices (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:80.)
+  self.setter(val)
+Self-test passed: answer-only weighted objective, adapter gradients and updates, frozen base unchanged.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 75/338 [00:00<00:00, 726.10it/s]Loading weights:  44%|████▍     | 148/338 [00:00<00:00, 666.41it/s]Loading weights:  64%|██████▎   | 215/338 [00:00<00:00, 658.23it/s]Loading weights:  83%|████████▎ | 281/338 [00:00<00:00, 644.85it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 657.18it/s]
+standard_kernel_zero_shot_predictions: 10/74
+standard_kernel_zero_shot_predictions: 20/74
+standard_kernel_zero_shot_predictions: 30/74
+standard_kernel_zero_shot_predictions: 40/74
+standard_kernel_zero_shot_predictions: 50/74
+standard_kernel_zero_shot_predictions: 60/74
+standard_kernel_zero_shot_predictions: 70/74
+standard_kernel_zero_shot_predictions: 74/74
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:26,  3.88it/s]Loading weights:  65%|██████▍   | 219/338 [00:00<00:00, 760.15it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 617.11it/s]
+epoch1_dev_predictions: 10/74
+epoch1_dev_predictions: 20/74
+epoch1_dev_predictions: 30/74
+epoch1_dev_predictions: 40/74
+epoch1_dev_predictions: 50/74
+epoch1_dev_predictions: 60/74
+epoch1_dev_predictions: 70/74
+epoch1_dev_predictions: 74/74
+rank8_seed0 epoch=1 loss=0.8959 dev_macro_f1=0.6342
+epoch2_dev_predictions: 10/74
+epoch2_dev_predictions: 20/74
+epoch2_dev_predictions: 30/74
+epoch2_dev_predictions: 40/74
+epoch2_dev_predictions: 50/74
+epoch2_dev_predictions: 60/74
+epoch2_dev_predictions: 70/74
+epoch2_dev_predictions: 74/74
+rank8_seed0 epoch=2 loss=0.4792 dev_macro_f1=0.8081
+epoch3_dev_predictions: 10/74
+epoch3_dev_predictions: 20/74
+epoch3_dev_predictions: 30/74
+epoch3_dev_predictions: 40/74
+epoch3_dev_predictions: 50/74
+epoch3_dev_predictions: 60/74
+epoch3_dev_predictions: 70/74
+epoch3_dev_predictions: 74/74
+rank8_seed0 epoch=3 loss=0.3931 dev_macro_f1=0.8147
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:33,  3.60it/s]Loading weights:  68%|██████▊   | 231/338 [00:00<00:00, 781.05it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 614.32it/s]
+epoch1_dev_predictions: 10/74
+epoch1_dev_predictions: 20/74
+epoch1_dev_predictions: 30/74
+epoch1_dev_predictions: 40/74
+epoch1_dev_predictions: 50/74
+epoch1_dev_predictions: 60/74
+epoch1_dev_predictions: 70/74
+epoch1_dev_predictions: 74/74
+rank8_seed3 epoch=1 loss=0.9362 dev_macro_f1=0.7433
+epoch2_dev_predictions: 10/74
+epoch2_dev_predictions: 20/74
+epoch2_dev_predictions: 30/74
+epoch2_dev_predictions: 40/74
+epoch2_dev_predictions: 50/74
+epoch2_dev_predictions: 60/74
+epoch2_dev_predictions: 70/74
+epoch2_dev_predictions: 74/74
+rank8_seed3 epoch=2 loss=0.4689 dev_macro_f1=0.8251
+epoch3_dev_predictions: 10/74
+epoch3_dev_predictions: 20/74
+epoch3_dev_predictions: 30/74
+epoch3_dev_predictions: 40/74
+epoch3_dev_predictions: 50/74
+epoch3_dev_predictions: 60/74
+epoch3_dev_predictions: 70/74
+epoch3_dev_predictions: 74/74
+rank8_seed3 epoch=3 loss=0.4144 dev_macro_f1=0.8254
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:36,  3.49it/s]Loading weights:  68%|██████▊   | 231/338 [00:00<00:00, 763.83it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 656.50it/s]
+epoch1_dev_predictions: 10/74
+epoch1_dev_predictions: 20/74
+epoch1_dev_predictions: 30/74
+epoch1_dev_predictions: 40/74
+epoch1_dev_predictions: 50/74
+epoch1_dev_predictions: 60/74
+epoch1_dev_predictions: 70/74
+epoch1_dev_predictions: 74/74
+rank8_seed5 epoch=1 loss=0.8613 dev_macro_f1=0.4940
+epoch2_dev_predictions: 10/74
+epoch2_dev_predictions: 20/74
+epoch2_dev_predictions: 30/74
+epoch2_dev_predictions: 40/74
+epoch2_dev_predictions: 50/74
+epoch2_dev_predictions: 60/74
+epoch2_dev_predictions: 70/74
+epoch2_dev_predictions: 74/74
+rank8_seed5 epoch=2 loss=0.5101 dev_macro_f1=0.8354
+epoch3_dev_predictions: 10/74
+epoch3_dev_predictions: 20/74
+epoch3_dev_predictions: 30/74
+epoch3_dev_predictions: 40/74
+epoch3_dev_predictions: 50/74
+epoch3_dev_predictions: 60/74
+epoch3_dev_predictions: 70/74
+epoch3_dev_predictions: 74/74
+rank8_seed5 epoch=3 loss=0.3595 dev_macro_f1=0.8239
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:33,  3.62it/s]Loading weights:  68%|██████▊   | 231/338 [00:00<00:00, 781.49it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 619.37it/s]
+epoch1_dev_predictions: 10/74
+epoch1_dev_predictions: 20/74
+epoch1_dev_predictions: 30/74
+epoch1_dev_predictions: 40/74
+epoch1_dev_predictions: 50/74
+epoch1_dev_predictions: 60/74
+epoch1_dev_predictions: 70/74
+epoch1_dev_predictions: 74/74
+rank16_seed0 epoch=1 loss=0.8794 dev_macro_f1=0.7359
+epoch2_dev_predictions: 10/74
+epoch2_dev_predictions: 20/74
+epoch2_dev_predictions: 30/74
+epoch2_dev_predictions: 40/74
+epoch2_dev_predictions: 50/74
+epoch2_dev_predictions: 60/74
+epoch2_dev_predictions: 70/74
+epoch2_dev_predictions: 74/74
+rank16_seed0 epoch=2 loss=0.4839 dev_macro_f1=0.8194
+epoch3_dev_predictions: 10/74
+epoch3_dev_predictions: 20/74
+epoch3_dev_predictions: 30/74
+epoch3_dev_predictions: 40/74
+epoch3_dev_predictions: 50/74
+epoch3_dev_predictions: 60/74
+epoch3_dev_predictions: 70/74
+epoch3_dev_predictions: 74/74
+rank16_seed0 epoch=3 loss=0.3549 dev_macro_f1=0.7998
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:32,  3.66it/s]Loading weights:  65%|██████▍   | 219/338 [00:00<00:00, 739.69it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 606.45it/s]
+epoch1_dev_predictions: 10/74
+epoch1_dev_predictions: 20/74
+epoch1_dev_predictions: 30/74
+epoch1_dev_predictions: 40/74
+epoch1_dev_predictions: 50/74
+epoch1_dev_predictions: 60/74
+epoch1_dev_predictions: 70/74
+epoch1_dev_predictions: 74/74
+rank16_seed3 epoch=1 loss=0.8842 dev_macro_f1=0.7419
+epoch2_dev_predictions: 10/74
+epoch2_dev_predictions: 20/74
+epoch2_dev_predictions: 30/74
+epoch2_dev_predictions: 40/74
+epoch2_dev_predictions: 50/74
+epoch2_dev_predictions: 60/74
+epoch2_dev_predictions: 70/74
+epoch2_dev_predictions: 74/74
+rank16_seed3 epoch=2 loss=0.5165 dev_macro_f1=0.7178
+epoch3_dev_predictions: 10/74
+epoch3_dev_predictions: 20/74
+epoch3_dev_predictions: 30/74
+epoch3_dev_predictions: 40/74
+epoch3_dev_predictions: 50/74
+epoch3_dev_predictions: 60/74
+epoch3_dev_predictions: 70/74
+epoch3_dev_predictions: 74/74
+rank16_seed3 epoch=3 loss=0.3372 dev_macro_f1=0.7569
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:38,  3.42it/s]Loading weights:  65%|██████▍   | 219/338 [00:00<00:00, 704.71it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 582.42it/s]
+epoch1_dev_predictions: 10/74
+epoch1_dev_predictions: 20/74
+epoch1_dev_predictions: 30/74
+epoch1_dev_predictions: 40/74
+epoch1_dev_predictions: 50/74
+epoch1_dev_predictions: 60/74
+epoch1_dev_predictions: 70/74
+epoch1_dev_predictions: 74/74
+rank16_seed5 epoch=1 loss=0.8284 dev_macro_f1=0.5460
+epoch2_dev_predictions: 10/74
+epoch2_dev_predictions: 20/74
+epoch2_dev_predictions: 30/74
+epoch2_dev_predictions: 40/74
+epoch2_dev_predictions: 50/74
+epoch2_dev_predictions: 60/74
+epoch2_dev_predictions: 70/74
+epoch2_dev_predictions: 74/74
+rank16_seed5 epoch=2 loss=0.4951 dev_macro_f1=0.7827
+epoch3_dev_predictions: 10/74
+epoch3_dev_predictions: 20/74
+epoch3_dev_predictions: 30/74
+epoch3_dev_predictions: 40/74
+epoch3_dev_predictions: 50/74
+epoch3_dev_predictions: 60/74
+epoch3_dev_predictions: 70/74
+epoch3_dev_predictions: 74/74
+rank16_seed5 epoch=3 loss=0.2667 dev_macro_f1=0.8096
+{
+  "8": {
+    "n_training_seeds": 3,
+    "macro_f1_mean": 0.8213453278461361,
+    "macro_f1_sample_sd": 0.005776317427182447,
+    "accuracy_mean": 0.8333333333333334,
+    "scope": "Fixed inspected dev; training-seed variability only, not independent samples"
+  },
+  "16": {
+    "n_training_seeds": 3,
+    "macro_f1_mean": 0.7887772864298808,
+    "macro_f1_sample_sd": 0.028003953920624186,
+    "accuracy_mean": 0.8063063063063063,
+    "scope": "Fixed inspected dev; training-seed variability only, not independent samples"
+  },
+  "paired_differences": [
+    {
+      "training_seed": 0,
+      "rank16_minus_rank8_macro_f1": -0.014959107938235183
+    },
+    {
+      "training_seed": 3,
+      "rank16_minus_rank8_macro_f1": -0.06845238095238093
+    },
+    {
+      "training_seed": 5,
+      "rank16_minus_rank8_macro_f1": -0.014292635358149952
+    }
+  ]
+}

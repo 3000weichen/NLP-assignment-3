@@ -1,0 +1,112 @@
+{
+  "rows": [
+    {
+      "system": "project1_bow_mlp1",
+      "synthetic_ood_macro_f1": 0.26515151515151514,
+      "original_macro_f1": 0.40529100529100526,
+      "rewrite_macro_f1": 0.3493925429409301,
+      "prediction_consistency": 0.7142857142857143,
+      "both_correct_pair_rate": 0.125,
+      "correct_to_wrong": 4,
+      "originally_correct": 13
+    },
+    {
+      "system": "project2_weighted_pooling",
+      "synthetic_ood_macro_f1": 0.3795518207282913,
+      "original_macro_f1": 0.525,
+      "rewrite_macro_f1": 0.5323013415892673,
+      "prediction_consistency": 0.8214285714285714,
+      "both_correct_pair_rate": 0.125,
+      "correct_to_wrong": 2,
+      "originally_correct": 15
+    },
+    {
+      "system": "zero_shot",
+      "synthetic_ood_macro_f1": 0.17391304347826086,
+      "original_macro_f1": 0.1717171717171717,
+      "rewrite_macro_f1": 0.14646464646464644,
+      "prediction_consistency": 0.9285714285714286,
+      "both_correct_pair_rate": 0,
+      "correct_to_wrong": 1,
+      "originally_correct": 6
+    },
+    {
+      "system": "one_shot_seed0",
+      "synthetic_ood_macro_f1": 0.16666666666666666,
+      "original_macro_f1": 0.1568627450980392,
+      "rewrite_macro_f1": 0.2174688057040998,
+      "prediction_consistency": 0.9642857142857143,
+      "both_correct_pair_rate": 0,
+      "correct_to_wrong": 0,
+      "originally_correct": 8
+    },
+    {
+      "system": "lora_rank8_seed0",
+      "synthetic_ood_macro_f1": 0.4523809523809524,
+      "original_macro_f1": 0.8841269841269841,
+      "rewrite_macro_f1": 0.8503987240829346,
+      "prediction_consistency": 0.9642857142857143,
+      "both_correct_pair_rate": 0.375,
+      "correct_to_wrong": 1,
+      "originally_correct": 25
+    },
+    {
+      "system": "lora_rank8_seed3",
+      "synthetic_ood_macro_f1": 0.6666666666666666,
+      "original_macro_f1": 0.8841269841269841,
+      "rewrite_macro_f1": 0.890993265993266,
+      "prediction_consistency": 0.9285714285714286,
+      "both_correct_pair_rate": 0.875,
+      "correct_to_wrong": 1,
+      "originally_correct": 25
+    },
+    {
+      "system": "lora_rank8_seed5",
+      "synthetic_ood_macro_f1": 0.6666666666666666,
+      "original_macro_f1": 0.8841269841269841,
+      "rewrite_macro_f1": 0.8841269841269841,
+      "prediction_consistency": 1.0,
+      "both_correct_pair_rate": 0.875,
+      "correct_to_wrong": 0,
+      "originally_correct": 25
+    }
+  ],
+  "lora_seed_summary": {
+    "synthetic_ood_macro_f1": {
+      "mean": 0.5952380952380952,
+      "seed_sample_sd": 0.12371791482634835
+    },
+    "original_macro_f1": {
+      "mean": 0.8841269841269841,
+      "seed_sample_sd": 0.0
+    },
+    "rewrite_macro_f1": {
+      "mean": 0.8751729914010615,
+      "seed_sample_sd": 0.021728085454759204
+    },
+    "prediction_consistency": {
+      "mean": 0.9642857142857143,
+      "seed_sample_sd": 0.0357142857142857
+    },
+    "both_correct_pair_rate": {
+      "mean": 0.7083333333333334,
+      "seed_sample_sd": 0.28867513459481287
+    }
+  },
+  "scope": "Same reviewed cases and seed0 fold0 fit/dev; exploratory diagnostics, not untouched test or natural OOD. Baselines one checkpoint each; LoRA three training seeds.",
+  "cloud_zip_sha256": "a9b8fc2496ae1ee7ce9d43913585f68725bf7f7e74397dda1772d20976093d4c",
+  "verification": {
+    "zip_crc_passed": true,
+    "prediction_count": 450,
+    "prediction_metrics_recomputed": true,
+    "frozen_data_and_code_match": true,
+    "adapter_original_predictions_match_previous_dev": {
+      "seed0": 28,
+      "seed3": 28,
+      "seed5": 28
+    },
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "training_gpu_differed": true
+  }
+}

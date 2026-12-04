@@ -1,0 +1,19 @@
+Fixed-epoch LoRA training-seed replication, verified 2026-12-04
+Six ordinary-loss runs: rank8/rank16 x training seeds0/3/5. Every main checkpoint is fixed epoch3, not per-seed best-dev epoch. Same fit294/dev74 and standard PyTorch kernels (USE_HUB_KERNELS=NO), FP32, TF32 disabled, RTX PRO 4000 Blackwell.
+
+Independent checks: fixed protocol and partitions, seed settings, three-epoch histories, epoch3 prediction argmax, 74 matching dev IDs/texts/labels, reproduced macro-F1, six final adapter files. Safetensors keys/shapes/rank/parameter totals/finite values verified, checksums saved. Standard-kernel zero-shot baseline matches earlier accuracy .4189 / macro-F1 .2738.
+
+Rank8 macro-F1: .8147/.8254/.8239, mean .82135, sample SD .00578, accuracy mean .83333.
+Rank16 macro-F1: .7998/.7569/.8096, mean .78878, sample SD .02800, accuracy mean .80631.
+Paired rank16-rank8 macro-F1: -.01496/-.06845/-.01429.
+Under these three training seeds and this fixed dev, rank8 is the better and less variable candidate; it also uses half the trainable adapter parameters. This is not a significance or generalization claim.
+
+Important interpretation correction: the old seed42 run selected its best epoch by dev, but both ordinary-loss ranks happened to select epoch3. Thus the change in rank ordering cannot be attributed solely to switching checkpoint-selection rules; seed variation is directly implicated. Keep seed42 as a historical exploratory reference, not a predeclared fourth replication.
+
+Uncertainty scope: only training-seed variation on one repeatedly inspected dev set, not data-sampling uncertainty. Repeated predictions share the same74 texts. Do not compare this dev mean directly with Project1/2 CV means or tune more settings on these dev errors. Official test is not used.
+
+Operational timing reported by user: about45 minutes downloading models at about1MB/s, six training runs about7 minutes. These are user observations, separate from stored per-epoch timings. Preserve this distinction in resource reports.
+
+Backup audit: Chrome's Windows downloads folder resolves to D:/Users/h8856/Downloads. The downloaded runpod_repeats_results_20261204_151225.zip is only31,043 bytes and contains8 entries (logs/status/scripts/protocol/reference/dependencies), no result tree or adapters. CRC passes but it is NOT a complete experiment backup. The full result directory was already present locally and its six adapters were verified. A separate complete backup is generated from that local result tree plus the downloaded provenance ZIP. Do not describe the small ZIP as containing model weights.
+
+Next: freeze rank8 ordinary-loss as the current candidate, prepare/review OOD/paraphrase/minimal pairs, and implement matched-fold/final evaluation without selecting on outer/test labels. Pending review templates are not results. Stop idle GPU while preparing work. No Pod deletion was performed by the assistant.

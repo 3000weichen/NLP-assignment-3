@@ -1,0 +1,21 @@
+{
+  "fold": 0,
+  "split_seed": 0,
+  "prompt_seed": 5,
+  "shots_per_class": 1,
+  "style": "choice",
+  "subset": "dev",
+  "pilot_balanced": false,
+  "limit_per_class": 0,
+  "demonstration_ids": [
+    "train:301",
+    "train:430",
+    "train:205"
+  ],
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "cpu",
+  "prepare_only": false,
+  "parser_version": "v2",
+  "decoding": "greedy",
+  "max_new_tokens": 8
+}

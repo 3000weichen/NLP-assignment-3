@@ -1,0 +1,1025 @@
+[
+  {
+    "sample_id": "train:4",
+    "text": "RT @user Humanist love to everyone at #100AEUAssembly celebrating @user 100th Anniversary! Amazing! #ethicalcu... #SemST",
+    "label": 0,
+    "predicted_label": 0,
+    "probabilities": [
+      0.6226135492324829,
+      0.24383670091629028,
+      0.133549764752388
+    ]
+  },
+  {
+    "sample_id": "train:22",
+    "text": "Dear believers, To prove the book you must NOT read from the book. Regards, an #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.11457164585590363,
+      0.5353530645370483,
+      0.35007524490356445
+    ]
+  },
+  {
+    "sample_id": "train:25",
+    "text": "@user @user @user  ohh .so i think why r u seculr ... nice friend #SemST",
+    "label": 1,
+    "predicted_label": 2,
+    "probabilities": [
+      0.26573729515075684,
+      0.19501471519470215,
+      0.539247989654541
+    ]
+  },
+  {
+    "sample_id": "train:26",
+    "text": "I would rather stand with #God and be judged by the world than stand with the world and be judged by God. #Godsnotdead #Truth #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.01781645603477955,
+      0.966507077217102,
+      0.015676522627472878
+    ]
+  },
+  {
+    "sample_id": "train:31",
+    "text": "1 Holy Mary Mother of God, pray for us sinners now and at the hour of our death. Amen. #rosary #TeamJesus #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.0036412233021110296,
+      0.9918891787528992,
+      0.004469607025384903
+    ]
+  },
+  {
+    "sample_id": "train:39",
+    "text": "When it comes to scientific discoveries, the #religious call them bullshit until their texts already knew it. #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.20699165761470795,
+      0.5636599063873291,
+      0.22934846580028534
+    ]
+  },
+  {
+    "sample_id": "train:41",
+    "text": "I believe that too often religious people do good for the same reasons non-religious do, but they give undo credit to their faith. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.053813204169273376,
+      0.6963186264038086,
+      0.24986815452575684
+    ]
+  },
+  {
+    "sample_id": "train:53",
+    "text": "@user Amber Rudd is a joke, trying too much to espouse #Thatcherism. #Greece #BAND AID, help our own, be a human being,  #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.24313455820083618,
+      0.4320603907108307,
+      0.32480505108833313
+    ]
+  },
+  {
+    "sample_id": "train:65",
+    "text": "It's been a really, really bad week for bigots. #LGBT #Equality #Nondiscrimination #SemST",
+    "label": 0,
+    "predicted_label": 0,
+    "probabilities": [
+      0.7479525804519653,
+      0.09349669516086578,
+      0.1585507094860077
+    ]
+  },
+  {
+    "sample_id": "train:68",
+    "text": "Growing up watching David Attenborough is part of the reason I feel the way I do about our planet and my despising of religion. #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.06712725013494492,
+      0.8957523703575134,
+      0.037120405584573746
+    ]
+  },
+  {
+    "sample_id": "train:69",
+    "text": "heavens and the earth were one connected entity, then We separated them And We havemade from water every living thing quran 21:30 #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.01796337030827999,
+      0.9692877531051636,
+      0.01274887379258871
+    ]
+  },
+  {
+    "sample_id": "train:75",
+    "text": "Weeping may endure for a night but JOY comes in the morning. You may be going through a midnight hour-but morning is coming! #God #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.10501096397638321,
+      0.8460334539413452,
+      0.048955511301755905
+    ]
+  },
+  {
+    "sample_id": "train:80",
+    "text": "One day it'll all make sense, but for now just trust God and let Him lead you. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.27383875846862793,
+      0.523033082485199,
+      0.2031281739473343
+    ]
+  },
+  {
+    "sample_id": "train:84",
+    "text": "Fruity Pebbles might just be the perfect breakfast today. :)  #LoveWins #LoveIsLove #SCOTUSMarriage #LoveNeverFails #Pride2015 #SemST",
+    "label": 0,
+    "predicted_label": 0,
+    "probabilities": [
+      0.5485345125198364,
+      0.36911994218826294,
+      0.08234554529190063
+    ]
+  },
+  {
+    "sample_id": "train:89",
+    "text": "One day...I'm gonna get this thing right with the right one #AlwaysOptimistic #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.40267646312713623,
+      0.5177431106567383,
+      0.07958045601844788
+    ]
+  },
+  {
+    "sample_id": "train:96",
+    "text": "I receive Your lovingkindness every morning -Ps. 143:8 #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.08080814778804779,
+      0.8558951616287231,
+      0.06329663097858429
+    ]
+  },
+  {
+    "sample_id": "train:97",
+    "text": "For every tree is known by his own fruit. For of thorns men do not gather figs, nor of a bramble bush gather they grapes. Luke 6:44 #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.21073196828365326,
+      0.6589034795761108,
+      0.1303645521402359
+    ]
+  },
+  {
+    "sample_id": "train:100",
+    "text": "sagar wadekar on spirituality: Have you sensed the summons to your journey? #spirituality #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.09533043205738068,
+      0.8130740523338318,
+      0.09159551560878754
+    ]
+  },
+  {
+    "sample_id": "train:107",
+    "text": "RT @user Ye are the light of the world. A city that is set on an hill cannot be hid. Matthew 5:14 #Shine #BeLight  #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.1011863425374031,
+      0.8320834636688232,
+      0.06673020869493484
+    ]
+  },
+  {
+    "sample_id": "train:108",
+    "text": "Yes Islam is the mother load of bad ideas!  Christianity is not far behind!  #athiest #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.23371979594230652,
+      0.6122648119926453,
+      0.154015451669693
+    ]
+  },
+  {
+    "sample_id": "train:112",
+    "text": "Imagine living a life where you don't get credit for everything you did well but got the blame for everything you did wrong. #SemST",
+    "label": 0,
+    "predicted_label": 0,
+    "probabilities": [
+      0.4677165746688843,
+      0.3219373822212219,
+      0.2103460133075714
+    ]
+  },
+  {
+    "sample_id": "train:117",
+    "text": "@user @user when some schools were served soya beans and milk in some of the schools instead of egg there was outrage #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.09307970851659775,
+      0.7087430953979492,
+      0.19817720353603363
+    ]
+  },
+  {
+    "sample_id": "train:125",
+    "text": "#Ibrahim Orders Not to Play #Suprabatha Loud #KukkeSubramanya Temple, how come he has not ordered any mosques keep thr rant Quite!! #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.19576787948608398,
+      0.6728637218475342,
+      0.13136841356754303
+    ]
+  },
+  {
+    "sample_id": "train:128",
+    "text": "Nothing lies beyond the reach of prayer except that which lies outside the will of #God. ~Unknown #Quote #TeamJesus #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.01668454147875309,
+      0.9429442286491394,
+      0.04037117213010788
+    ]
+  },
+  {
+    "sample_id": "train:131",
+    "text": "'I'm looking for a seed who would stand for identity forever'- Hachhethu #federalism #identity #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.3581191301345825,
+      0.3694484531879425,
+      0.2724323868751526
+    ]
+  },
+  {
+    "sample_id": "train:134",
+    "text": "@user @user @user Thomas Jefferson & George Washington did not believe in an afterlife, Thomas Paine was atheist #SemST",
+    "label": 2,
+    "predicted_label": 2,
+    "probabilities": [
+      0.11255744099617004,
+      0.05729446932673454,
+      0.8301480412483215
+    ]
+  },
+  {
+    "sample_id": "train:135",
+    "text": "Both gods and religion where made up by some folks in antiquity to help explain things.  #freethinker #SemST",
+    "label": 2,
+    "predicted_label": 2,
+    "probabilities": [
+      0.1999799907207489,
+      0.15294212102890015,
+      0.6470779180526733
+    ]
+  },
+  {
+    "sample_id": "train:138",
+    "text": "Every time I arrive at my home, I'm n constant awe of how much my God loves me .My family is better than urs. I LOVE MY LIFE #Blessed #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.03922893851995468,
+      0.939651608467102,
+      0.021119490265846252
+    ]
+  },
+  {
+    "sample_id": "train:144",
+    "text": "Have you sensed the summons to your journey? #spirituality #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.13286130130290985,
+      0.7402092814445496,
+      0.12692947685718536
+    ]
+  },
+  {
+    "sample_id": "train:148",
+    "text": "@user @user I'd rather go to hell then worship some Image created by whites... #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.3358685374259949,
+      0.3901551067829132,
+      0.2739763557910919
+    ]
+  },
+  {
+    "sample_id": "train:151",
+    "text": "Wow, unsubstantiated claims about spooks. Remember whe I said there were gullible people? @user #SemST",
+    "label": 0,
+    "predicted_label": 2,
+    "probabilities": [
+      0.1762528270483017,
+      0.35404855012893677,
+      0.4696986973285675
+    ]
+  },
+  {
+    "sample_id": "train:152",
+    "text": ".@TonyMiano  @user  You scam people out of their money selling words of fear  and now claim to have none. Interesting. #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.20764856040477753,
+      0.6546766757965088,
+      0.1376747488975525
+    ]
+  },
+  {
+    "sample_id": "train:155",
+    "text": "#India urges its wealthy temples to bolster the economy with #gold #worldnews #economics #commodities #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.1819777488708496,
+      0.7532010674476624,
+      0.06482121348381042
+    ]
+  },
+  {
+    "sample_id": "train:159",
+    "text": "Jesus Christ is the same yesterday, today & forever! He is the only constant! He's never failed anybody. #faithful #Friend #Father  #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.10778787732124329,
+      0.8172585964202881,
+      0.07495350390672684
+    ]
+  },
+  {
+    "sample_id": "train:166",
+    "text": "RT @user \"Faith activates God - Fear activates the Enemy.\" ~ Joel Osteen #quotes #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.05630822107195854,
+      0.8261297941207886,
+      0.11756187677383423
+    ]
+  },
+  {
+    "sample_id": "train:170",
+    "text": "Be Amazed.....a real unicorns among us #narwhals #SemST",
+    "label": 1,
+    "predicted_label": 0,
+    "probabilities": [
+      0.37117424607276917,
+      0.33383670449256897,
+      0.29498904943466187
+    ]
+  },
+  {
+    "sample_id": "train:179",
+    "text": "...because #god made it that way is literally not ever the answer. Keep curiosity alive. #SemST",
+    "label": 2,
+    "predicted_label": 2,
+    "probabilities": [
+      0.31443023681640625,
+      0.27902746200561523,
+      0.40654218196868896
+    ]
+  },
+  {
+    "sample_id": "train:181",
+    "text": "I don't want the Government spying on me, I want God doing that. #bible #god #tcot #p2 #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.05975203216075897,
+      0.8631134033203125,
+      0.07713450491428375
+    ]
+  },
+  {
+    "sample_id": "train:182",
+    "text": "I pray for a hedge of protection around my mind, body, finances, possessions, and family in the name of Jesus. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.028811199590563774,
+      0.9320281147956848,
+      0.039160627871751785
+    ]
+  },
+  {
+    "sample_id": "train:190",
+    "text": "Will you fail an already win?...just to call it quits on God?! Believe he will and he can! #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.17089352011680603,
+      0.5877258777618408,
+      0.24138067662715912
+    ]
+  },
+  {
+    "sample_id": "train:192",
+    "text": "Our Father who art in heaven hallowed be Thy name. Thy kingdom come. Thy will be done on earth as it is in heaven #rosary #teamjesus #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.0164946261793375,
+      0.9593453407287598,
+      0.024159904569387436
+    ]
+  },
+  {
+    "sample_id": "train:195",
+    "text": "Prayer is a gift. Trusting and walking in it is a blessing. #Yeshua #GetToKnowHim #RelationshipIsKey #KeepWalkingByFaith #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.19246026873588562,
+      0.7092429399490356,
+      0.09829676896333694
+    ]
+  },
+  {
+    "sample_id": "train:196",
+    "text": "Many doctrines have been created so Christians could save face #truth #theology #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.14325954020023346,
+      0.7826818227767944,
+      0.07405856251716614
+    ]
+  },
+  {
+    "sample_id": "train:197",
+    "text": "@user @user Read a book that isn't about a burning bush and maybe you'll learn something #LoveWins #SemST",
+    "label": 2,
+    "predicted_label": 0,
+    "probabilities": [
+      0.4632633626461029,
+      0.07644166797399521,
+      0.4602949619293213
+    ]
+  },
+  {
+    "sample_id": "train:208",
+    "text": "#GOSPELBEAT RT TheKurtCarr: There's NOBODY like our God! He's the GREATEST Power! #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.12809023261070251,
+      0.7628649473190308,
+      0.10904479771852493
+    ]
+  },
+  {
+    "sample_id": "train:209",
+    "text": "What I see in the natural will not stop what God is getting ready to release in the supernatual. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.13011613488197327,
+      0.6443732380867004,
+      0.22551056742668152
+    ]
+  },
+  {
+    "sample_id": "train:212",
+    "text": "I could never take the idea of religion very seriously. ~Joyce Carol Oates #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.24340415000915527,
+      0.5788699388504028,
+      0.17772595584392548
+    ]
+  },
+  {
+    "sample_id": "train:215",
+    "text": "Lord, You are my Hope! In You I will always trust. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.0493902824819088,
+      0.9244978427886963,
+      0.026111871004104614
+    ]
+  },
+  {
+    "sample_id": "train:216",
+    "text": "Clear your thoughts, look up to the sky, SOMEONE there is looking after you. #God #islam #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.049722250550985336,
+      0.8608027696609497,
+      0.08947500586509705
+    ]
+  },
+  {
+    "sample_id": "train:217",
+    "text": "Impressed with the nice Tunisians. Not impressed with religion; a major cause of so much heartache & death. #remembertunisia #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.2014128714799881,
+      0.5084689259529114,
+      0.29011812806129456
+    ]
+  },
+  {
+    "sample_id": "train:223",
+    "text": "BIBLE EXPO! here at  TRUTHCASTER,COM  Please come. Thanks! #Bible #Expo #Truths #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.19934916496276855,
+      0.5748053193092346,
+      0.22584551572799683
+    ]
+  },
+  {
+    "sample_id": "train:227",
+    "text": "@user in Alberta, she could receive abstinence misinfo & shame in a public school and be forced to pray.  #abed not #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.11936214566230774,
+      0.6692380309104919,
+      0.2113998681306839
+    ]
+  },
+  {
+    "sample_id": "train:230",
+    "text": "STOP! Hold your peace and allow the All Powerful God time to fight the battle. Then, \"You Win!\" #believe #truth #hope #ButGod #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.05119307339191437,
+      0.931947648525238,
+      0.016859259456396103
+    ]
+  },
+  {
+    "sample_id": "train:231",
+    "text": "My connection to #God allows me to create all the good in my live. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.0758051946759224,
+      0.8375895023345947,
+      0.08660522103309631
+    ]
+  },
+  {
+    "sample_id": "train:232",
+    "text": "The devil is our enemy, and our mind is the battleground he plays in. -Josh Ricketson #RUSH #RUSHSWAG #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.0663486123085022,
+      0.8810850381851196,
+      0.052566319704055786
+    ]
+  },
+  {
+    "sample_id": "train:249",
+    "text": "This is the Day that The LORD has made. Let us rejoice and be glad in it!!!! #Sunday #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.14242660999298096,
+      0.8038322925567627,
+      0.05374111980199814
+    ]
+  },
+  {
+    "sample_id": "train:266",
+    "text": "RT @user Too much #MinorityAppeasement in India. No room for #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.25374090671539307,
+      0.5376402735710144,
+      0.20861878991127014
+    ]
+  },
+  {
+    "sample_id": "train:272",
+    "text": "dear @user if you r really concerned with Maha Govt decision, go to court and let them decide. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.24171549081802368,
+      0.6333282589912415,
+      0.12495622783899307
+    ]
+  },
+  {
+    "sample_id": "train:274",
+    "text": "When you've done everything you can do, that's when God will step in, and do what you cannot do #islam #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.024093708023428917,
+      0.9341375231742859,
+      0.04176878556609154
+    ]
+  },
+  {
+    "sample_id": "train:275",
+    "text": "The far right wing is imploding and they can't understand why. Too funny. #SCOTUSMarriage #pot #healthcare #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.2570827901363373,
+      0.6274387836456299,
+      0.11547833681106567
+    ]
+  },
+  {
+    "sample_id": "train:279",
+    "text": "''They tried to bury us. They didn't know we were #seeds.'' #MexicanProverb #Tolerance #Coexistence #peace #Liberty #OneWorld #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.19654136896133423,
+      0.7478167414665222,
+      0.05564190074801445
+    ]
+  },
+  {
+    "sample_id": "train:283",
+    "text": "Before going to church, African Americans should realize that their make believe god supported slavery.  #confed2015 #SemST",
+    "label": 2,
+    "predicted_label": 2,
+    "probabilities": [
+      0.07928980141878128,
+      0.3945467472076416,
+      0.5261634588241577
+    ]
+  },
+  {
+    "sample_id": "train:284",
+    "text": "Jesus is worth whatever you have to go through. Even when it seems as if you're by yourself, you're not alone. Be encouraged. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.24921804666519165,
+      0.5995903015136719,
+      0.1511915624141693
+    ]
+  },
+  {
+    "sample_id": "train:285",
+    "text": "@user @user May be @user is suggesting to @user that the best way 2 fight #Lalitgate is to advocate #SemST",
+    "label": 1,
+    "predicted_label": 0,
+    "probabilities": [
+      0.4442096948623657,
+      0.25591346621513367,
+      0.29987677931785583
+    ]
+  },
+  {
+    "sample_id": "train:289",
+    "text": "I hate it when I try to create something new and get shut down by something old. #SyFy #creative #LIFE #SemST",
+    "label": 0,
+    "predicted_label": 0,
+    "probabilities": [
+      0.5705978274345398,
+      0.31796175241470337,
+      0.11144044995307922
+    ]
+  },
+  {
+    "sample_id": "train:291",
+    "text": "Come out of every circle of limitation and affliction in Jesus' Name. #solutionnight #goodthing #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.06174086034297943,
+      0.8880595564842224,
+      0.05019955709576607
+    ]
+  },
+  {
+    "sample_id": "train:293",
+    "text": "Ha ha ha ha Varun Gandhi is great grand son of Nehru. You love his 'Hindu' Brahmin ancestry. Don't you. ;-) Chameleon! @user #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.2842520773410797,
+      0.5933695435523987,
+      0.12237830460071564
+    ]
+  },
+  {
+    "sample_id": "train:303",
+    "text": "Zubair Ibn Awwam accepted #Islam at the age of 15 and dedicated his #life to protecting and promoting the #BlessedTen #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.037069112062454224,
+      0.9500083327293396,
+      0.012922492809593678
+    ]
+  },
+  {
+    "sample_id": "train:307",
+    "text": "We all end to come out! #Diversity be who you are. #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.32456541061401367,
+      0.5820617079734802,
+      0.0933728814125061
+    ]
+  },
+  {
+    "sample_id": "train:317",
+    "text": "@user everybody knows this, except #Presstitutes and #SemST",
+    "label": 0,
+    "predicted_label": 0,
+    "probabilities": [
+      0.42014479637145996,
+      0.41160643100738525,
+      0.16824869811534882
+    ]
+  },
+  {
+    "sample_id": "train:321",
+    "text": "Faithful He has been. Faithful He will be. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.1264057457447052,
+      0.8096226453781128,
+      0.06397158652544022
+    ]
+  },
+  {
+    "sample_id": "train:327",
+    "text": "What credit rating would you give a debtor who won't pay back unless you are dead? #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.34299835562705994,
+      0.35568907856941223,
+      0.30131247639656067
+    ]
+  },
+  {
+    "sample_id": "train:331",
+    "text": "Beware of the prosperity doctrines of greed and vanity! #deception #Greed #vanity #truth #wisdom #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.1039484441280365,
+      0.8545397520065308,
+      0.04151180386543274
+    ]
+  },
+  {
+    "sample_id": "train:338",
+    "text": "If you shout \"Almighty #god!\" that's just two claims without proof.  #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.27298176288604736,
+      0.47463613748550415,
+      0.2523820996284485
+    ]
+  },
+  {
+    "sample_id": "train:339",
+    "text": "#Life Is The Question, #Islam Is The Answe #islam #allah #quran #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.09546840190887451,
+      0.83513343334198,
+      0.06939811259508133
+    ]
+  },
+  {
+    "sample_id": "train:345",
+    "text": "Maher is  a comedian and nothing more. And unfortunately, he's not that good of a comedian. #islam #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.17501868307590485,
+      0.6383444666862488,
+      0.18663685023784637
+    ]
+  },
+  {
+    "sample_id": "train:351",
+    "text": "The odds are already stacked in our favor if we believe in the Lord and call Him our Savior. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.05685080960392952,
+      0.8978281021118164,
+      0.045321136713027954
+    ]
+  },
+  {
+    "sample_id": "train:352",
+    "text": "My God is COMPREHENSIVE and not SELECTIVE! Ask for 1 thing and get EVERYTHING! #LoveMyJesus #HOLYCRAPThatsGoodNews #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.08634284883737564,
+      0.8098636269569397,
+      0.10379346460103989
+    ]
+  },
+  {
+    "sample_id": "train:355",
+    "text": "How did the crucifixion of #Christ lead the world to #salvation, when the only thing it started was the #DarkAges? #skepticism #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.03442378342151642,
+      0.9066015481948853,
+      0.05897465720772743
+    ]
+  },
+  {
+    "sample_id": "train:356",
+    "text": "God has not given us a spirit of fear and timidity,but of power, love,and self-discipline. 2 Timothy 1:7 #fearless #Conqueror #God #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.009614159353077412,
+      0.983355700969696,
+      0.007030227221548557
+    ]
+  },
+  {
+    "sample_id": "train:365",
+    "text": "Struggling with identity is very real. Christians need to look in #Christ. He has your #identity and #destiny. tweeters #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.07530079036951065,
+      0.900012195110321,
+      0.024686971679329872
+    ]
+  },
+  {
+    "sample_id": "train:366",
+    "text": "Blessed are the peacemakers, for they shall be called children of God. Matthew 5:9 #scripture #peace #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.03139876946806908,
+      0.9362735152244568,
+      0.03232778236269951
+    ]
+  },
+  {
+    "sample_id": "train:377",
+    "text": "God didn't call us to change people, that's His job. He called us to share the gospel. #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.057718273252248764,
+      0.8624576330184937,
+      0.0798240453004837
+    ]
+  },
+  {
+    "sample_id": "train:386",
+    "text": "Love for the Sahaba is a sign of faith; hating the Sahaba is a sign of hypocrisy. Let us respect the Sahaba. #Love #Hypocrisy #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.34946689009666443,
+      0.42392855882644653,
+      0.22660456597805023
+    ]
+  },
+  {
+    "sample_id": "train:392",
+    "text": "Religions are proud when there isn't evidence for one of their made-up stories.  #freethinker #SemST",
+    "label": 2,
+    "predicted_label": 2,
+    "probabilities": [
+      0.21677124500274658,
+      0.10021232068538666,
+      0.6830164194107056
+    ]
+  },
+  {
+    "sample_id": "train:395",
+    "text": "@user What is more likely to be real; Bigfoot, Loch Ness Monster or God ? #SemST",
+    "label": 2,
+    "predicted_label": 1,
+    "probabilities": [
+      0.20870977640151978,
+      0.5430920124053955,
+      0.24819830060005188
+    ]
+  },
+  {
+    "sample_id": "train:399",
+    "text": "Believe in God at your worst moments    #God #here #always #trust #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.03658273443579674,
+      0.9147912859916687,
+      0.04862586781382561
+    ]
+  },
+  {
+    "sample_id": "train:420",
+    "text": "I have never been more dismayed for the future of #America than today. We have forgotten why we're here to begin with. #freedom #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.06671605259180069,
+      0.9193630814552307,
+      0.013920859433710575
+    ]
+  },
+  {
+    "sample_id": "train:423",
+    "text": "Reason 847 I don't believe in God: attacked by a waterbug.*shudders* #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.1885356307029724,
+      0.6222190260887146,
+      0.1892452985048294
+    ]
+  },
+  {
+    "sample_id": "train:435",
+    "text": "Just for today, help me, God, to remember You. Let this be a good day, God, full of joy and love. Amen. #God #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.03434773534536362,
+      0.9356393814086914,
+      0.030012797564268112
+    ]
+  },
+  {
+    "sample_id": "train:450",
+    "text": "I take of the water of life freely -Rev. 22:17 #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.07864442467689514,
+      0.8802523612976074,
+      0.041103214025497437
+    ]
+  },
+  {
+    "sample_id": "train:457",
+    "text": "Light is not called into Light, its called into Darkness! Why fear if Christ is leading you? #chicago #newyork #miami #SemST",
+    "label": 1,
+    "predicted_label": 1,
+    "probabilities": [
+      0.07681374251842499,
+      0.8772338032722473,
+      0.04595240205526352
+    ]
+  },
+  {
+    "sample_id": "train:459",
+    "text": "Indigenous would lose more than Madhesi if da current trend of constitution making continues- Hachhethu #identity #federalism #SemST",
+    "label": 0,
+    "predicted_label": 1,
+    "probabilities": [
+      0.13192424178123474,
+      0.7669399380683899,
+      0.10113588720560074
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "n": 9,
+  "mean_token_score_accuracy": 0.3333333333333333,
+  "mean_token_score_macro_f1": 0.2738095238095238,
+  "label_token_lengths": {
+    "none": 3,
+    "against": 4,
+    "favor": 5
+  }
+}

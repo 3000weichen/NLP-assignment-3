@@ -1,0 +1,47 @@
+[
+  {
+    "sample_id": "train:194",
+    "text": "What happened to this world! Attacks in France, Tunisia and Kuwait Kill Dozens!! Is this what you do in Ramadan!!!!? #shameless #SemST",
+    "label": 0
+  },
+  {
+    "sample_id": "train:241",
+    "text": "We love not by finding a perfect person, but by learning to see an imperfect person perfectly. #love #SemST",
+    "label": 0
+  },
+  {
+    "sample_id": "train:23",
+    "text": "@user an hour? You need to buy better weed @user #weed #SemST",
+    "label": 0
+  },
+  {
+    "sample_id": "train:44",
+    "text": "Kip laughing as shed my tears... BT we all know what's gonna hpn in d end #ChildOfGod #SemST",
+    "label": 1
+  },
+  {
+    "sample_id": "train:349",
+    "text": "The framers of our Constitution meant we were to have freedom of religion, not freedom from religion. - Billy Graham #quote #SemST",
+    "label": 1
+  },
+  {
+    "sample_id": "train:129",
+    "text": "dear lord thank u for all of ur blessings forgive my sins lord give me strength and energy for this busy day ahead #blessed #hope #SemST",
+    "label": 1
+  },
+  {
+    "sample_id": "train:385",
+    "text": "8 years ago today my son was taken from me. If there's a god, fuck you, fuck you very much. #SemST",
+    "label": 2
+  },
+  {
+    "sample_id": "train:205",
+    "text": "Before any African American goes to church, they should realize that their make believe god supported their slavery.  #SemST",
+    "label": 2
+  },
+  {
+    "sample_id": "train:253",
+    "text": "Thou shalt not boil a kid in its mother's milkExodus23:19  Thank god I'm an atheist! #FUNDAMENTIA #BibleVerses #god #christianity #SemST",
+    "label": 2
+  }
+]

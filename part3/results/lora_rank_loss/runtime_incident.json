@@ -1,0 +1,26 @@
+{
+  "source": "User-reported execution history; model outputs and adapters inspected locally",
+  "first_attempt": {
+    "command": "bash run.sh all",
+    "prompting": "completed",
+    "lora": "failed at model.train()",
+    "reported_cause": "transformers 5.25 optional Hub CUDA activation kernels: HTTP 429 followed by inability to verify repository trust state",
+    "raw_traceback_independently_reviewed": false
+  },
+  "successful_retry": {
+    "environment_override": {
+      "USE_HUB_KERNELS": "NO"
+    },
+    "command": "bash run.sh lora",
+    "code_changes_reported_by_user": false,
+    "implementation": "standard PyTorch kernels",
+    "result_directory": "20261204_143958_lora"
+  },
+  "prompting_archive": {
+    "manually_packaged_by_user": true,
+    "reason": "all phase stopped before automatic final packaging",
+    "reported_archive": "runpod_adaptation_results_20261204_142707_all_prompting_only.zip",
+    "extracted_directory": "20261204_142707_all"
+  },
+  "future_reproduction": "Set USE_HUB_KERNELS=NO explicitly before both prompting baseline and LoRA; record runtime backend for all conditions."
+}

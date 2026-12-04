@@ -1,0 +1,18 @@
+{
+  "rank16_ordinary\\best_adapter\\adapter_model.safetensors": {
+    "bytes": 17462432,
+    "sha256": "a1e0bd64510287f6f3669d6908605976590d533d0a2291386b0ef8ce0c3b273e"
+  },
+  "rank16_weighted\\best_adapter\\adapter_model.safetensors": {
+    "bytes": 17462432,
+    "sha256": "5c7f1c13e98c5a829edbf32495af95e15cc8da9503c826ad2a648b64e9f58982"
+  },
+  "rank8_ordinary\\best_adapter\\adapter_model.safetensors": {
+    "bytes": 8745704,
+    "sha256": "6d374e3908da60d59848634b7f1d5cb17b53aa9f4385b71c4b5f9ac5f229c477"
+  },
+  "rank8_weighted\\best_adapter\\adapter_model.safetensors": {
+    "bytes": 8745704,
+    "sha256": "48c896de7bd9f25dc6ab594dbe184410dea0a61d42138ed836a5405a77f8166b"
+  }
+}

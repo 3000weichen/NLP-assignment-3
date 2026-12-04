@@ -1,0 +1,23 @@
+{
+  "protocol_and_split_isolation": "passed",
+  "fit_counts": [
+    67,
+    174,
+    53
+  ],
+  "fit_only_demonstrations": "passed",
+  "paired_order_control": "passed",
+  "answer_position_left_padding": "passed",
+  "pinned_qwen_tokenizer_max_planned_few_shot_tokens": 542,
+  "max_token_budget": 2048,
+  "tiny_lora_gradient_and_update_test": "passed",
+  "frozen_base_unchanged_test": "passed",
+  "weighted_answer_only_loss_test": "passed",
+  "python_syntax": "passed",
+  "linux_line_endings": "passed",
+  "full_1_5b_gpu_training": "not executed locally",
+  "lora_configs": 4,
+  "few_shot_configs": 7,
+  "sampling_controls": 6,
+  "phase": "prepared, awaiting RunPod execution"
+}

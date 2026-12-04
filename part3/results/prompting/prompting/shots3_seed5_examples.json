@@ -1,0 +1,47 @@
+[
+  {
+    "sample_id": "train:430",
+    "text": "#ColumbiaHonraaSriSri yet his own country #Bharat doesn't value @user 's contribution cos it is #SemST",
+    "label": 0
+  },
+  {
+    "sample_id": "train:417",
+    "text": "Alot of angry people in this world.  Peace to all. #love #SemST",
+    "label": 0
+  },
+  {
+    "sample_id": "train:91",
+    "text": "@user is proud to announce @user will be guest of honor at this year's Halloween party, and Hunger Task Force food drive. #SemST",
+    "label": 0
+  },
+  {
+    "sample_id": "train:114",
+    "text": "You cannot expect to walk in the supernatural without the one who is supernatural. #lethimin #Dontdoministryalone #waterwalker  #BOOM #SemST",
+    "label": 1
+  },
+  {
+    "sample_id": "train:95",
+    "text": "Seek the whole, genuine truth. Listen to wisdom when He speaks. Catch His heart beat and abide as well as reside in Him.  #SemST",
+    "label": 1
+  },
+  {
+    "sample_id": "train:122",
+    "text": "Verily, verily, I say unto you, The servant is not greater than his lord...  John 13:16 KJV   #LordOfLords  #KingOfKings #SemST",
+    "label": 1
+  },
+  {
+    "sample_id": "train:407",
+    "text": "If theists had a big mountain of evidence for their god do you think we'd ever fucking hear the word Faith again? #bible #god #SemST",
+    "label": 2
+  },
+  {
+    "sample_id": "train:426",
+    "text": ".@AtheistRepublic Where does our morality come from?  < Our innate sense of, and response to, suffering  #atheists #HumanRights #SemST",
+    "label": 2
+  },
+  {
+    "sample_id": "train:234",
+    "text": "I'm not reading that mother fucking book because a human wrote it! #religiousfreedom #Humanslie #SemST",
+    "label": 2
+  }
+]

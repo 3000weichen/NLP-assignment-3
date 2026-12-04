@@ -1,0 +1,22 @@
+Frozen model comparison, 2026-12-04
+Qwen2.5-0.5B-Instruct (494,032,768 parameters) vs SmolLM2-360M-Instruct (361,821,120 parameters).
+Official SmolLM2 card: https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct
+
+Fixed: original zero-shot instruction, same message contents, A=none B=against C=favor, raw next-token A/B/C logits, CPU with four torch threads, no class offsets or repetition penalty, no training. Each model uses its own native chat template and tokenizer. Templates, resolved model revisions, parameter counts and token IDs are saved in *_model.json.
+
+Data: same nine authored diagnostic cases and same 74 previously inspected dev items. Official test and outer evaluation untouched by this experiment. This is exploratory model comparison, not a clean final benchmark or a pure architecture ablation: model sizes, pretraining, tokenization and chat templates differ.
+
+Dev results:
+Qwen: accuracy 0.4459; macro-F1 0.3150; favor precision/recall/F1 all 0. Predictions: none 33, against 36, favor 5.
+SmolLM2: accuracy 0.5676; macro-F1 0.2456; favor precision/recall/F1 all 0. Predictions: none 0, against 70, favor 4.
+Always-against reference: accuracy 0.5946, macro-F1 0.2486.
+Thus the higher SmolLM2 accuracy does not establish a better balanced classifier; its macro-F1 is below Qwen and slightly below the majority reference. Neither model recovered favor.
+
+Synthetic results (not population performance estimates): Qwen 5/9 correct, macro-F1 0.4889; SmolLM2 3/9 correct, macro-F1 0.3611.
+Dev paired outcomes: both correct 24; Qwen only correct 9; SmolLM2 only correct 18; both wrong 23. No significance claim.
+
+Timing: same nine synthetic cases, fresh inference only, Qwen 15.96s and SmolLM2 14.88s (single-run descriptive timings, excluding download/loading). Qwen dev scores were verified identical in instruction/text/label/ID and reused from fit-calibration-v1 UNCALIBRATED logits; its recorded fresh dev time is zero because no dev inference was repeated, not because inference is free. SmolLM2 dev fresh inference 166.73s. Do not compare these dev timing totals.
+
+Download history: standard weight download stalled. Interrupted attempts retained as v1 and partial files; v2 is the completed experiment. SmolLM2 weights were fetched in verified HTTP ranges and SHA-256 checked against e6bffe7435d7ddc10fd3b9a9efd429dafbacb1cb17015fb5562664e7532bf86e before use.
+
+Conclusion: changing to this second small model under frozen settings did not solve favor recognition. This does not establish that all LLMs fail. Freeze and retain these negative baselines. A larger same-family instruction model would test model scale as a separate follow-up; it entails additional download/memory/runtime. No LoRA was performed.

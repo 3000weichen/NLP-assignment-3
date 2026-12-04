@@ -1,0 +1,117 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/338 [00:00<02:31,  2.22it/s]
+Loading weights:  12%|█▏        | 41/338 [00:00<00:03, 87.58it/s]
+Loading weights:  17%|█▋        | 57/338 [00:00<00:03, 83.55it/s]
+Loading weights:  21%|██        | 70/338 [00:00<00:03, 83.61it/s]
+Loading weights:  24%|██▍       | 81/338 [00:01<00:03, 80.67it/s]
+Loading weights:  27%|██▋       | 91/338 [00:01<00:03, 73.24it/s]
+Loading weights:  30%|██▉       | 101/338 [00:01<00:03, 75.59it/s]
+Loading weights:  33%|███▎      | 111/338 [00:01<00:02, 80.02it/s]
+Loading weights:  36%|███▋      | 123/338 [00:01<00:04, 49.13it/s]
+Loading weights:  38%|███▊      | 130/338 [00:02<00:04, 42.23it/s]
+Loading weights:  40%|████      | 136/338 [00:02<00:05, 38.39it/s]
+Loading weights:  42%|████▏     | 141/338 [00:02<00:05, 36.85it/s]
+Loading weights:  43%|████▎     | 147/338 [00:02<00:05, 35.53it/s]
+Loading weights:  45%|████▍     | 151/338 [00:02<00:05, 32.99it/s]
+Loading weights:  47%|████▋     | 159/338 [00:03<00:04, 36.25it/s]
+Loading weights:  48%|████▊     | 163/338 [00:03<00:05, 32.44it/s]
+Loading weights:  51%|█████     | 171/338 [00:03<00:04, 35.35it/s]
+Loading weights:  52%|█████▏    | 175/338 [00:03<00:05, 31.96it/s]
+Loading weights:  54%|█████▍    | 183/338 [00:03<00:04, 35.02it/s]
+Loading weights:  55%|█████▌    | 187/338 [00:03<00:04, 32.38it/s]
+Loading weights:  58%|█████▊    | 195/338 [00:04<00:04, 34.14it/s]
+Loading weights:  59%|█████▉    | 199/338 [00:04<00:04, 31.05it/s]
+Loading weights:  61%|██████    | 207/338 [00:04<00:03, 34.25it/s]
+Loading weights:  62%|██████▏   | 211/338 [00:04<00:04, 31.17it/s]
+Loading weights:  65%|██████▍   | 219/338 [00:04<00:03, 33.93it/s]
+Loading weights:  66%|██████▌   | 223/338 [00:05<00:03, 31.07it/s]
+Loading weights:  68%|██████▊   | 231/338 [00:05<00:03, 33.73it/s]
+Loading weights:  70%|██████▉   | 235/338 [00:05<00:03, 30.77it/s]
+Loading weights:  72%|███████▏  | 243/338 [00:05<00:02, 33.62it/s]
+Loading weights:  73%|███████▎  | 247/338 [00:05<00:03, 29.65it/s]
+Loading weights:  75%|███████▌  | 255/338 [00:06<00:02, 32.80it/s]
+Loading weights:  77%|███████▋  | 259/338 [00:06<00:02, 28.81it/s]
+Loading weights:  79%|███████▉  | 267/338 [00:06<00:02, 32.38it/s]
+Loading weights:  80%|████████  | 271/338 [00:06<00:02, 29.60it/s]
+Loading weights:  83%|████████▎ | 279/338 [00:06<00:01, 33.88it/s]
+Loading weights:  84%|████████▎ | 283/338 [00:07<00:01, 31.07it/s]
+Loading weights:  86%|████████▌ | 291/338 [00:07<00:01, 34.67it/s]
+Loading weights:  87%|████████▋ | 295/338 [00:07<00:01, 31.39it/s]
+Loading weights:  90%|████████▉ | 303/338 [00:07<00:01, 34.09it/s]
+Loading weights:  91%|█████████ | 307/338 [00:07<00:01, 30.60it/s]
+Loading weights:  93%|█████████▎| 315/338 [00:07<00:00, 34.40it/s]
+Loading weights:  94%|█████████▍| 319/338 [00:08<00:00, 31.50it/s]
+Loading weights:  97%|█████████▋| 327/338 [00:08<00:00, 33.11it/s]
+Loading weights:  98%|█████████▊| 331/338 [00:08<00:00, 31.12it/s]
+Loading weights: 100%|██████████| 338/338 [00:08<00:00, 39.86it/s]
+zero_shot_predictions: 10/90
+zero_shot_predictions: 20/90
+zero_shot_predictions: 30/90
+zero_shot_predictions: 40/90
+zero_shot_predictions: 50/90
+zero_shot_predictions: 60/90
+zero_shot_predictions: 70/90
+zero_shot_predictions: 80/90
+zero_shot_predictions: 90/90
+one_shot_seed0_predictions: 10/90
+one_shot_seed0_predictions: 20/90
+one_shot_seed0_predictions: 30/90
+one_shot_seed0_predictions: 40/90
+one_shot_seed0_predictions: 50/90
+one_shot_seed0_predictions: 60/90
+one_shot_seed0_predictions: 70/90
+one_shot_seed0_predictions: 80/90
+one_shot_seed0_predictions: 90/90
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+lora_rank8_seed0_predictions: 10/90
+lora_rank8_seed0_predictions: 20/90
+lora_rank8_seed0_predictions: 30/90
+lora_rank8_seed0_predictions: 40/90
+lora_rank8_seed0_predictions: 50/90
+lora_rank8_seed0_predictions: 60/90
+lora_rank8_seed0_predictions: 70/90
+lora_rank8_seed0_predictions: 80/90
+lora_rank8_seed0_predictions: 90/90
+lora_rank8_seed3_predictions: 10/90
+lora_rank8_seed3_predictions: 20/90
+lora_rank8_seed3_predictions: 30/90
+lora_rank8_seed3_predictions: 40/90
+lora_rank8_seed3_predictions: 50/90
+lora_rank8_seed3_predictions: 60/90
+lora_rank8_seed3_predictions: 70/90
+lora_rank8_seed3_predictions: 80/90
+lora_rank8_seed3_predictions: 90/90
+lora_rank8_seed5_predictions: 10/90
+lora_rank8_seed5_predictions: 20/90
+lora_rank8_seed5_predictions: 30/90
+lora_rank8_seed5_predictions: 40/90
+lora_rank8_seed5_predictions: 50/90
+lora_rank8_seed5_predictions: 60/90
+lora_rank8_seed5_predictions: 70/90
+lora_rank8_seed5_predictions: 80/90
+lora_rank8_seed5_predictions: 90/90
+# Frozen reviewed robustness diagnostics
+
+| System | Synthetic OOD F1 | Original F1 | Rewrite F1 | Prediction consistency | Both-correct pairs |
+|---|---:|---:|---:|---:|---:|
+| zero_shot | 0.174 | 0.172 | 0.146 | 0.929 | 0.000 |
+| one_shot_seed0 | 0.167 | 0.157 | 0.217 | 0.964 | 0.000 |
+| lora_rank8_seed0 | 0.452 | 0.884 | 0.850 | 0.964 | 0.375 |
+| lora_rank8_seed3 | 0.667 | 0.884 | 0.891 | 0.929 | 0.875 |
+| lora_rank8_seed5 | 0.667 | 0.884 | 0.884 | 1.000 | 0.875 |
+
+Synthetic OOD: 18 authored examples, not natural out-of-domain evidence.
+Paraphrases: 28 approved rewrites of previously inspected dev examples; 2 rejected before inference.
+Minimal pairs: 8 manually reviewed pairs; relation accuracy alone can hide two wrong predictions.
+Three LoRA runs share the same data. Seed SD measures training variability, not generalization.
+No threshold, instruction, weights, epoch or example selection is optimized on these diagnostics.
+Project 1/2 robustness inference and matched outer-fold comparison remain separate work.
+
+## Rank8 ordinary-loss seed summary
+synthetic_ood: Macro-F1 0.5952, seed sample SD 0.1237.
+paraphrase_original: Macro-F1 0.8841, seed sample SD 0.0000.
+paraphrase_rewrite: Macro-F1 0.8752, seed sample SD 0.0217.
+

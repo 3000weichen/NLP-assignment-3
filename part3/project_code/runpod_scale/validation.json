@@ -1,0 +1,12 @@
+{
+  "protocol": "passed",
+  "python_syntax": "passed",
+  "metric_sanity_check": "passed",
+  "shell_LF_and_shebang": "passed",
+  "cuda_inference": "not run locally",
+  "models": [
+    "Qwen/Qwen2.5-0.5B-Instruct",
+    "Qwen/Qwen2.5-1.5B-Instruct"
+  ],
+  "n_examples": 83
+}

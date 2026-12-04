@@ -1,0 +1,25 @@
+Qwen2.5-1.5B fit-only score calibration: verified 2026-12-04
+
+Independent checks passed: returned inputs equal the prepared supplement, 59 calibration IDs are the fixed fit-only subset, no overlap with the 74 dev IDs, pinned model revision matches, calibration grid search reproduces the saved bias, all confusion matrices and metrics reproduce, and all 74 calibrated predictions equal argmax(score+bias).
+
+Selected offsets: none=0, against=-1.5, favor=-2.0. Selection used only 59 calibration score vectors and labels. Fixed grid [-6,6] step0.5; tie-breaking smallest squared bias norm then lexicographic. Returned metadata says offsets were saved before dev evaluation; source code has the same order. Dev logits reused from the prior GPU run.
+
+Actual hardware in both cloud stages: NVIDIA RTX PRO 4000 Blackwell; FP32, TF32 disabled, PyTorch 2.9.0+cu128, Transformers 5.25.1.
+
+Calibration macro-F1: 0.3003 -> 0.4198. These are selection scores, not held-out estimates.
+
+Dev (74 items), uncalibrated -> calibrated:
+Accuracy: 41.89% -> 39.19% (31 -> 29 correct).
+Three-class macro-F1: 0.2738 -> 0.3681 (+0.0943).
+Two-class stance-F1: 0.4107 -> 0.3470.
+None recall: 0/17 -> 8/17 (47.06%); none F1 0 -> 0.4103.
+Against recall: 26/44 -> 17/44; against F1 0.5714 -> 0.4359.
+Favor precision: 18.52% -> 22.22%.
+Favor recall: 5/13 -> 4/13 (38.46% -> 30.77%).
+Favor F1: 0.2500 -> 0.2581.
+
+Interpretation: calibration restored some none predictions and improved three-class macro-F1, but did not improve favor recall or overall accuracy. The favor F1 gain is small and comes from a precision/recall tradeoff. Negative offsets for against/favor raise none relative to them; this is score calibration, not evidence that the underlying class frequencies or training loss weights should be reversed.
+
+Scope: one small calibration split and one repeatedly inspected dev set. Exploratory, not final test or evidence of significance. Do not equate this single-dev score with Project 1/2 cross-validation averages. No model parameters changed and no LoRA was run.
+
+Recommended next step: freeze the current zero-shot and calibrated baselines, preserve both objectives (three-class macro-F1 and stance-F1), and conduct a small predeclared few-shot comparison using fit-only demonstrations with multiple seeds. Before outer-fold evaluation, choose the procedure on dev and state its data and resource budget. Do not continue adjusting this bias using dev outcomes.

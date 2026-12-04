@@ -1,0 +1,27 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "cpu",
+  "method": "raw next-token A/B/C logits",
+  "repetition_penalty": null,
+  "n_cases": 9,
+  "mappings": [
+    [
+      "none",
+      "against",
+      "favor"
+    ],
+    [
+      "against",
+      "favor",
+      "none"
+    ],
+    [
+      "favor",
+      "none",
+      "against"
+    ]
+  ],
+  "purpose": "Synthetic sanity check, not real dev/test or a generalization estimate",
+  "probabilities": "Conditional on A/B/C, not calibrated confidence",
+  "torch_version": "2.15.0+cpu"
+}

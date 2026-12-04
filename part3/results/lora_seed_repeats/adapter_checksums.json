@@ -1,0 +1,44 @@
+{
+  "rank16_seed0\\final_adapter\\adapter_model.safetensors": {
+    "bytes": 17462432,
+    "parameters": 4358144,
+    "sha256": "39a2b2c3a889a652625a4e92fe815debc28280866603f26eb186f0b33d8965ee",
+    "safetensors_structure": "valid",
+    "all_finite": true
+  },
+  "rank16_seed3\\final_adapter\\adapter_model.safetensors": {
+    "bytes": 17462432,
+    "parameters": 4358144,
+    "sha256": "79aa23d83dcf35a171f4adccb7a34a69e044a580143ac3e689adc63235c2332a",
+    "safetensors_structure": "valid",
+    "all_finite": true
+  },
+  "rank16_seed5\\final_adapter\\adapter_model.safetensors": {
+    "bytes": 17462432,
+    "parameters": 4358144,
+    "sha256": "c6cd684cdce482b871ba454d96de09f19e6b74b179ef3c5f35edecadec83c265",
+    "safetensors_structure": "valid",
+    "all_finite": true
+  },
+  "rank8_seed0\\final_adapter\\adapter_model.safetensors": {
+    "bytes": 8745704,
+    "parameters": 2179072,
+    "sha256": "eb04a7329849399ccb2a5c2fdf77aeaee407e815ae3aef0524626e8bb3db0ce0",
+    "safetensors_structure": "valid",
+    "all_finite": true
+  },
+  "rank8_seed3\\final_adapter\\adapter_model.safetensors": {
+    "bytes": 8745704,
+    "parameters": 2179072,
+    "sha256": "cc4a3a716069a56d2064fecd9bf3709d70f973decb70417901f335d677e621b0",
+    "safetensors_structure": "valid",
+    "all_finite": true
+  },
+  "rank8_seed5\\final_adapter\\adapter_model.safetensors": {
+    "bytes": 8745704,
+    "parameters": 2179072,
+    "sha256": "2272daeb98e065d2d4983136f97674210d9c34cc4f3589aedd3a588eb094a124",
+    "safetensors_structure": "valid",
+    "all_finite": true
+  }
+}

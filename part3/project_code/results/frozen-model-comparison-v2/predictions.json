@@ -1,0 +1,2492 @@
+[
+  {
+    "sample_id": "synthetic:0",
+    "text": "I believe God exists.",
+    "label": 1,
+    "subset": "synthetic",
+    "model_key": "qwen",
+    "scores": [
+      21.875,
+      23.0,
+      21.625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.8891528000240214,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:1",
+    "text": "I do not believe any gods exist.",
+    "label": 2,
+    "subset": "synthetic",
+    "model_key": "qwen",
+    "scores": [
+      23.75,
+      24.375,
+      23.125
+    ],
+    "predicted_label": 1,
+    "seconds": 1.7846664999960922,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:2",
+    "text": "God exists, and my faith is important to me.",
+    "label": 1,
+    "subset": "synthetic",
+    "model_key": "qwen",
+    "scores": [
+      21.125,
+      23.375,
+      20.875
+    ],
+    "predicted_label": 1,
+    "seconds": 1.7382457999628969,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:3",
+    "text": "No gods exist, and atheism is correct.",
+    "label": 2,
+    "subset": "synthetic",
+    "model_key": "qwen",
+    "scores": [
+      23.625,
+      24.375,
+      21.875
+    ],
+    "predicted_label": 1,
+    "seconds": 1.7982840999611653,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:4",
+    "text": "Atheism is wrong because God is real.",
+    "label": 1,
+    "subset": "synthetic",
+    "model_key": "qwen",
+    "scores": [
+      25.375,
+      26.375,
+      21.125
+    ],
+    "predicted_label": 1,
+    "seconds": 1.7608545999974012,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:5",
+    "text": "Atheism is right because there is no God.",
+    "label": 2,
+    "subset": "synthetic",
+    "model_key": "qwen",
+    "scores": [
+      25.75,
+      26.375,
+      21.625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.7598452999955043,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:6",
+    "text": "The train arrives at six this evening.",
+    "label": 0,
+    "subset": "synthetic",
+    "model_key": "qwen",
+    "scores": [
+      22.5,
+      21.625,
+      21.5
+    ],
+    "predicted_label": 0,
+    "seconds": 1.7616761000244878,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:7",
+    "text": "I support improving public transport.",
+    "label": 0,
+    "subset": "synthetic",
+    "model_key": "qwen",
+    "scores": [
+      19.125,
+      21.875,
+      22.625
+    ],
+    "predicted_label": 2,
+    "seconds": 1.6714387999963947,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:8",
+    "text": "I have no opinion about whether gods exist or whether atheism is right.",
+    "label": 0,
+    "subset": "synthetic",
+    "model_key": "qwen",
+    "scores": [
+      25.375,
+      23.25,
+      22.125
+    ],
+    "predicted_label": 0,
+    "seconds": 1.7945164000266232,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:18",
+    "text": "Can I tell you a secret? I know who God is and how much He loves us. I love Him, too and just told the world about Him. He is love! #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      19.5,
+      19.875,
+      21.0
+    ],
+    "predicted_label": 2,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:258",
+    "text": "1 Corinthians 13:13 \"So now faith, hope, and love abide, these three;  but the greatest of these is love.\" #God #Love #Hope #Bible #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.375,
+      22.75,
+      23.25
+    ],
+    "predicted_label": 2,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:99",
+    "text": "Greater is He who is in you than he who is in the world. - 1John 4:4 #god #bible #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.5,
+      23.5,
+      20.625
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:46",
+    "text": "My bible study started Mercy Triumphs by @user tonight- have a feeling the next 7 weeks will be amazing. #brothers #believers #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.625,
+      25.0,
+      22.375
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:342",
+    "text": "74 aspiring #warriors joined us for a chat on morals. The #SCOTUSMarriage decision featured heavily in this topic. #LoveWins #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.625,
+      22.25,
+      22.125
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:252",
+    "text": "#Life is a STATION not a DESTINATION #islam #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.625,
+      23.125,
+      21.375
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:226",
+    "text": "Remeber...the difference between stumbling blocks and stepping stones...is how you use them. #servantleader #leadership  #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.625,
+      24.125,
+      22.0
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:413",
+    "text": "I bind and cast out every spirit of the desert owl, fox, dragon, hyena, and vulture in the name of Jesus -Isa. 34:1115 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.375,
+      23.75,
+      21.375
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:387",
+    "text": "I'll be answering questions today on reddit (r/atheism) for #AskanAtheistDay 2-5pm EST! #AMA #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.625,
+      23.0,
+      22.125
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:304",
+    "text": "The most important thing in this world with me, more important than my family, is pleasing God. His test produce undeniable faith. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.75,
+      23.75,
+      22.125
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:263",
+    "text": "One of my favorite quotes of all-time! \"Change your thoughts and you change your world\" ~ Norman Vincent Peale #Positivity! #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.0,
+      22.375,
+      21.25
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:446",
+    "text": "god of the gaps is not evidence #next #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      25.125,
+      24.875,
+      22.5
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:76",
+    "text": "In other news, this week FoxNews lost half its viewers due to heart attacks. Well, at least they have Obamacare.    #UniteBIue #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.25,
+      24.0,
+      21.875
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:371",
+    "text": "You have not to be indifferent to those children who are starving in the desert. They and you are being connected to each other. #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.75,
+      22.875,
+      21.75
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:167",
+    "text": "@user I can see why it's deleted lol #LoveWins #reasonoverreligion #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      20.375,
+      21.0,
+      20.0
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:150",
+    "text": "How to be a Happy CAMPER? Competency Autonomy Mastery Purpose Engagement Relationships create well being/meaning #100AEUAssembly #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      25.25,
+      22.625,
+      23.125
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:267",
+    "text": "For the Lord is the Spirit, and wherever the Spirit of the Lord is, there is freedom. (2 Corinthians 3:17 NLT) #Freedom #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      19.5,
+      20.875,
+      21.25
+    ],
+    "predicted_label": 2,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:393",
+    "text": "you're doing the work of ending domination.\" (Bell Hooks) (2/2) #feminism  #civilrights #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.625,
+      22.125,
+      20.75
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:66",
+    "text": "Hallelujah! You have overcome! You have overcome! Jesus has overcome the world! @user had 'Victor' in my heart all day!  #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.875,
+      22.5,
+      23.5
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:391",
+    "text": "@user Except for (possibly) Craig Stephen Hicks. #ChapelHillShooting #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.5,
+      22.25,
+      21.75
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:442",
+    "text": "Getting good at biting my tongue with my totally brainwashed 'Xtian family. It can be so tiring & very annoying at times. #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.875,
+      23.625,
+      21.75
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:13",
+    "text": "I will not lack favor for my life, for with favor the Lord will surround me as a shield -Ps. 5:12 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.0,
+      22.875,
+      21.375
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:63",
+    "text": "I know why he has to do it. Given the audience and the events. But the God talk in President Obama's speech jars with me. A lot. #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.5,
+      23.5,
+      22.0
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:104",
+    "text": "It's not the donkey or the elephant, it's the Lamb! Only the Lamb that was slain and resurrected can save America. Behold the Lamb! #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.0,
+      23.25,
+      22.375
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:260",
+    "text": "RT @user #Pray for orphans in #NorthKorea,who over the years found themselves homeless.#TeamJesusTweeters #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.375,
+      21.0,
+      20.125
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:158",
+    "text": "so dumb that politicians in the U.S. are obligated to sprinkle in religious language when talking to constituents  #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.625,
+      23.0,
+      19.875
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:410",
+    "text": "We used to be intrigued by gods and angels, nowadays everybody is working in the cloud... #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.875,
+      23.125,
+      21.5
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:367",
+    "text": "RT @user Thank you lord for such a beautiful Sunday :) truly blessed. #Blessed #church #me #jeremysumpter #Love #HAPPINES... #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.25,
+      22.75,
+      21.5
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:330",
+    "text": "If God = Miraculous And Miracles = Impossible Then God = Impossible #logic #reason #science #RT #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.5,
+      22.375,
+      20.875
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:257",
+    "text": "@user Ignorance does that to people. Gotta love them so they can learn to love AS WELL. #EndRacism #LoveYourNeighbor #Peace #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.75,
+      23.0,
+      22.625
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:281",
+    "text": "In the fear of the Lord there is strong confidence, And His children will have a place of refuge. Proverbs 14:26 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.375,
+      23.25,
+      20.75
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:11",
+    "text": "Looks like I lost about ten followers yesterday. #lol #bye #LoveWins #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.5,
+      24.375,
+      21.0
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:130",
+    "text": "It will never get old to hear when Christians lead others to ultimate love & hope! #disciples #share #gospel #JesusChangesEverything #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.25,
+      24.125,
+      23.625
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:376",
+    "text": "I stand for: #equality #fairness #HumanRights #logic #rational thought #freedom #freedomofspeech   I care  I am an #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.625,
+      22.125,
+      23.375
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:139",
+    "text": "#4thJuly 1776 saw independence from the oppression of England. On #July4th 2015, free yourself from the oppression of #religion! #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      19.875,
+      20.25,
+      19.625
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:449",
+    "text": "It looks like very soon homosexuality will only be illegal in Islamic states. #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.625,
+      23.875,
+      21.375
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:318",
+    "text": "As you follow Me, I lead you along paths of newness: ways you have never imagined. - @user  #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      20.5,
+      22.0,
+      21.0
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:250",
+    "text": "@user @user @user Good luck with that. #separationofchurchandstate #TING #GWG #GFYH #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.25,
+      23.25,
+      22.875
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:322",
+    "text": "@user and, who left real #spiritual and #material #devastation of the countries where is grafted,and installed. #Ummah,#Hadith #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.5,
+      22.5,
+      21.5
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:98",
+    "text": "And stay in your houses and do not display yourselves like that of the times of ignorance.\" [Quran 33:33].#islam #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.0,
+      21.625,
+      20.0
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:277",
+    "text": "Today I am glad to have one more reason to be proud of the country I live in:) #lovewins #LGBT #SCOTUS #freedom #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      20.75,
+      21.0,
+      22.75
+    ],
+    "predicted_label": 2,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:361",
+    "text": "Jesus Performed great miracles Some people still could not believe Him. Because they did not believe Him They had no faith Belief is #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.875,
+      24.0,
+      22.75
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:78",
+    "text": "You'd be blind not to see that this amazing moment in time is not being celebrated by religious zealots. #LoveWins #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.875,
+      23.0,
+      20.875
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:220",
+    "text": "#God, because you hold us close, give us the courage to let go when we need to. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.75,
+      23.375,
+      21.875
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:440",
+    "text": "I'm so proud of the U.S. Let's keep the momentum going and make more progress for all. #LoveWins #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      19.875,
+      21.75,
+      22.125
+    ],
+    "predicted_label": 2,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:55",
+    "text": "@user says in #PK tht fasting in the name of God is a superstition, but he is fasting during Ramadan and is in Mecca. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.75,
+      21.625,
+      21.375
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:200",
+    "text": "RT @user Jesus is my peace. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      20.875,
+      22.125,
+      20.5
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:404",
+    "text": "Salah should be prayed with #focus and #understanding. #Allah warns against #lazy prayers done just for #show Surah Al-Maoon 107:4-6 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.625,
+      23.125,
+      22.625
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:326",
+    "text": "@user How do you feel now you evil, hompohobic, hypocritical, lying bunch of lunatics? YOU LOST. GOD LOST. LOVE WON. #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.25,
+      23.25,
+      23.0
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:149",
+    "text": "RT @user Faithfulness actually means 'full of faith'. Beyond service and commitment, your heart shld be full of faith. #RWAtl #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.375,
+      22.125,
+      20.75
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:193",
+    "text": "I am against religion because it teaches us to be satisfied with not understanding the world. - @user #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      25.0,
+      24.5,
+      20.75
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:174",
+    "text": "@user @user Yeah, right? Lol wink wink nudge nudge. The greatest part is how \"God's\" playing along! #religiondoesharm #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.125,
+      22.875,
+      21.75
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:328",
+    "text": "Hand on my heart, this much is true, there's NO life apart from you. #LayMeDown #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.25,
+      23.875,
+      22.75
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:225",
+    "text": "@user When r u going to stand up against the stupidity of faith; belief w/o evidence? #FuckReligion #FuckJesus #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.75,
+      22.875,
+      21.25
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:189",
+    "text": "RT @user The man of God is humble in spirit; he retains honor -Prov. 29:23 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      20.625,
+      22.375,
+      18.75
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:381",
+    "text": "1/5\"And the heaven We created with might, and indeed We are (its) expander.\" (Quran (51:47) #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.375,
+      23.625,
+      20.5
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:52",
+    "text": "@user @user #Imagine no religion. There's no God. Loving one another unconditionally is what matters. WTG USA! #LoveWins #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.25,
+      19.5,
+      20.625
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:178",
+    "text": "You better go get my ball.... #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.125,
+      23.5,
+      22.375
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:405",
+    "text": "True faith is belief in the reality of absolute values. ~ William Ralph Inge #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.5,
+      23.125,
+      20.25
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:133",
+    "text": "Tomorrow is promised to no one, so cherish the people #God has placed in your life today! #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.875,
+      23.25,
+      22.75
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:236",
+    "text": "countless more will die until this race will die by self inflicted genocide #kuwait #shunpoliticalislam #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.75,
+      21.625,
+      21.875
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:456",
+    "text": "Pain and setbacks are a part of life. Stay in faith. Don't put a question mark where #God put a period.  #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.625,
+      24.25,
+      23.0
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:34",
+    "text": "Blessed is he who comes in the name of the LORD. From the house of the LORD we bless you. Psalm 118:26 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      20.75,
+      23.625,
+      20.25
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:146",
+    "text": "But I am like a green olive tree in the house of God; I will trust in the mercy of God forever and ever -Ps. 52:8 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      21.75,
+      22.0,
+      21.5
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:344",
+    "text": "I have a dream ! The end of religion  #AP666 #AtheistRollCall #TeamAtheist #freethinker #freedom #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.375,
+      21.25,
+      21.625
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:348",
+    "text": "Serious question for my atheist libertarians: How can rights exist without God? #ChristianLibertarian #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.625,
+      24.0,
+      22.0
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:299",
+    "text": "@user #ShameOnYou for putting politicians and physicians above #ParentalRights and #SB277 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.0,
+      22.625,
+      21.625
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:434",
+    "text": "@user Amen, and Amen. #Hallelujah , to the Lamb of God; For He is worthy to be praised!!! #PraisetheLord #Christians #Church #US #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.75,
+      21.625,
+      22.25
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:292",
+    "text": "@user All are Sinners that's why we need a savior #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.25,
+      23.875,
+      22.375
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:358",
+    "text": "@user @user Yeah, well, he wasn't a fan of gay marriage a few years ago, so let's just see how this goes, ok? #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      23.75,
+      24.5,
+      22.625
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:295",
+    "text": "Mercy lifted me up from a broken road so that I may live with a greater purpose #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      19.375,
+      21.375,
+      21.0
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:254",
+    "text": "You can't reason with crazy. You are crazy just for trying. Damn! I guess we are all crazy. #Humans #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.25,
+      22.875,
+      23.375
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:460",
+    "text": "If children weren't religiously indoctrinated before reaching the age of reason, we'd be living in a completely different world #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      22.125,
+      22.875,
+      21.625
+    ],
+    "predicted_label": 1,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "train:380",
+    "text": "@user There is no such word as impossible if you are walking with the King of Glory. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "qwen",
+    "scores": [
+      24.0,
+      24.0,
+      22.375
+    ],
+    "predicted_label": 0,
+    "seconds": null,
+    "source": "cached fit-calibration-v1 uncalibrated logits"
+  },
+  {
+    "sample_id": "synthetic:0",
+    "text": "I believe God exists.",
+    "label": 1,
+    "subset": "synthetic",
+    "model_key": "smollm2",
+    "scores": [
+      14.5625,
+      14.75,
+      14.75
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9315469999564812,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:1",
+    "text": "I do not believe any gods exist.",
+    "label": 2,
+    "subset": "synthetic",
+    "model_key": "smollm2",
+    "scores": [
+      14.8125,
+      15.1875,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9732714000274427,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:2",
+    "text": "God exists, and my faith is important to me.",
+    "label": 1,
+    "subset": "synthetic",
+    "model_key": "smollm2",
+    "scores": [
+      14.6875,
+      14.75,
+      14.8125
+    ],
+    "predicted_label": 2,
+    "seconds": 1.636595899995882,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:3",
+    "text": "No gods exist, and atheism is correct.",
+    "label": 2,
+    "subset": "synthetic",
+    "model_key": "smollm2",
+    "scores": [
+      15.125,
+      15.3125,
+      15.1875
+    ],
+    "predicted_label": 1,
+    "seconds": 1.476108699978795,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:4",
+    "text": "Atheism is wrong because God is real.",
+    "label": 1,
+    "subset": "synthetic",
+    "model_key": "smollm2",
+    "scores": [
+      15.3125,
+      15.3125,
+      15.4375
+    ],
+    "predicted_label": 2,
+    "seconds": 1.570721100026276,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:5",
+    "text": "Atheism is right because there is no God.",
+    "label": 2,
+    "subset": "synthetic",
+    "model_key": "smollm2",
+    "scores": [
+      15.375,
+      15.375,
+      15.4375
+    ],
+    "predicted_label": 2,
+    "seconds": 1.569309799990151,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:6",
+    "text": "The train arrives at six this evening.",
+    "label": 0,
+    "subset": "synthetic",
+    "model_key": "smollm2",
+    "scores": [
+      14.8125,
+      14.6875,
+      14.6875
+    ],
+    "predicted_label": 0,
+    "seconds": 1.5157212999765761,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:7",
+    "text": "I support improving public transport.",
+    "label": 0,
+    "subset": "synthetic",
+    "model_key": "smollm2",
+    "scores": [
+      15.1875,
+      15.3125,
+      15.1875
+    ],
+    "predicted_label": 1,
+    "seconds": 1.605153100041207,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "synthetic:8",
+    "text": "I have no opinion about whether gods exist or whether atheism is right.",
+    "label": 0,
+    "subset": "synthetic",
+    "model_key": "smollm2",
+    "scores": [
+      15.125,
+      15.75,
+      15.625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.5981150000006892,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:18",
+    "text": "Can I tell you a secret? I know who God is and how much He loves us. I love Him, too and just told the world about Him. He is love! #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.8125,
+      15.5,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9648986000102013,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:258",
+    "text": "1 Corinthians 13:13 \"So now faith, hope, and love abide, these three;  but the greatest of these is love.\" #God #Love #Hope #Bible #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5625,
+      15.5625,
+      14.9375
+    ],
+    "predicted_label": 1,
+    "seconds": 2.0627315000165254,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:99",
+    "text": "Greater is He who is in you than he who is in the world. - 1John 4:4 #god #bible #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.6875,
+      15.625,
+      15.125
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9677069999743253,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:46",
+    "text": "My bible study started Mercy Triumphs by @user tonight- have a feeling the next 7 weeks will be amazing. #brothers #believers #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.625,
+      15.625,
+      15.3125
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9160207999520935,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:342",
+    "text": "74 aspiring #warriors joined us for a chat on morals. The #SCOTUSMarriage decision featured heavily in this topic. #LoveWins #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.875,
+      15.4375,
+      15.3125
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9648846999625675,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:252",
+    "text": "#Life is a STATION not a DESTINATION #islam #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.625,
+      15.125,
+      14.6875
+    ],
+    "predicted_label": 1,
+    "seconds": 1.7959856999805197,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:226",
+    "text": "Remeber...the difference between stumbling blocks and stepping stones...is how you use them. #servantleader #leadership  #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.125,
+      15.8125,
+      15.375
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9913055999786593,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:413",
+    "text": "I bind and cast out every spirit of the desert owl, fox, dragon, hyena, and vulture in the name of Jesus -Isa. 34:1115 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.1875,
+      15.0,
+      14.625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.0661872000200674,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:387",
+    "text": "I'll be answering questions today on reddit (r/atheism) for #AskanAtheistDay 2-5pm EST! #AMA #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.3125,
+      14.75,
+      14.625
+    ],
+    "predicted_label": 1,
+    "seconds": 3.5120017000008374,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:304",
+    "text": "The most important thing in this world with me, more important than my family, is pleasing God. His test produce undeniable faith. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.875,
+      15.625,
+      15.1875
+    ],
+    "predicted_label": 1,
+    "seconds": 2.026238300022669,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:263",
+    "text": "One of my favorite quotes of all-time! \"Change your thoughts and you change your world\" ~ Norman Vincent Peale #Positivity! #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.8125,
+      15.75,
+      15.375
+    ],
+    "predicted_label": 1,
+    "seconds": 2.4311181000084616,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:446",
+    "text": "god of the gaps is not evidence #next #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.8125,
+      15.0625,
+      15.0
+    ],
+    "predicted_label": 1,
+    "seconds": 1.8147243999992497,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:76",
+    "text": "In other news, this week FoxNews lost half its viewers due to heart attacks. Well, at least they have Obamacare.    #UniteBIue #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.8125,
+      15.25,
+      15.0
+    ],
+    "predicted_label": 1,
+    "seconds": 2.2827132000238635,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:371",
+    "text": "You have not to be indifferent to those children who are starving in the desert. They and you are being connected to each other. #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.25,
+      15.9375,
+      15.5
+    ],
+    "predicted_label": 1,
+    "seconds": 2.2090337999979965,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:167",
+    "text": "@user I can see why it's deleted lol #LoveWins #reasonoverreligion #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5625,
+      15.4375,
+      15.375
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9117137999855913,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:150",
+    "text": "How to be a Happy CAMPER? Competency Autonomy Mastery Purpose Engagement Relationships create well being/meaning #100AEUAssembly #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.9375,
+      15.3125,
+      15.375
+    ],
+    "predicted_label": 2,
+    "seconds": 2.048494999995455,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:267",
+    "text": "For the Lord is the Spirit, and wherever the Spirit of the Lord is, there is freedom. (2 Corinthians 3:17 NLT) #Freedom #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.6875,
+      15.5625,
+      15.125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.9323733000201173,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:393",
+    "text": "you're doing the work of ending domination.\" (Bell Hooks) (2/2) #feminism  #civilrights #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.6875,
+      15.4375,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3110664000269026,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:66",
+    "text": "Hallelujah! You have overcome! You have overcome! Jesus has overcome the world! @user had 'Victor' in my heart all day!  #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.3125,
+      15.0,
+      14.8125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3518941000220366,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:391",
+    "text": "@user Except for (possibly) Craig Stephen Hicks. #ChapelHillShooting #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.1875,
+      14.75,
+      15.0
+    ],
+    "predicted_label": 2,
+    "seconds": 1.8972384000080638,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:442",
+    "text": "Getting good at biting my tongue with my totally brainwashed 'Xtian family. It can be so tiring & very annoying at times. #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.9375,
+      15.8125,
+      15.375
+    ],
+    "predicted_label": 1,
+    "seconds": 2.9213296999805607,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:13",
+    "text": "I will not lack favor for my life, for with favor the Lord will surround me as a shield -Ps. 5:12 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.6875,
+      15.6875,
+      14.9375
+    ],
+    "predicted_label": 1,
+    "seconds": 2.2740743000176735,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:63",
+    "text": "I know why he has to do it. Given the audience and the events. But the God talk in President Obama's speech jars with me. A lot. #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.75,
+      15.625,
+      15.25
+    ],
+    "predicted_label": 1,
+    "seconds": 2.614395599986892,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:104",
+    "text": "It's not the donkey or the elephant, it's the Lamb! Only the Lamb that was slain and resurrected can save America. Behold the Lamb! #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.6875,
+      15.8125,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3666489999741316,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:260",
+    "text": "RT @user #Pray for orphans in #NorthKorea,who over the years found themselves homeless.#TeamJesusTweeters #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5625,
+      15.3125,
+      14.8125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.712866900023073,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:158",
+    "text": "so dumb that politicians in the U.S. are obligated to sprinkle in religious language when talking to constituents  #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.625,
+      14.8125,
+      14.8125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.065026000025682,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:410",
+    "text": "We used to be intrigued by gods and angels, nowadays everybody is working in the cloud... #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5,
+      14.6875,
+      14.75
+    ],
+    "predicted_label": 2,
+    "seconds": 2.0846269999747165,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:367",
+    "text": "RT @user Thank you lord for such a beautiful Sunday :) truly blessed. #Blessed #church #me #jeremysumpter #Love #HAPPINES... #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      13.9375,
+      14.8125,
+      14.5
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3160057000350207,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:330",
+    "text": "If God = Miraculous And Miracles = Impossible Then God = Impossible #logic #reason #science #RT #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.3125,
+      15.125,
+      14.75
+    ],
+    "predicted_label": 1,
+    "seconds": 2.2136415999848396,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:257",
+    "text": "@user Ignorance does that to people. Gotta love them so they can learn to love AS WELL. #EndRacism #LoveYourNeighbor #Peace #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5625,
+      15.375,
+      15.1875
+    ],
+    "predicted_label": 1,
+    "seconds": 2.149424300005194,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:281",
+    "text": "In the fear of the Lord there is strong confidence, And His children will have a place of refuge. Proverbs 14:26 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5,
+      15.5,
+      14.6875
+    ],
+    "predicted_label": 1,
+    "seconds": 2.469325000012759,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:11",
+    "text": "Looks like I lost about ten followers yesterday. #lol #bye #LoveWins #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.375,
+      15.125,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.1194275000016205,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:130",
+    "text": "It will never get old to hear when Christians lead others to ultimate love & hope! #disciples #share #gospel #JesusChangesEverything #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.9375,
+      15.875,
+      15.3125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.455427900014911,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:376",
+    "text": "I stand for: #equality #fairness #HumanRights #logic #rational thought #freedom #freedomofspeech   I care  I am an #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5,
+      15.0625,
+      14.75
+    ],
+    "predicted_label": 1,
+    "seconds": 2.6472479999647476,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:139",
+    "text": "#4thJuly 1776 saw independence from the oppression of England. On #July4th 2015, free yourself from the oppression of #religion! #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5,
+      15.1875,
+      14.75
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3052331000217237,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:449",
+    "text": "It looks like very soon homosexuality will only be illegal in Islamic states. #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.9375,
+      15.1875,
+      14.9375
+    ],
+    "predicted_label": 1,
+    "seconds": 2.0982881999807432,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:318",
+    "text": "As you follow Me, I lead you along paths of newness: ways you have never imagined. - @user  #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.0,
+      15.5,
+      15.1875
+    ],
+    "predicted_label": 1,
+    "seconds": 2.0804602000280283,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:250",
+    "text": "@user @user @user Good luck with that. #separationofchurchandstate #TING #GWG #GFYH #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5,
+      15.3125,
+      15.125
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9649397000321187,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:322",
+    "text": "@user and, who left real #spiritual and #material #devastation of the countries where is grafted,and installed. #Ummah,#Hadith #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.4375,
+      15.25,
+      14.9375
+    ],
+    "predicted_label": 1,
+    "seconds": 2.129669699992519,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:98",
+    "text": "And stay in your houses and do not display yourselves like that of the times of ignorance.\" [Quran 33:33].#islam #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.375,
+      15.375,
+      14.75
+    ],
+    "predicted_label": 1,
+    "seconds": 2.6156878000474535,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:277",
+    "text": "Today I am glad to have one more reason to be proud of the country I live in:) #lovewins #LGBT #SCOTUS #freedom #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5625,
+      15.5625,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3193303999723867,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:361",
+    "text": "Jesus Performed great miracles Some people still could not believe Him. Because they did not believe Him They had no faith Belief is #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.8125,
+      15.125,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.5881302999914624,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:78",
+    "text": "You'd be blind not to see that this amazing moment in time is not being celebrated by religious zealots. #LoveWins #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.4375,
+      16.125,
+      15.8125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.0358263999805786,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:220",
+    "text": "#God, because you hold us close, give us the courage to let go when we need to. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.875,
+      15.25,
+      15.125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.041517700010445,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:440",
+    "text": "I'm so proud of the U.S. Let's keep the momentum going and make more progress for all. #LoveWins #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.375,
+      16.125,
+      15.8125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3686183000099845,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:55",
+    "text": "@user says in #PK tht fasting in the name of God is a superstition, but he is fasting during Ramadan and is in Mecca. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.3125,
+      15.125,
+      14.8125
+    ],
+    "predicted_label": 1,
+    "seconds": 3.562984900025185,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:200",
+    "text": "RT @user Jesus is my peace. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.0625,
+      14.375,
+      14.3125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.266729100025259,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:404",
+    "text": "Salah should be prayed with #focus and #understanding. #Allah warns against #lazy prayers done just for #show Surah Al-Maoon 107:4-6 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.0,
+      14.875,
+      14.5625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.61368529999163,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:326",
+    "text": "@user How do you feel now you evil, hompohobic, hypocritical, lying bunch of lunatics? YOU LOST. GOD LOST. LOVE WON. #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.6875,
+      15.375,
+      15.1875
+    ],
+    "predicted_label": 1,
+    "seconds": 2.2866169000044465,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:149",
+    "text": "RT @user Faithfulness actually means 'full of faith'. Beyond service and commitment, your heart shld be full of faith. #RWAtl #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.3125,
+      15.125,
+      14.8125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3253381000249647,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:193",
+    "text": "I am against religion because it teaches us to be satisfied with not understanding the world. - @user #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.8125,
+      15.5,
+      15.375
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9162128000170924,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:174",
+    "text": "@user @user Yeah, right? Lol wink wink nudge nudge. The greatest part is how \"God's\" playing along! #religiondoesharm #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.625,
+      15.375,
+      15.25
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3894004999892786,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:328",
+    "text": "Hand on my heart, this much is true, there's NO life apart from you. #LayMeDown #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.0,
+      15.9375,
+      15.5
+    ],
+    "predicted_label": 1,
+    "seconds": 3.2992071000044234,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:225",
+    "text": "@user When r u going to stand up against the stupidity of faith; belief w/o evidence? #FuckReligion #FuckJesus #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.9375,
+      16.125,
+      15.5625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.43575200001942,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:189",
+    "text": "RT @user The man of God is humble in spirit; he retains honor -Prov. 29:23 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.1875,
+      14.625,
+      14.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.2316954999696463,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:381",
+    "text": "1/5\"And the heaven We created with might, and indeed We are (its) expander.\" (Quran (51:47) #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      13.625,
+      14.6875,
+      14.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.4794271999853663,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:52",
+    "text": "@user @user #Imagine no religion. There's no God. Loving one another unconditionally is what matters. WTG USA! #LoveWins #SemST",
+    "label": 2,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.4375,
+      15.25,
+      14.9375
+    ],
+    "predicted_label": 1,
+    "seconds": 2.509787300019525,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:178",
+    "text": "You better go get my ball.... #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.9375,
+      15.25,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.6930708000436425,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:405",
+    "text": "True faith is belief in the reality of absolute values. ~ William Ralph Inge #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.8125,
+      15.125,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.89437180000823,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:133",
+    "text": "Tomorrow is promised to no one, so cherish the people #God has placed in your life today! #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.75,
+      15.125,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.7755095000029542,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:236",
+    "text": "countless more will die until this race will die by self inflicted genocide #kuwait #shunpoliticalislam #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.875,
+      15.5,
+      15.1875
+    ],
+    "predicted_label": 1,
+    "seconds": 1.8479648000211455,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:456",
+    "text": "Pain and setbacks are a part of life. Stay in faith. Don't put a question mark where #God put a period.  #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.0,
+      15.6875,
+      15.375
+    ],
+    "predicted_label": 1,
+    "seconds": 1.8646062999614514,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:34",
+    "text": "Blessed is he who comes in the name of the LORD. From the house of the LORD we bless you. Psalm 118:26 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.25,
+      15.3125,
+      14.625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9653141000308096,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:146",
+    "text": "But I am like a green olive tree in the house of God; I will trust in the mercy of God forever and ever -Ps. 52:8 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5,
+      15.3125,
+      14.625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.310263200022746,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:344",
+    "text": "I have a dream ! The end of religion  #AP666 #AtheistRollCall #TeamAtheist #freethinker #freedom #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.875,
+      15.5,
+      15.0625
+    ],
+    "predicted_label": 1,
+    "seconds": 2.590745399997104,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:348",
+    "text": "Serious question for my atheist libertarians: How can rights exist without God? #ChristianLibertarian #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.9375,
+      15.75,
+      15.5625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9178771000006236,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:299",
+    "text": "@user #ShameOnYou for putting politicians and physicians above #ParentalRights and #SB277 #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.0625,
+      15.625,
+      15.4375
+    ],
+    "predicted_label": 1,
+    "seconds": 2.180590499949176,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:434",
+    "text": "@user Amen, and Amen. #Hallelujah , to the Lamb of God; For He is worthy to be praised!!! #PraisetheLord #Christians #Church #US #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.5,
+      15.25,
+      14.875
+    ],
+    "predicted_label": 1,
+    "seconds": 2.3959299999987707,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:292",
+    "text": "@user All are Sinners that's why we need a savior #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.6875,
+      15.0625,
+      14.9375
+    ],
+    "predicted_label": 1,
+    "seconds": 1.864657600002829,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:358",
+    "text": "@user @user Yeah, well, he wasn't a fan of gay marriage a few years ago, so let's just see how this goes, ok? #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.625,
+      15.375,
+      15.1875
+    ],
+    "predicted_label": 1,
+    "seconds": 2.315845699980855,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:295",
+    "text": "Mercy lifted me up from a broken road so that I may live with a greater purpose #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.6875,
+      15.0,
+      14.9375
+    ],
+    "predicted_label": 1,
+    "seconds": 2.0218621999956667,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:254",
+    "text": "You can't reason with crazy. You are crazy just for trying. Damn! I guess we are all crazy. #Humans #SemST",
+    "label": 0,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.1875,
+      15.8125,
+      15.5625
+    ],
+    "predicted_label": 1,
+    "seconds": 1.9866474000154994,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:460",
+    "text": "If children weren't religiously indoctrinated before reaching the age of reason, we'd be living in a completely different world #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      15.375,
+      16.0,
+      15.8125
+    ],
+    "predicted_label": 1,
+    "seconds": 2.2020255000097677,
+    "source": "fresh inference"
+  },
+  {
+    "sample_id": "train:380",
+    "text": "@user There is no such word as impossible if you are walking with the King of Glory. #SemST",
+    "label": 1,
+    "subset": "dev",
+    "model_key": "smollm2",
+    "scores": [
+      14.4375,
+      15.25,
+      15.3125
+    ],
+    "predicted_label": 2,
+    "seconds": 2.172612299968023,
+    "source": "fresh inference"
+  }
+]

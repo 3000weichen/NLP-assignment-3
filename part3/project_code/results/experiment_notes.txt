@@ -1,0 +1,128 @@
+2026-12-03: Initial pipeline pilot
+Dataset: TweetEval stance_atheism; split seed 0, fold 0.
+Nine balanced outer-evaluation examples were inspected (three per class).
+Zero-shot: accuracy 0.3333, macro-F1 0.2593, no invalid outputs.
+Few-shot (one fit example per class): accuracy 0.3333, macro-F1 0.1667.
+Few-shot predicted favor on all nine examples. Zero-shot never predicted none.
+These are diagnostic observations, not estimates of full-fold performance.
+These outer-fold examples have been inspected and must not serve as an untouched benchmark.
+Next: a diagnostic dev subset (three per class), label/choice x zero/one-shot-per-class.
+Demonstrations come only from fit. All four settings use identical dev examples.
+Selection on this subset is preliminary; use full dev for confirmation before freezing settings.
+The original pilot output folders are preserved.
+
+Completed four dev-subset runs. Results: dev_diagnostic_summary.json.
+Label zero-shot macro-F1 0.0741; label few-shot 0.1667 (all favor).
+Choice zero-shot macro-F1 0.3000, one invalid output; choice few-shot 0.1481.
+All runs used identical nine dev texts, fit-only demonstrations, greedy decoding, 8 new tokens.
+Preliminary results suggest format sensitivity; no final setting selected. Confirm on full dev and vary demonstration seeds.
+
+Parser v2 accepts consistent letter-label outputs and rejects conflicts.
+Old metrics.json retained; metrics_parser_v2.json contains rescored results.
+[
+  {
+    "run": "dev-choice-shots0-seed0",
+    "macro_f1": 0.3,
+    "accuracy": 0.3333333333333333,
+    "invalid": 0
+  },
+  {
+    "run": "dev-choice-shots1-seed0",
+    "macro_f1": 0.14814814814814814,
+    "accuracy": 0.2222222222222222,
+    "invalid": 0
+  },
+  {
+    "run": "dev-label-shots0-seed0",
+    "macro_f1": 0.07407407407407407,
+    "accuracy": 0.1111111111111111,
+    "invalid": 0
+  },
+  {
+    "run": "dev-label-shots1-seed0",
+    "macro_f1": 0.16666666666666666,
+    "accuracy": 0.3333333333333333,
+    "invalid": 0
+  },
+  {
+    "run": "few-shot-run",
+    "macro_f1": 0.16666666666666666,
+    "accuracy": 0.3333333333333333,
+    "invalid": 0
+  },
+  {
+    "run": "zero-shot-run",
+    "macro_f1": 0.25925925925925924,
+    "accuracy": 0.3333333333333333,
+    "invalid": 0
+  }
+]
+Prepared run_dev.ps1: eight full-dev configurations, 74 samples each. Not yet executed.
+
+Prompt/decoding audit completed; see prompt_diagnostic_audit.txt and prompt_diagnostic_summary.json. No LoRA performed.
+
+2026-12-04: Synthetic mapping check completed: 27 predictions, 9 authored cases x 3 mappings. Against bias and mapping sensitivity observed. See synthetic_mapping_diagnostic_v1/interpretation.txt. No LoRA.
+
+2026-12-04: Complete-label likelihood diagnostic finished; see semantic-label-diagnostic-v1/interpretation.txt. No LoRA.
+
+2026-12-04: Fit-only class bias calibration completed (59 calibration, 74 dev). Dev macro-F1 0.3150 -> 0.3366, favor F1 stays 0. See fit-calibration-v1/interpretation.txt. No LoRA.
+
+2026-12-04: Explicit belief phrases sanity check completed. Sum score 4/9, macro-F1 0.3452; see belief-phrase-diagnostic-v1. No LoRA.
+
+2026-12-04: Frozen Qwen vs SmolLM2 comparison completed. Dev macro-F1 0.3150 vs 0.2456; favor F1 zero for both. See frozen-model-comparison-v2/interpretation.txt. No LoRA.
+
+2026-12-04: RunPod results verified at part3/results/model_scale. Qwen 0.5B vs 1.5B: dev macro-F1 0.3150 vs 0.2738; favor recall 0 vs 0.3846, none recall 0.4706 vs 0. GPU RTX PRO 4000 Blackwell. Full interpretation saved beside returned results. No LoRA.
+
+2026-12-04: Prepared runpod_calibration.zip for pinned Qwen1.5B fit-only score calibration. Exact 59 previous calibration IDs, same grid [-6,6] step0.5, 74 saved GPU dev logits. Locally validated; awaiting cloud execution. No new model results claimed.
+
+2026-12-04: Verified returned Qwen1.5B fit-only calibration in part3/results/score_calibration. Bias [0,-1.5,-2]. Dev macro-F1 0.2738 -> 0.3681, none recall 0 -> 0.4706, favor recall 0.3846 -> 0.3077, accuracy 0.4189 -> 0.3919. Tradeoff, not universal gain. See interpretation.txt. No LoRA.
+
+2026-12-04: Decision: ready for supervised LoRA as a separate intervention; no need to wait for prompting to succeed. Prepared runpod_adaptation.zip: fixed 1.5B few-shot 7 controls, restricted-temperature 6 controls, LoRA rank8/16 x ordinary/weighted full-vocabulary answer-only loss, three epochs, fit294/dev74. Tiny CPU LoRA update/freeze/objective and actual tokenizer checks passed. GPU prompting/LoRA still awaiting execution. All project.ipynb questions mapped in part3/oral_preparation/project_answers.txt, including explicit OOD/paraphrase/stress/final-evaluation gaps.
+
+2026-12-04: Verified returned prompting and LoRA runs 20261204_142707_all / 20261204_143958_lora. First all-mode prompting completed but LoRA failed at model.train() due optional Hub kernels (429/trust verification; user report); no code change reported. Successful retry USE_HUB_KERNELS=NO bash run.sh lora. Prompting archive manually packaged. Four adapters present and hashed. Best dev macro-F1 r8 ordinary .8446, r8 weighted .8272, r16 ordinary .8568, r16 weighted .8321; all epoch3, one training seed, dev-selected. See runtime_incident.json and interpretation.txt. The prior59 fit-calibration records are training data for these adapters.
+
+2026-12-04: Prepared runpod_repeats.zip: rank8/16 ordinary loss x seeds0/3/5, primary fixed epoch3, explicit USE_HUB_KERNELS=NO, fresh standard-kernel zero-shot control; no new GPU runs. Tiny CPU adapter tests and summary arithmetic passed. Added robustness_review:18 AI-authored synthetic OOD drafts,30 fixed balanced dev paraphrase review records (no paraphrases generated yet),8 minimal-pair drafts. All pending human review; strict export blocked. These are preparation artifacts, not completed robustness experiments.
+
+2026-12-04: Verified six fixed-epoch repeats in part3/results/lora_seed_repeats. Rank8 ordinary mean macro-F1 .82135 SD .00578; rank16 .78878 SD .02800. All3 paired seeds favor rank8. Historical seed42 ordinary runs also selected epoch3, so ordering reversal is not solely an epoch-selection effect. Six adapters structurally verified/finite and hashed. Downloaded31KB ZIP contains only logs/scripts, not results; local complete result tree present and to be backed up separately. User reports45min download vs7min training.
+
+2026-12-04: Filled30 AI-assisted paraphrase drafts, flagged semantic/annotation risks without changing source/gold labels or approving reviews. Added review_workspace.ipynb; serialization tested only in temporary copies, actual56 records all pending. Created runpod_outer_comparison.zip with five matchedP1/P2 partitions and baseline evidence;15 fixed-epoch rank8 ordinaryLoRA fits plus zero/few-shot planned, not executed. Exact last-group gradient weighting verified for odd fold sizes. Officialtest absent. P1 rawprediction OneDrive hydration failed; storedfoldmetrics/splits verified. See part3/current_status.txt.
+
+
+=== Colab human review imported; frozen robustness v1; baseline inference ===
+Current state after Colab review import:
+COMPLETED: WC reviewed 56 records: OOD18 approved; paraphrases28 approved/2 rejected; pairs8 approved.
+COMPLETED: Strict validation and immutable reviewed_set_v1.json export. Original draft backups preserved.
+COMPLETED: Existing Project1/2 fold0 models scored on the same frozen diagnostics.
+  P1 stored outer fold0 Macro-F1 reproduced; P2 93/93 saved outer predictions reproduced.
+  Results: results/robustness_baselines_v1/summary.json and interpretation.txt.
+COMPLETED: GPU robustness package and Colab launcher, with existing rank8 adapters seeds0/3/5.
+  Verified file hashes, data linkage, metric edge cases and tiny CPU adapter switching/inference.
+PENDING: Full Qwen GPU robustness inference; no retraining needed.
+PENDING: Prepared matched outer five-fold comparison; code readiness is not a result.
+PENDING: Merge GPU output with baseline diagnostics and complete final blog/tables.
+Optional: Empirical mitigation experiment (Extra Mile) is not required for oral assessment.
+No official test used in these new diagnostics. Synthetic OOD is not natural OOD evidence.
+Use oral_preparation/project3_latest_story.txt as the current experimental story; older notes remain historical.
+Review ZIP SHA256: 891fbc0a3795e1ce166250cb2349c1776602a762d16ed9cf3d59f56f40c5410d
+
+
+=== GPU robustness results verified: 20261204_214528 ===
+Current state after verified GPU robustness inference:
+COMPLETED: prompting, rank/loss exploration, three-seed fixed-epoch replication.
+COMPLETED: WC review, frozen diagnostics: 18 synthetic OOD, 28 paraphrases (2 rejected), 8 pairs.
+COMPLETED: P1/P2 saved fold0 model robustness inference; original outer results reproduced.
+COMPLETED: zero-shot / fixed1shot / three rank8 adapters on the same frozen diagnostics.
+COMPLETED: CRC, data/code match, 450 predictions and all metrics recomputed; each adapter reproduced 28 original dev predictions.
+COMPLETED: merged comparison.json, interpretation_zh.txt and robustness_comparison.png in results/robustness_final_v1.
+Current story: oral_preparation/project3_latest_story.txt. Quantitative source: results/robustness_final_v1/comparison.json.
+PENDING: Final blog editing and oral preparation. Existing historical notes can contain superseded status.
+PENDING: Prepared matched outer five-fold LLM comparison has not run. Do not claim it has.
+No untouched-test generalization claim; dev repeatedly inspected; synthetic OOD is constructed.
+Optional: Empirical mitigation is Extra Mile, not required for oral assessment.
+LoRA seed-mean synthetic OOD F1 .595238 (seed SD .123718); rewrite F1 .875173 (SD .021728); pair both-correct .708333 (SD .288675).
+All three adapters fail to get both stress-07 quote/no-endorsement labels correct.
+
+=== Report and oral preparation ===
+English blog draft written from completed evidence; same74dev table/figure added; source hashes saved.
+Chinese oral_preparation/project_answers.txt rewritten with30 current Q&A; previous version preserved as project_answers.pre_final_rewrite.txt.
+Requirement coverage checked against project.ipynb. No new GPU experiment claimed.

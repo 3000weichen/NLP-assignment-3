@@ -1,0 +1,107 @@
+{
+  "deleted_zips": [
+    {
+      "path": "part3/project_code/runpod_adaptation.zip",
+      "bytes": 37863,
+      "sha256": "5c94ab46596cd934df92dc3e8e1393d4f57f43f118eab211995eef2b41318f14",
+      "reason": "All entries verified byte-identical to retained files; returned repeat logs extracted before deletion."
+    },
+    {
+      "path": "part3/project_code/runpod_calibration.zip",
+      "bytes": 17394,
+      "sha256": "7ea5526508a5828d991e5d6b7f12c6d455b46e6300811d60c4bcaba12e266de2",
+      "reason": "All entries verified byte-identical to retained files; returned repeat logs extracted before deletion."
+    },
+    {
+      "path": "part3/project_code/runpod_repeats.zip",
+      "bytes": 31296,
+      "sha256": "37ac013e08f194c5971ddb8492868c87d711c404105561175319e4a93f435e9a",
+      "reason": "All entries verified byte-identical to retained files; returned repeat logs extracted before deletion."
+    },
+    {
+      "path": "part3/project_code/runpod_robustness.zip",
+      "bytes": 24237261,
+      "sha256": "e25fe43a58da811fb25388f604923b5cacadc5403415fac95b422c1f350bee52",
+      "reason": "All entries verified byte-identical to retained files; returned repeat logs extracted before deletion."
+    },
+    {
+      "path": "part3/project_code/runpod_scale.zip",
+      "bytes": 10462,
+      "sha256": "04b4770930045e4ba8adf73ba900f34c055f9c5352fdf22232ae972c8250adf3",
+      "reason": "All entries verified byte-identical to retained files; returned repeat logs extracted before deletion."
+    },
+    {
+      "path": "part3/results/robustness_review_saved.zip",
+      "bytes": 14287,
+      "sha256": "891fbc0a3795e1ce166250cb2349c1776602a762d16ed9cf3d59f56f40c5410d",
+      "reason": "All entries verified byte-identical to retained files; returned repeat logs extracted before deletion."
+    },
+    {
+      "path": "part3/results/runpod_repeats_results_20261204_151225.zip",
+      "bytes": 31043,
+      "sha256": "c72fb4db563d52fc07a79cbabe40404ee87d8486ecb46088ad57204f8dded852",
+      "reason": "All entries verified byte-identical to retained files; returned repeat logs extracted before deletion."
+    },
+    {
+      "path": "part3/results/runpod_robustness_results_20261204_214528.zip",
+      "bytes": 93190,
+      "sha256": "a9b8fc2496ae1ee7ce9d43913585f68725bf7f7e74397dda1772d20976093d4c",
+      "reason": "All entries verified byte-identical to retained files; returned repeat logs extracted before deletion."
+    },
+    {
+      "path": "part3/results.zip",
+      "bytes": 27278,
+      "sha256": "a6dbe5a7388b45b11102a2d9f0089e59a87ac39c1c4b2ca219ef53f33736346d",
+      "reason": "All entries verified byte-identical to retained files; returned repeat logs extracted before deletion."
+    }
+  ],
+  "renamed_directories": {
+    "part3/results/20261204_102240": "part3/results/model_scale_20261204_102240",
+    "part3/results/20261204_110110": "part3/results/score_calibration_20261204_110110",
+    "part3/results/20261204_142707_all": "part3/results/prompting_20261204_142707",
+    "part3/results/20261204_143958_lora": "part3/results/lora_rank_loss_20261204_143958",
+    "part3/results/20261204_151225": "part3/results/lora_seed_repeats_20261204_151225"
+  },
+  "moved_notes": {
+    "part3/project_answers.txt": "part3/oral_preparation/project_answers.txt",
+    "part3/project3_latest_story.txt": "part3/oral_preparation/project3_latest_story.txt",
+    "part3/project3_requirement_checklist.txt": "part3/oral_preparation/project3_requirement_checklist.txt",
+    "part3/project_answers.pre_final_rewrite.txt": "part3/oral_preparation/archive/project_answers_before_rewrite.txt",
+    "part3/project_answers.txt.encoding_backup": "part3/oral_preparation/archive/project_answers_encoding_backup.txt",
+    "part3/project_code/runpod_adaptation/project_answers.txt": "part3/oral_preparation/archive/project_answers_adaptation_draft.txt"
+  },
+  "updated_references": [
+    "part3/blog_draft_en.txt",
+    "part3/current_status.txt",
+    "part3/project_code/results/experiment_notes.txt"
+  ],
+  "timestamp_removal": {
+    "part3/results/model_scale_20261204_102240": "part3/results/model_scale",
+    "part3/results/score_calibration_20261204_110110": "part3/results/score_calibration",
+    "part3/results/prompting_20261204_142707": "part3/results/prompting",
+    "part3/results/lora_rank_loss_20261204_143958": "part3/results/lora_rank_loss",
+    "part3/results/lora_seed_repeats_20261204_151225": "part3/results/lora_seed_repeats",
+    "part3/results/20261204_151225_complete.zip": "part3/results/lora_seed_repeats_backup.zip",
+    "part3/results/20261204_151225_complete_manifest.json": "part3/results/lora_seed_repeats_backup_manifest.json"
+  },
+  "timestamp_removal_updated_references": [
+    "part3/blog_draft_en.txt",
+    "part3/results/README.txt",
+    "part3/project_code/results/experiment_notes.txt"
+  ],
+  "removed_backups_on_user_request": [
+    "part3/results/lora_seed_repeats_backup.zip",
+    "part3/results/lora_seed_repeats_backup_manifest.json",
+    "part3/oral_preparation/archive/project_answers_adaptation_draft.txt",
+    "part3/oral_preparation/archive/project_answers_before_rewrite.txt",
+    "part3/oral_preparation/archive/project_answers_encoding_backup.txt",
+    "part3/oral_preparation/archive/workspace_oral_answers_current_zh.txt",
+    "part3/oral_preparation/archive/workspace_project3_latest_story.txt",
+    "part3/oral_preparation/archive/workspace_project3_requirement_checklist.txt",
+    "part3/robustness_review/minimal_pairs_draft.jsonl.pre_colab_import_backup",
+    "part3/robustness_review/ood_synthetic_draft.jsonl.pre_colab_import_backup",
+    "part3/robustness_review/paraphrase_review_template.jsonl.pre_colab_import_backup",
+    "part3/robustness_review/README.txt.encoding_backup",
+    "part3/robustness_review/review_workspace.ipynb.encoding_backup"
+  ]
+}

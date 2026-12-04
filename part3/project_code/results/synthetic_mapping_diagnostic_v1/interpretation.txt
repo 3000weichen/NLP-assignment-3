@@ -1,0 +1,12 @@
+Synthetic diagnostic interpretation
+Nine authored cases (three none, three against, three favor); three cyclic A/B/C mappings; 27 predictions. This is a sanity check, not a held-out benchmark. Labels are author-assigned.
+
+Accuracy by mapping: 5/9, 5/9, 3/9. Across mappings only 5/9 cases have consistent semantic predictions. Consistency does not imply correctness.
+
+Against was predicted 7/9, 7/9, 9/9 times. Its letter changes B -> A -> C. Thus the results do not support a simple fixed-letter preference: semantic-label bias toward against is strong. Answer mapping still affects some cases, so both label bias and mapping sensitivity are observed.
+
+The sentence 'I do not believe any gods exist.' received against/favor/against. 'No gods exist, and atheism is correct.' received against/favor/against. The unrelated train sentence received none/against/against. No mapping correctly classified all three semantic classes.
+
+A/B/C are verified distinct single tokenizer tokens. Predictions were mapped back using the mapping for that specific trial. No label-remapping implementation error was found in the checks. Scoring uses raw next-token logits, so repetition penalty is not responsible for this particular diagnostic.
+
+Next controlled extension: compare semantic-label continuation likelihoods rather than letter tokens, and test a small set of explicit fit-only demonstrations on the same diagnostic. Continue validating on dev; do not infer generalization or select settings on the official test. These results do not establish which internal features the model uses. No LoRA training.

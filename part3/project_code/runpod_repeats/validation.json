@@ -1,0 +1,11 @@
+{
+  "protocol_and_split_isolation": "passed",
+  "tiny_lora_frozen_base_and_weighted_loss_test": "passed",
+  "fixed_final_epoch_source_check": "passed",
+  "seed_summary_arithmetic_test": "passed",
+  "kernel_override": "NO",
+  "python_syntax": "passed",
+  "linux_line_endings": "passed",
+  "gpu_training": "not executed",
+  "strict_review_blocks_pending": "passed"
+}

@@ -1,0 +1,15 @@
+Fit-only class-offset calibration experiment
+59 stratified calibration records taken from fold-0 fit, seed 42. The remaining fit records were unused. Dev contains 74 records and was used only after offsets were selected and saved. No model parameters were trained.
+
+Scoring: raw next-token A/B/C logits, not greedy generation. Thus its uncalibrated baseline differs from previous greedy experiments and must be compared within this experiment.
+
+Offsets: none=0, against=+0.5, favor=-0.5. Selected using calibration macro-F1 over a fixed grid [-6,6] in steps of 0.5, with smallest-norm tie breaking.
+
+Calibration macro-F1: 0.3132 -> 0.3834.
+Dev accuracy: 0.4459 -> 0.5270.
+Dev macro-F1: 0.3150 -> 0.3366.
+Dev favor precision/recall/F1: 0 -> 0. Favor predictions fell from 5 to 2, all incorrect. Against predictions rose from 36 to 50. The majority-class reference has accuracy 0.5946 and macro-F1 0.2486.
+
+Interpretation: small global gains, but the stated goal of recovering favor was not achieved. A fixed class-score shift does not supply missing input-dependent distinctions. This outcome does not disprove weighted supervised training or all calibration approaches. The small calibration set and exploratory dev reuse limit generalization claims. Do not select alternative offsets based on these dev errors.
+
+Next options without LoRA: diagnose score ranking for favor using fit data; try separately logged task-semantic verbalizers or model comparison with a frozen prompt. Weighting during parameter training is a different intervention and should remain a separate future experiment.

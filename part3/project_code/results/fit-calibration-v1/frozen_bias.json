@@ -1,0 +1,9 @@
+{
+  "bias": {
+    "none": 0.0,
+    "against": 0.5,
+    "favor": -0.5
+  },
+  "calibration_macro_f1": 0.38341822297679684,
+  "selected_before_dev_scoring": true
+}
